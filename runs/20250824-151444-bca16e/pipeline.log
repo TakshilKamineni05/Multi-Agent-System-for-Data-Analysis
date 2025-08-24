@@ -1,0 +1,18 @@
+2025-08-24 15:14:46,320 INFO Request POST https://api.e2b.app/sandboxes
+2025-08-24 15:14:46,939 INFO HTTP Request: POST https://api.e2b.app/sandboxes "HTTP/1.1 201 Created"
+2025-08-24 15:14:46,939 INFO Response 201
+2025-08-24 15:14:47,628 INFO Request: POST https://49983-i9a7tep0jzi73yjomnyq8.e2b.app/files
+2025-08-24 15:14:48,722 INFO Response: 200 https://49983-i9a7tep0jzi73yjomnyq8.e2b.app/files
+2025-08-24 15:14:48,722 INFO HTTP Request: POST https://49983-i9a7tep0jzi73yjomnyq8.e2b.app/files?username=user&path=%2Fworkspace%2Fdata%2Fpedestrian_data_tabulated.csv "HTTP/1.1 200 OK"
+2025-08-24 15:14:48,722 INFO Uploaded dataset to sandbox: /workspace/data/pedestrian_data_tabulated.csv
+2025-08-24 15:14:48,723 INFO Request: POST https://49999-i9a7tep0jzi73yjomnyq8.e2b.app/execute
+2025-08-24 15:14:49,065 INFO Response: 200 https://49999-i9a7tep0jzi73yjomnyq8.e2b.app/execute
+2025-08-24 15:14:49,065 INFO HTTP Request: POST https://49999-i9a7tep0jzi73yjomnyq8.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:14:50,805 INFO Installed packages: ['scikit-learn']
+2025-08-24 15:14:50,806 INFO Request: POST https://49999-i9a7tep0jzi73yjomnyq8.e2b.app/execute
+2025-08-24 15:14:50,969 INFO Response: 200 https://49999-i9a7tep0jzi73yjomnyq8.e2b.app/execute
+2025-08-24 15:14:50,969 INFO HTTP Request: POST https://49999-i9a7tep0jzi73yjomnyq8.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:15:31,869 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:15:32,137 INFO Request DELETE https://api.e2b.app/sandboxes/i9a7tep0jzi73yjomnyq8
+2025-08-24 15:15:32,571 INFO HTTP Request: DELETE https://api.e2b.app/sandboxes/i9a7tep0jzi73yjomnyq8 "HTTP/1.1 204 No Content"
+2025-08-24 15:15:32,571 INFO Response 204

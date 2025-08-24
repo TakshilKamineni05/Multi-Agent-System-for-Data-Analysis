@@ -1,0 +1,67 @@
+{
+  "steps": [
+    "Ingest and parse data: convert Date_Time to a timezone-aware datetime index, ensure Year/Month/Day/Time fields are consistent with Date_Time, sort by datetime, and set frequency to hourly (or infer if irregular).",
+    "Explore sensor coverage and completeness: compute per-sensor missingness, value ranges and basic stats; mark sensors with excessive missingness (>40% by default) for special handling or exclusion.",
+    "Choose sensor scope: allow per-sensor analysis and an option to analyze a subset (top N busiest sensors by mean count or user-selected sensors).",
+    "Preprocess missing values: for short gaps use time-aware interpolation (linear / seasonal interpolation), for medium gaps use seasonal decomposition-based imputation, and for long gaps leave as NaN or mark sensor excluded. Log imputation decisions and counts imputed per sensor.",
+    "Normalize per-sensor series where necessary: apply log(1 + x) transform or scaling to stabilize variance before modeling (keep raw counts for final output and interpretation).",
+    "Decompose time series into trend, seasonal(s) and residuals: use STL (or multiple-seasonality capable model) to extract daily and weekly seasonality and a slowly-varying trend for each sensor.",
+    "Build baseline expectation: for each sensor create an expected value series = trend + seasonal components. Optionally fit a robust predictive model (e.g., Prophet or SARIMAX with weekly/daily seasonality) for short-term forecasting as baseline.",
+    "Compute residuals and standardize: residual = observed - expected; compute robust standardized residuals using Median Absolute Deviation (MAD) or rolling robust z-score (window aligned to seasonality, e.g., 7 days) to control for heteroscedasticity.",
+    "Flag outliers/anomalies: apply thresholding on standardized residuals (default |score| > 3) and record anomaly metadata (timestamp, sensor, observed, expected, residual, standardized score, neighboring points flagged). Provide options for significance-based p-value or percentile-based thresholds.",
+    "Group contiguous anomalies into events: collapse adjacent hourly anomalies into incident windows, compute event-level stats (duration, peak magnitude, integrated excess), and tag weekday/holiday context.",
+    "Characterize anomalies: enrich flagged anomalies with metadata: day-of-week, hour-of-day, holiday flag (requires holiday calendar), sensor location/footfall class (requires sensor metadata), and nearby sensors with simultaneous anomalies (to detect network / city-wide events).",
+    "Quality checks and validation: (a) ensure residuals have zero mean and are approximately white noise (Ljung-Box test), (b) check anomaly rate per sensor is in an expected range (configurable), (c) sample flagged anomalies for manual review with plots.",
+    "Produce outputs: per-sensor anomaly tables (timestamped flags and event groups), summary dashboard (anomaly counts by sensor/day/hour), and visualization assets (time series with overlays, decomposition, heatmaps).",
+    "Iterate thresholds and model: allow user to adjust detection thresholds, change baseline model (STL vs Prophet), and rerun automatically; retain provenance of each run (parameters, code versions, runtime).",
+    "Deliver reporting artifacts: provide exportable CSV/JSON of anomalies, interactive plots for exploration, and a concise summary report highlighting major anomalies, trends, and seasonal patterns across sensors."
+  ],
+  "acceptance_criteria": [
+    "For each analyzed sensor, a time-indexed expected baseline and residual series are produced and persisted.",
+    "Anomaly flags exist for every timestamp-sensor pair (boolean) and anomalies are grouped into event windows with start/end, duration, peak magnitude and integrated excess.",
+    "Residuals for non-anomalous periods have mean ≈ 0 and show no strong remaining seasonality in decomposition plots (visual check) and pass a whiteness check (Ljung-Box p > 0.05) in the majority (>80%) of sensors.",
+    "Overall anomaly rate is configurable and by default results in between 0.1% and 5% of all observations flagged as anomalies across sensors; if outside this range the system warns and provides suggested parameter adjustments.",
+    "Missing-data handling: sensors with >40% missing data are reported and either excluded or explicitly imputed; imputation counts and methods are logged.",
+    "Visual outputs produced: per-sensor time series with trend/seasonality/residuals and anomaly markers, weekly-hour heatmaps, and an anomalies-by-sensor summary bar chart.",
+    "A sample of flagged anomalies (at least 20 examples or all when fewer) are available for manual review with both raw and detrended plots to confirm plausibility."
+  ],
+  "risks": [
+    "High and uneven missingness across many sensors (schema shows many sensors with large null_counts) may bias baseline estimates or hide anomalies.",
+    "Long gaps or entire-sensor outages will make seasonal decomposition unreliable for those sensors and may generate false positives/negatives.",
+    "Large-scale city events, public holidays, or sensor maintenance produce legitimate spikes/drops that look like anomalies; without event/holiday metadata these will be misclassified.",
+    "Multiple seasonalities (daily + weekly + special events) and non-stationarity (long-term trend changes) can violate Gaussian/noise assumptions leading to incorrect thresholds.",
+    "Sensor scale heterogeneity: sensors have different typical counts and variance — a global threshold is inappropriate without per-sensor standardization.",
+    "Daylight saving time or timezone inconsistencies can create systematic shifts at DST transitions that appear as anomalies.",
+    "Label scarcity: without ground truth labeled anomalies it will be difficult to estimate precision/recall; manual verification required."
+  ],
+  "metrics": [
+    "Anomaly count (total) and anomaly rate (%) per sensor and overall.",
+    "Event counts: number of anomaly events, mean and max event duration (hours), mean and max peak magnitude (absolute and % above baseline).",
+    "Residual statistics: mean(residual), std(residual), median absolute deviation (MAD) per sensor.",
+    "Model fit metrics: RMSE and MAE of baseline (observed vs expected) per sensor; improvement over naive seasonal mean baseline (%).",
+    "Whiteness test results: fraction of sensors with Ljung-Box p-value > 0.05.",
+    "Coverage metrics: number/percentage of sensors excluded or heavily imputed due to missingness, number of timestamps with any sensor reporting anomalies.",
+    "Performance metrics: end-to-end runtime and memory usage for full dataset processing."
+  ],
+  "dependencies": [
+    "Accurate timezone and DST rules for Date_Time values (confirm timezone or include timezone column).",
+    "Holiday and event calendar for the city/region and date range being analyzed to contextualise spikes (optional but highly recommended).",
+    "Sensor metadata: sensor IDs to human-readable names (already in header), and ideally latitude/longitude and sensor installation/maintenance logs for root-cause analysis.",
+    "Python libraries: pandas, numpy, statsmodels (STL, SARIMAX), prophet or pmdarima (optional), scipy (stats), scikit-learn, matplotlib/plotly/seaborn for plotting.",
+    "Sufficient compute (memory/CPU) to run per-sensor STL/forecasting at hourly resolution across ~7k rows × ~80 sensors; consider parallelization if many sensors analyzed.",
+    "Decision on exclusion threshold for missingness (default 40%) and on normalization transform (log1p or none).",
+    "Access to historical baseline period (enough data covering at least several weeks/months) — row_count 7296 should be checked for adequate seasonal coverage."
+  ],
+  "required_plots": [
+    "Per-sensor time series plot (raw counts) over full range with detected anomalies marked (red) and baseline overlay (trend + seasonal).",
+    "STL decomposition per sensor: trend, seasonal (daily/weekly) and residual panels for representative sensors (top-N and user-selected).",
+    "Residuals over time with standardized residuals and threshold lines (e.g., ±3) highlighted.",
+    "Hourly-weekly heatmap (weekday vs hour) of average counts per sensor to visualise weekly/daily seasonality.",
+    "Calendar or time-heatmap of anomaly incidence (timestamps on x-axis, sensors on y-axis or aggregated) to show temporal clustering of anomalies.",
+    "Bar chart showing anomaly counts or anomaly rate per sensor (ranked) to prioritise investigation.",
+    "Histogram / QQ-plot of residuals per sensor (or aggregated) to check normality/robustness and tail behavior.",
+    "Autocorrelation (ACF) plot of residuals for a sample of sensors to validate whiteness assumption.",
+    "Event timeline plots: for each detected anomaly event, a zoomed-in multi-sensor plot showing simultaneous behavior across nearby/related sensors.",
+    "If sensor location metadata is available: map visualization with sensors coloured by recent anomaly rate or latest anomaly severity."
+  ]
+}

@@ -1,0 +1,86 @@
+[
+    {
+        "id": "1",
+        "name": "Outstanding No. 1",
+        "category": "SinglePointInsight",
+        "short_description": "Detects when the leading value in a group is significantly higher than all others.",
+        "calculation steps": "Given a group of non-negative numerical values {x} and the largest value xmax:\n1. Sort {x} in descending order.\n2. Assume the distribution follows a power-law α·i^-β, with β fixed at 0.7.\n3. Conduct regression on values in {x} without xmax using this power-law model.\n4. Model regression residuals with a Gaussian distribution H.\n5. Predict xmax using the regression model, compute residual R.\n6. Calculate significance by evaluating the p-value P(R|H)."
+    },
+    {
+        "id": "2",
+        "name": "Outstanding Last",
+        "category": "SinglePointInsight",
+        "short_description": "Detects when the lowest value is significantly smaller than all others.",
+        "calculation steps": "Given a group of numerical values:\n1. Sort values in ascending order.\n2. Fit a long-tail distribution model to all values except the smallest.\n3. Compute residual of the smallest value against this fitted distribution.\n4. Model residuals with a Gaussian distribution.\n5. Calculate significance as the p-value of the observed residual under this Gaussian model."
+    },
+    {
+        "id": "3",
+        "name": "Attribution",
+        "category": "SinglePointInsight",
+        "short_description": "Identifies when a single value accounts for at least 50% of the total in a group.",
+        "calculation steps": "For a given group of values:\n1. Compute the proportion of each value relative to the total sum of the group.\n2. Identify the leading value’s proportion.\n3. If the leading value is ≥ 50% of the group total, classify it as Attribution.\n4. Significance is quantified by testing the observed dominance against a baseline of equal distribution using a statistical p-value test."
+    },
+    {
+        "id": "4",
+        "name": "Outstanding Top 2",
+        "category": "SinglePointInsight",
+        "short_description": "Detects when the two largest values are significantly larger than the remaining values.",
+        "calculation steps": "For a given group of numerical values:\n1. Sort values in descending order.\n2. Identify the top two values and compare them with the remaining values.\n3. Fit a long-tail distribution to the values excluding the top two.\n4. Calculate the residuals of the top two values against the fitted model.\n5. Model residuals with a Gaussian distribution and compute p-values for both top values.\n6. Significance is defined as the combined p-value of the two leading values being exceptionally high compared to the rest."
+    },
+    {
+        "id": "5",
+        "name": "Evenness",
+        "category": "SinglePointInsight",
+        "short_description": "Detects when all values in a group are very similar to each other.",
+        "calculation steps": "For a given group of values:\n1. Calculate variance or another dispersion metric across all values.\n2. Define a threshold for minimal dispersion.\n3. If the variance is below the threshold, classify the group as Evenness.\n4. Compute significance by comparing the observed variance with the expected variance under a baseline distribution, using hypothesis testing."
+    },
+    {
+        "id": "6",
+        "name": "Change Point",
+        "category": "SingleShapeInsight",
+        "short_description": "Detects significant changes in a time series, either in mean value, slope, or both.",
+        "calculation steps": "For a candidate point in a time series with n preceding and n succeeding values:\n1. Compute mean of left window (Y̅_left) and right window (Y̅_right).\n2. Compute σμY = σY / √n, where σY = sqrt((Σy² / 2n) - (Σy / 2n)²).\n3. Calculate k_mean = |Y̅_left - Y̅_right| / σμY.\n4. Evaluate significance by calculating the p-value of k_mean under a Gaussian distribution N(0,1).\n5. If p-value < threshold, classify this point as a Change Point."
+    },
+    {
+        "id": "7",
+        "name": "Outlier",
+        "category": "SingleShapeInsight",
+        "short_description": "Detects unusual or extreme values in a time series.",
+        "calculation steps": "For a given time series:\n1. Establish baseline statistical model (e.g., Gaussian noise model) for expected values.\n2. For each observation, calculate deviation from the baseline expectation.\n3. Compute standardized residuals and their significance levels.\n4. Values with significance below threshold are flagged as Outliers."
+    },
+    {
+        "id": "8",
+        "name": "Trend",
+        "category": "SingleShapeInsight",
+        "short_description": "Detects an increasing or decreasing trend across a time series.",
+        "calculation steps": "For a given time series:\n1. Fit a linear regression line to the series.\n2. Compute slope of regression line.\n3. Null hypothesis H0: slope = 0; alternative hypothesis H1: slope ≠ 0.\n4. Calculate test statistic for slope coefficient and corresponding p-value.\n5. If p-value < threshold, classify series as exhibiting a significant trend (upward or downward)."
+    },
+    {
+        "id": "9",
+        "name": "Seasonality",
+        "category": "SingleShapeInsight",
+        "short_description": "Detects repeating cycles or periodic patterns in a time series.",
+        "calculation steps": "For a given time series:\n1. Apply Fourier transform or autocorrelation to identify repeating cycles.\n2. Detect dominant frequencies that correspond to cycles.\n3. Null hypothesis: no repeating structure (pure noise).\n4. Evaluate significance of detected cycle using hypothesis testing against noise baseline.\n5. If periodicity is statistically significant, classify as Seasonality."
+    },
+    {
+        "id": "10",
+        "name": "2D Clustering",
+        "category": "CompoundInsight",
+        "short_description": "Groups data points into clusters in a 2D space defined by two measures.",
+        "calculation steps": "For two numerical measures X and Y:\n1. Construct scatterplot with points (X,Y).\n2. Apply clustering algorithm such as k-means or density-based clustering to identify groups.\n3. Null hypothesis: points distributed randomly without clusters.\n4. Evaluate significance of detected clusters using cluster validity indices (e.g., silhouette score).\n5. If clusters are statistically meaningful, classify as 2D Clustering."
+    },
+    {
+        "id": "11",
+        "name": "Correlation",
+        "category": "CompoundInsight",
+        "short_description": "Detects correlation between two time series.",
+        "calculation steps": "For two time series X and Y with n points:\n1. Compute Pearson’s correlation coefficient:\n   r = (Σ(xi·yi) - (Σxi)(Σyi)/n) / sqrt((Σxi² - (Σxi)²/n) * (Σyi² - (Σyi)²/n)).\n2. Null hypothesis H0: ρ = 0; alternative hypothesis H1: ρ ≠ 0.\n3. Calculate t-statistic = r * sqrt((n-2)/(1-r²)).\n4. Compare t-statistic against t-distribution with n-2 degrees of freedom.\n5. Calculate p-value; lower p-value means higher significance of correlation."
+    },
+    {
+        "id": "12",
+        "name": "Cross-Measure Correlation",
+        "category": "CompoundInsight",
+        "short_description": "Detects correlation between two different measures across a dataset.",
+        "calculation steps": "For two numerical measures M1 and M2:\n1. Collect paired values of M1 and M2 across observations.\n2. Compute Pearson correlation coefficient for M1 and M2 using same formula as for time series.\n3. Null hypothesis H0: no correlation between measures.\n4. Calculate test statistic and corresponding p-value.\n5. If p-value < threshold, classify as Cross-Measure Correlation."
+    }
+]

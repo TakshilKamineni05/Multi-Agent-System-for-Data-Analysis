@@ -1,0 +1,17 @@
+2025-08-24 15:09:24,521 INFO Request POST https://api.e2b.app/sandboxes
+2025-08-24 15:09:25,229 INFO HTTP Request: POST https://api.e2b.app/sandboxes "HTTP/1.1 201 Created"
+2025-08-24 15:09:25,229 INFO Response 201
+2025-08-24 15:09:25,835 INFO Request: POST https://49983-iwsw0kw6lwdveljak5po9.e2b.app/files
+2025-08-24 15:09:26,863 INFO Response: 200 https://49983-iwsw0kw6lwdveljak5po9.e2b.app/files
+2025-08-24 15:09:26,863 INFO HTTP Request: POST https://49983-iwsw0kw6lwdveljak5po9.e2b.app/files?username=user&path=%2Fworkspace%2Fdata%2Fpedestrian_data_tabulated.csv "HTTP/1.1 200 OK"
+2025-08-24 15:09:26,864 INFO Uploaded dataset to sandbox: /workspace/data/pedestrian_data_tabulated.csv
+2025-08-24 15:09:26,864 INFO Request: POST https://49999-iwsw0kw6lwdveljak5po9.e2b.app/execute
+2025-08-24 15:09:27,450 INFO Response: 200 https://49999-iwsw0kw6lwdveljak5po9.e2b.app/execute
+2025-08-24 15:09:27,450 INFO HTTP Request: POST https://49999-iwsw0kw6lwdveljak5po9.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:09:30,196 INFO Installed packages: ['scikit-learn']
+2025-08-24 15:09:30,196 INFO Request: POST https://49999-iwsw0kw6lwdveljak5po9.e2b.app/execute
+2025-08-24 15:09:30,398 INFO Response: 200 https://49999-iwsw0kw6lwdveljak5po9.e2b.app/execute
+2025-08-24 15:09:30,399 INFO HTTP Request: POST https://49999-iwsw0kw6lwdveljak5po9.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:09:30,994 INFO Request DELETE https://api.e2b.app/sandboxes/iwsw0kw6lwdveljak5po9
+2025-08-24 15:09:31,427 INFO HTTP Request: DELETE https://api.e2b.app/sandboxes/iwsw0kw6lwdveljak5po9 "HTTP/1.1 204 No Content"
+2025-08-24 15:09:31,427 INFO Response 204

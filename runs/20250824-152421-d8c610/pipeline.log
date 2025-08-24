@@ -1,0 +1,35 @@
+2025-08-24 15:24:22,998 INFO Request POST https://api.e2b.app/sandboxes
+2025-08-24 15:24:23,722 INFO HTTP Request: POST https://api.e2b.app/sandboxes "HTTP/1.1 201 Created"
+2025-08-24 15:24:23,722 INFO Response 201
+2025-08-24 15:24:24,348 INFO Request: POST https://49983-iqnxqn6ewp33o1ve7n37y.e2b.app/files
+2025-08-24 15:24:25,458 INFO Response: 200 https://49983-iqnxqn6ewp33o1ve7n37y.e2b.app/files
+2025-08-24 15:24:25,458 INFO HTTP Request: POST https://49983-iqnxqn6ewp33o1ve7n37y.e2b.app/files?username=user&path=%2Fworkspace%2Fdata%2Fpedestrian_data_tabulated.csv "HTTP/1.1 200 OK"
+2025-08-24 15:24:25,458 INFO Uploaded dataset to sandbox: /workspace/data/pedestrian_data_tabulated.csv
+2025-08-24 15:24:25,459 INFO Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:24:25,862 INFO Response: 200 https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:24:25,862 INFO HTTP Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:24:28,410 INFO Installed packages: ['scikit-learn']
+2025-08-24 15:24:28,410 INFO Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:24:28,575 INFO Response: 200 https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:24:28,575 INFO HTTP Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:25:05,817 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:26:13,233 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:26:13,432 INFO Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:26:13,605 INFO Response: 200 https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:26:13,605 INFO HTTP Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:26:52,663 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:28:40,778 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:28:40,975 INFO Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:28:41,206 INFO Response: 200 https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:28:41,206 INFO HTTP Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute "HTTP/1.1 200 OK"
+2025-08-24 15:32:20,172 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:33:26,472 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:33:26,669 INFO Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:33:26,963 INFO Response: 502 https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:33:26,963 INFO HTTP Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute "HTTP/1.1 502 Bad Gateway"
+2025-08-24 15:33:49,610 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:35:13,685 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-24 15:35:13,698 INFO Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:35:13,871 INFO Response: 502 https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute
+2025-08-24 15:35:13,871 INFO HTTP Request: POST https://49999-iqnxqn6ewp33o1ve7n37y.e2b.app/execute "HTTP/1.1 502 Bad Gateway"
+2025-08-24 15:35:35,673 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"

@@ -1,0 +1,63 @@
+{
+  "steps": [
+    "Ingest & validate data: load CSV/table, parse Date_Time into a timezone-aware datetime, verify row_count (7296) and column types match schema, and create a canonical index (datetime).",
+    "Filter sensors & handle missingness: compute per-sensor missing rate from null_counts. Exclude or mark sensors with >30% missing for automated modeling; keep others for exploratory analysis. Record sensors excluded.",
+    "Resample & align series: confirm Time is hourly; if needed resample all series to a common frequency (hourly) using sum/mean depending on counting semantics. Fill any duplicate timestamps (aggregate) and sort by datetime.",
+    "Impute short gaps: for small gaps (<=3 consecutive hours) impute using interpolation or rolling median; for larger gaps leave as NaN and exclude those timestamps from model fitting for that sensor.",
+    "Exploratory analysis for seasonality & trends: compute and visualize aggregated series (city-wide and per-sensor) to inspect daily, weekly and yearly patterns (autocorrelation, periodograms). Produce hourly-of-day and day-of-week profiles.",
+    "Select baseline model for expected value per sensor: prefer robust seasonal-trend decomposition (STL with seasonal period=24 for daily and optionally period=168 for weekly) or LOESS/rolling-median baseline for sensors with nonstationary behaviour. Optionally evaluate Prophet or SARIMA for sensors requiring stronger modeling.",
+    "Fit baseline per sensor: for each sensor with adequate data, fit seasonal+trend model (STL robust=True) producing trend, seasonal, and residual components. If sensor shows multi-seasonality, fit nested decompositions (daily + weekly).",
+    "Compute standardized residuals: for each observation compute residual = observed - (trend + seasonal). Calculate robust scale (MAD) or residual standard deviation and produce standardized residuals (z_resid = residual / robust_sigma).",
+    "Determine outlier threshold and multiple-testing control: use absolute standardized residual threshold (default |z_resid| >= 3.0) and complement with robust thresholding (MAD > 3.5). Apply Benjamini-Hochberg FDR correction to per-sensor p-values (if converting z to p-values) to control false discoveries across timestamps/sensors; keep FDR q <= 0.05.",
+    "Flag outliers and classify: label each timestamp as Outlier (positive spike, negative drop), and classify by type (isolated spike, sustained deviation > N hours, systemic event if many sensors simultaneously exceed threshold). Record magnitude, z-score, duration.",
+    "Aggregate & contextualize outliers: produce summaries per sensor (count of outliers, outlier rate, mean magnitude), per day (dates with many sensors flagged), and city-wide event lists. Cross-reference with holidays, major events, and weather if available.",
+    "Quality checks & validation: sample flagged outliers and review time-series plots; if labeled events or domain feedback exist, compute precision/recall. Re-tune thresholds or model hyperparameters for acceptable false positive rate.",
+    "Visualize & report: produce required plots (see required_plots) and export per-sensor CSV with timestamp, count, fitted baseline, residual, z_resid, outlier flag, and classification.",
+    "Productionize & monitoring: wrap pipeline into reproducible notebook/script, add scheduled runs, monitor sensor missingness and drift (change in baseline), and implement alerting for sudden increases in outlier rate."
+  ],
+  "acceptance_criteria": [
+    "Pipeline runs end-to-end and produces an output table for every sensor with <30% missing: columns [datetime, observed, fitted_baseline, trend, seasonal, residual, z_resid, outlier_flag, outlier_type].",
+    "At least 90% of sensors with missingness <=30% successfully fit the baseline model and produce residuals.",
+    "Outlier detection produces per-sensor outlier rate summary and daily aggregated event list; visualizations for top 20 highest-traffic sensors are generated.",
+    "Outliers are actionable: each flagged timestamp includes magnitude and classification (spike/drop/systemic) and links to contextual info (holiday/event tags if available).",
+    "Multiple-testing is controlled (FDR q <= 0.05) or a documented robust thresholding method (MAD or |z| >= 3) is applied and justified.",
+    "Basic validation: for a sample of flagged timestamps (n >= 50), domain reviewer confirms >= 80% are meaningful anomalies or explainable events (or thresholds are adjusted accordingly)."
+  ],
+  "risks": [
+    "High or non-random missingness per sensor (many sensors have >30% or much higher nulls) causing biased baseline estimates or exclusion of important locations.",
+    "Sensor drift and calibration changes over time may be mistaken for trends or produce many false positives if not explicitly modeled.",
+    "Seasonal events (holidays, city events) create legitimate spikes that may be flagged as outliers without event metadata for context.",
+    "Daylight saving time or timezone mismatches could produce apparent anomalies at transition hours.",
+    "Multiple comparisons across many sensors and timestamps inflate false positive detections if multiple-testing correction is not applied.",
+    "Heterogeneous sensor behaviour: a single modeling approach may not suit all sensors (some are low-count, some very busy), requiring per-sensor tuning.",
+    "Imputation of gaps may hide or create false anomalies if not handled conservatively."
+  ],
+  "metrics": [
+    "Number of sensors processed and percent excluded due to missingness (>30% missing).",
+    "Total number of outliers detected and outlier rate per sensor (outliers / total observations).",
+    "Distribution of standardized residuals (mean, std, MAD) and percent of residuals beyond thresholds (|z|>=3).",
+    "Time to run baseline fitting and outlier detection per sensor (compute/runtime performance).",
+    "Coverage of baseline fitting: percent of timestamps with fitted baseline available per sensor.",
+    "Agreement with labeled events (if available): precision, recall, F1 for flagged outliers.",
+    "Proportion of systemic events (dates/times where >= X sensors flagged simultaneously).",
+    "Seasonal variance explained: percent variance attributed to seasonal component vs residual for each sensor."
+  ],
+  "dependencies": [
+    "Raw pedestrian counts dataset (the provided table) and any periodic updates.",
+    "Sensor metadata (location, sensor type, installation/removal dates) to interpret spatial patterns and missingness.",
+    "Holidays and events calendar for the city (for contextualizing spikes).",
+    "Python libraries: pandas, numpy, statsmodels (STL), scipy, scikit-learn, statsmodels.tsa, matplotlib/plotly; optionally prophet or fbprophet for complex series.",
+    "Sufficient compute (CPU/RAM) to fit STL or time-series models per sensor in reasonable time; parallelization framework if scaling to many sensors.",
+    "Domain expert (transport/urban planning) to validate flagged outliers and tune thresholds."
+  ],
+  "required_plots": [
+    "Per-sensor time series with detected outliers highlighted (top 20 busiest sensors as priority).",
+    "Example STL decomposition plots (observed, trend, seasonal, residual) for representative sensors (busy, sparse, noisy).",
+    "Heatmap / raster of sensors (rows) vs time (columns) where cells indicate outlier flags (to spot systemic events).",
+    "Hourly-of-day and day-of-week seasonal profiles (mean ± CI) with outliers overlaid to show deviations from normal patterns.",
+    "Distribution plot of standardized residuals and annotated threshold lines (|z|=3 or MAD threshold).",
+    "Scatter or time-aligned plot showing number of sensors flagged per timestamp (city-wide anomaly timeline) with holidays/events annotated.",
+    "Spatial map of sensors colored by total outlier count or outlier rate (requires sensor geolocation metadata).",
+    "Summary barplots: top sensors by outlier count and by average outlier magnitude; timeline of top aggregated events (date, peak sensors)."
+  ]
+}
