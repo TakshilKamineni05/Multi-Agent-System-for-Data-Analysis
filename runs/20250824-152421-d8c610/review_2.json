@@ -1,0 +1,26 @@
+{
+  "approved": false,
+  "issues": [
+    "No outputs produced: stdout, stderr and artifacts are all empty, so nothing was generated or persisted.",
+    "For each sensor there is no time-indexed expected baseline or residual series persisted (Acceptance criterion 1 not satisfied).",
+    "No anomaly flags exist for timestamp-sensor pairs and no anomaly event windows were produced (Acceptance criterion 2 not satisfied).",
+    "No residual diagnostics were produced: no decomposition plots, no Ljung-Box whiteness test results; therefore cannot verify residual mean ≈ 0, lack of seasonality, or >80% sensors passing whiteness check (Acceptance criterion 3 not satisfied).",
+    "Anomaly rate configuration or resulting overall anomaly rate is not reported; no warnings or suggested parameter adjustments were provided when rate falls outside 0.1%–5% (Acceptance criterion 4 not satisfied).",
+    "Missing-data handling was not reported: sensors with >40% missing data were not identified/reported, and no imputation counts or methods logged (Acceptance criterion 5 not satisfied).",
+    "Visual outputs are missing: no per-sensor decomposition plots with anomaly markers, no weekly-hour heatmaps, no anomalies-by-sensor summary bar chart (Acceptance criterion 6 not satisfied).",
+    "No sample of flagged anomalies (raw and detrended plots) was produced for manual review; requirement of at least 20 examples (or all if fewer) is unmet (Acceptance criterion 7 not satisfied).",
+    "No persisted artifacts or filenames/formats provided; reproducibility and inspection impossible."
+  ],
+  "change_requests": [
+    "Produce and persist for every analyzed sensor: a time-indexed expected baseline series and a time-indexed residual series. Persist as CSV/Parquet per sensor (e.g., outputs/baseline_<sensor>.parquet, outputs/residual_<sensor>.parquet) and include timestamp column.",
+    "Generate anomaly flags (boolean) for every timestamp-sensor pair and persist a combined file (e.g., outputs/anomaly_flags.parquet). Group contiguous flagged timestamps into anomaly events and persist an events table with start_time, end_time, duration, peak_magnitude, integrated_excess; include sensor id.",
+    "Run residual diagnostics for each sensor: produce decomposition plots (trend/seasonality/residual) with anomaly markers and save images; compute Ljung-Box test on residuals and export test statistics and p-values. Ensure residual mean ~0. Report percentage of sensors passing Ljung-Box p > 0.05 and include notes for sensors that fail. Provide representative decomposition plots for both passing and failing sensors.",
+    "Implement anomaly rate configuration with a default setting that results in overall anomaly rate between 0.1% and 5%. After detection, compute actual overall anomaly rate; if outside [0.1%,5%], emit a warning and provide suggested parameter adjustments (e.g., change threshold, change contamination or alpha). Persist the configuration used in a metadata file.",
+    "Identify sensors with >40% missing data and either exclude them from analysis (log exclusion) or impute missing values explicitly. For imputations, log the method used per sensor (forward-fill, interpolation, model-based) and counts of imputed points. Persist a missing_data_report.csv summarizing missing fractions and actions taken.",
+    "Produce required visual outputs and persist them: per-sensor time series decomposition images with anomaly markers, weekly-hour heatmaps (e.g., heatmaps/weekly_hour_<sensor>.png or aggregated), and an anomalies-by-sensor summary bar chart (showing counts or rates).",
+    "Save a sample of flagged anomalies for manual review: at least 20 examples (or all if fewer). For each example include raw and detrended plots (images) and a CSV listing the sample examples with timestamps, sensor id, anomaly flag, residual, baseline, and any other relevant fields.",
+    "Ensure all artifacts are written to the artifacts directory and included in the run output. Add a brief run report (PDF or markdown) summarizing results, key diagnostics, warnings, and locations of persisted artifacts.",
+    "Add unit/integration checks validating: (a) presence of persisted baseline/residual per sensor, (b) anomaly flags file existence and consistency, (c) Ljung-Box results summary and pass rate calculation, and (d) visual artifact files. Fail the run with clear error messages if any required outputs are missing."
+  ],
+  "summary": "The execution produced no outputs or artifacts. None of the acceptance criteria were met. Please implement the listed changes to produce persisted baselines/residuals, per-timestamp anomaly flags and grouped events, residual diagnostics including Ljung-Box tests, configurable anomaly-rate reporting with warnings, missing-data reporting/imputation logging, required visualizations, and a saved sample of flagged anomalies. Ensure all artifacts are persisted and add checks to validate their presence."
+}
