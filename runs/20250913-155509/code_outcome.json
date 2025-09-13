@@ -1,0 +1,175 @@
+{
+  "results": [
+    {
+      "insight_id": "1",
+      "insight_name": "Outstanding No. 1",
+      "detected": false,
+      "details": {
+        "column": "Year",
+        "count": 7296,
+        "min": 2022.0,
+        "max": 2022.0,
+        "mean": 2022.0,
+        "std": 0.0,
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "2",
+      "insight_name": "Outstanding Last",
+      "detected": false,
+      "details": {
+        "column": "Year",
+        "count": 7296,
+        "min": 2022.0,
+        "max": 2022.0,
+        "mean": 2022.0,
+        "std": 0.0,
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "3",
+      "insight_name": "Attribution",
+      "detected": false,
+      "details": {
+        "column": "Year",
+        "count": 7296,
+        "min": 2022.0,
+        "max": 2022.0,
+        "mean": 2022.0,
+        "std": 0.0,
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "4",
+      "insight_name": "Outstanding Top 2",
+      "detected": false,
+      "details": {
+        "column": "Year",
+        "count": 7296,
+        "min": 2022.0,
+        "max": 2022.0,
+        "mean": 2022.0,
+        "std": 0.0,
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "5",
+      "insight_name": "Evenness",
+      "detected": false,
+      "details": {
+        "column": "Year",
+        "count": 7296,
+        "min": 2022.0,
+        "max": 2022.0,
+        "mean": 2022.0,
+        "std": 0.0,
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "6",
+      "insight_name": "Change Point",
+      "detected": false,
+      "details": {
+        "time_column": "Date_Time",
+        "value_column": "Year",
+        "n_points": 7296,
+        "first_time": "2022-01-01 00:00:00",
+        "last_time": "2022-10-31 23:00:00",
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "7",
+      "insight_name": "Outlier",
+      "detected": false,
+      "details": {
+        "time_column": "Date_Time",
+        "value_column": "Year",
+        "n_points": 7296,
+        "first_time": "2022-01-01 00:00:00",
+        "last_time": "2022-10-31 23:00:00",
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "8",
+      "insight_name": "Trend",
+      "detected": false,
+      "details": {
+        "time_column": "Date_Time",
+        "value_column": "Year",
+        "n_points": 7296,
+        "first_time": "2022-01-01 00:00:00",
+        "last_time": "2022-10-31 23:00:00",
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "9",
+      "insight_name": "Seasonality",
+      "detected": false,
+      "details": {
+        "time_column": "Date_Time",
+        "value_column": "Year",
+        "n_points": 7296,
+        "first_time": "2022-01-01 00:00:00",
+        "last_time": "2022-10-31 23:00:00",
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "10",
+      "insight_name": "2D Clustering",
+      "detected": false,
+      "details": {
+        "x": "Year",
+        "y": "Mdate",
+        "n_points": 7296,
+        "pearson_r": NaN,
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "11",
+      "insight_name": "Correlation",
+      "detected": false,
+      "details": {
+        "x": "Year",
+        "y": "Mdate",
+        "n_points": 7296,
+        "pearson_r": NaN,
+        "llm_comment": ""
+      },
+      "error": null
+    },
+    {
+      "insight_id": "12",
+      "insight_name": "Cross-Measure Correlation",
+      "detected": false,
+      "details": {
+        "x": "Year",
+        "y": "Mdate",
+        "n_points": 7296,
+        "pearson_r": NaN,
+        "llm_comment": ""
+      },
+      "error": null
+    }
+  ],
+  "errors": []
+}
