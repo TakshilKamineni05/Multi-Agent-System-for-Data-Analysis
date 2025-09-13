@@ -4,8 +4,8 @@ import json
 from dataclasses import asdict
 from typing import Any, Dict, List
 
-from ..core.io import load_catalog
-from ..core.schemas import PlanItem, Profile
+from src.core.io import load_catalog
+from src.core.schemas import PlanItem, Profile
 
 
 ROLE_ALIASES = {

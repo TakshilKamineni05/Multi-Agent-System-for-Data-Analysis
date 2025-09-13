@@ -6,9 +6,9 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
-from ..core.io import to_abs
-from ..core.logging import get_logger
-from ..core.schemas import EvalReport, InsightResult, PlanItem
+from src.core.io import to_abs
+from src.core.logging import get_logger
+from src.core.schemas import EvalReport, InsightResult, PlanItem
 
 
 def check_structural(result: InsightResult, expected_metrics: List[str]) -> Tuple[bool, List[str]]:

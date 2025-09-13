@@ -6,10 +6,10 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
-from ..core.io import write_text
-from ..core.logging import get_logger
-from ..core.schemas import InsightResult, PlanItem
-from ..integrations.e2b import E2BSession
+from src.core.io import write_text
+from src.core.logging import get_logger
+from src.core.schemas import InsightResult, PlanItem
+from src.integrations.e2b import E2BSession
 
 LIB_IMPORT_RE = re.compile(r"^(?:from\s+([\w\.]+)\s+import\s+([\w\*,\s]+)|import\s+([\w\.]+))", re.MULTILINE)
 

@@ -5,9 +5,9 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Dict, List
 
-from ..core.io import write_json, write_text
-from ..core.logging import get_logger
-from ..core.schemas import InsightResult, PlanItem
+from src.core.io import write_json, write_text
+from src.core.logging import get_logger
+from src.core.schemas import InsightResult, PlanItem
 
 
 def render_report(insights: List[InsightResult], plans: List[PlanItem], catalog: Dict, run_dir: Path) -> None:

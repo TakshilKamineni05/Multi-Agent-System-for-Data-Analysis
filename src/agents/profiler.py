@@ -7,7 +7,7 @@ from typing import Any, Dict, List
 
 import pandas as pd
 
-from ..core.schemas import ColumnInfo, Profile
+from src.core.schemas import ColumnInfo, Profile
 
 
 INFER_NUMERIC = {"int64", "float64", "int32", "float32"}

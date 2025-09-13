@@ -6,15 +6,15 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Dict, List
 
-from ..core.io import ensure_dir, load_catalog, new_run_dir, read_json, to_abs, write_json
-from ..core.logging import get_logger
-from ..core.schemas import InsightResult, PlanItem, Profile
-from ..integrations.e2b import E2BSession
-from .profiler import profile_csv
-from .planner import make_plan
-from .coder import run_plan_item
-from .evaluator import evaluate_insight
-from .reporter import render_report
+from src.core.io import ensure_dir, load_catalog, new_run_dir, read_json, to_abs, write_json
+from src.core.logging import get_logger
+from src.core.schemas import InsightResult, PlanItem, Profile
+from src.integrations.e2b import E2BSession
+from src.agents.profiler import profile_csv
+from src.agents.planner import make_plan
+from src.agents.coder import run_plan_item
+from src.agents.evaluator import evaluate_insight
+from src.agents.reporter import render_report
 
 
 def main() -> None:

@@ -8,8 +8,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Dict, List, Optional, Tuple
 
-from ..core.logging import get_logger
-from ..core.io import ensure_dir
+from src.core.logging import get_logger
+from src.core.io import ensure_dir
 
 
 @dataclass
@@ -128,16 +128,13 @@ class E2BSession:
             except Exception:
                 pass
         try:
-            from langchain_experimental.tools import E2BDataAnalysisTool  # type: ignore
-        except Exception:
-            try:
-                # older/newer import path attempt
-                from langchain_community.tools.e2b import E2BDataAnalysisTool  # type: ignore
-            except Exception:
-                self.logger.warning("E2BDataAnalysisTool not available; using fallback execution.")
-                self._use_fallback = True
-                self._tool = None
-                return
+            from langchain_community.tools import E2BDataAnalysisTool
+        except Exception as e:
+            self.logger.error("E2BDataAnalysisTool not available; using fallback execution.")
+            self.logger.error(e)
+            self._use_fallback = True
+            self._tool = None
+            return
         # Prepare environment
         env_vars = {**os.environ, **self.env}
         self._tool = E2BDataAnalysisTool(
