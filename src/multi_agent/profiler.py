@@ -1,10 +1,12 @@
 from __future__ import annotations
 
 import json
+import warnings
 from dataclasses import dataclass
 from typing import Any, Dict, List, Optional
 
 import pandas as pd
+from langchain.chat_models import init_chat_model
 
 
 @dataclass
@@ -48,6 +50,40 @@ class Profiler:
         if not dt_cols:
             notes.append("No obvious datetime column detected. Time-series insights may be limited.")
 
+        # LLM-powered commentary
+        try:
+            llm = init_chat_model("openai:gpt-4.1-mini")
+            sys = {
+                "role": "system",
+                "content": (
+                    "You are a data profiling assistant. Given a dataset schema summary, "
+                    "provide 2-4 short bullet notes about potential analysis opportunities "
+                    "and risks (missing datetime/numeric, likely preprocessing). Keep concise."
+                ),
+            }
+            usr = {
+                "role": "user",
+                "content": (
+                    f"Dataset path: {self.dataset_path}\n"
+                    f"Rows: {n_rows}, Cols: {n_cols}\n"
+                    f"Columns: {list(df.columns)}\n"
+                    f"DTypes: {dtypes}\n"
+                    f"Numeric columns: {numeric_cols}\n"
+                    f"Datetime-like columns: {dt_cols}"
+                ),
+            }
+            msg = llm.invoke([sys, usr])
+            text = str(getattr(msg, "content", "")).strip()
+            if text:
+                # Split by lines
+                for line in text.splitlines():
+                    line = line.strip("- •* ").strip()
+                    if line:
+                        notes.append(line)
+        except Exception as _:
+            # Best-effort only; ignore LLM failures
+            pass
+
         return ProfileReport(
             dataset_path=self.dataset_path,
             n_rows=n_rows,
@@ -68,7 +104,13 @@ class Profiler:
     def _looks_datetime_like(series: pd.Series) -> bool:
         if series.dtype == object:
             try:
-                pd.to_datetime(series, errors="raise")
+                with warnings.catch_warnings():
+                    warnings.filterwarnings(
+                        "ignore",
+                        message="Could not infer format, so each element will be parsed individually, falling back to `dateutil`.",
+                        category=UserWarning,
+                    )
+                    pd.to_datetime(series, errors="raise")
                 return True
             except Exception:
                 return False

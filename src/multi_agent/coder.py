@@ -2,8 +2,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from typing import Any, Dict, List, Tuple
+import warnings
 
 import pandas as pd
+from langchain.chat_models import init_chat_model
 
 from .planner import Plan, PlanItem
 from .profiler import ProfileReport
@@ -33,6 +35,28 @@ class Coder:
 
     def __init__(self, dataset_path: str):
         self.dataset_path = dataset_path
+
+    def _llm_comment(self, insight_name: str, details: Dict[str, Any]) -> str:
+        """Ask an LLM for a brief comment or next-step tip for the computed details.
+        Best-effort; returns empty string on failure.
+        """
+        try:
+            llm = init_chat_model("openai:gpt-4.1-mini")
+            sys = {
+                "role": "system",
+                "content": (
+                    "You are a data analysis assistant. Provide ONE short sentence of guidance "
+                    "for the given computed stats towards detecting the named insight."
+                ),
+            }
+            usr = {
+                "role": "user",
+                "content": f"Insight: {insight_name}\nDetails: {details}",
+            }
+            msg = llm.invoke([sys, usr])
+            return str(getattr(msg, "content", "")).strip()[:300]
+        except Exception:
+            return ""
 
     def run(self, profile: ProfileReport, plan: Plan, max_attempts: int = 2) -> CodeOutcome:
         df = pd.read_csv(self.dataset_path)
@@ -96,6 +120,8 @@ class Coder:
             "mean": float(series.mean()),
             "std": float(series.std(ddof=0)) if series.count() > 0 else 0.0,
         }
+        # LLM comment
+        details["llm_comment"] = self._llm_comment(it.insight_name, details)
         # Placeholder: do not claim detection yet; evaluator/spec to define thresholds later
         detected = False
         return InsightResult(it.insight_id, it.insight_name, detected, details)
@@ -108,7 +134,13 @@ class Coder:
         # Try to parse datetime if needed
         dfx = df[[tcol, ncol]].dropna().copy()
         try:
-            dfx[tcol] = pd.to_datetime(dfx[tcol])
+            with warnings.catch_warnings():
+                warnings.filterwarnings(
+                    "ignore",
+                    message="Could not infer format, so each element will be parsed individually, falling back to `dateutil`.",
+                    category=UserWarning,
+                )
+                dfx[tcol] = pd.to_datetime(dfx[tcol])
         except Exception:
             pass
         dfx = dfx.sort_values(by=tcol)
@@ -119,6 +151,7 @@ class Coder:
             "first_time": str(dfx[tcol].iloc[0]) if len(dfx) else None,
             "last_time": str(dfx[tcol].iloc[-1]) if len(dfx) else None,
         }
+        details["llm_comment"] = self._llm_comment(it.insight_name, details)
         detected = False
         return InsightResult(it.insight_id, it.insight_name, detected, details)
 
@@ -127,12 +160,23 @@ class Coder:
             raise ValueError("At least two numeric columns are required")
         c1, c2 = profile.numeric_columns[:2]
         dfx = df[[c1, c2]].dropna()
-        corr = float(dfx[c1].corr(dfx[c2])) if len(dfx) > 1 else 0.0
+        if len(dfx) > 1:
+            s1 = dfx[c1]
+            s2 = dfx[c2]
+            # Avoid numpy warnings when either series has zero variance
+            if s1.nunique() <= 1 or s2.nunique() <= 1:
+                corr = 0.0
+            else:
+                corr_val = s1.corr(s2)
+                corr = float(corr_val) if pd.notna(corr_val) else 0.0
+        else:
+            corr = 0.0
         details = {
             "x": c1,
             "y": c2,
             "n_points": int(len(dfx)),
             "pearson_r": corr,
         }
+        details["llm_comment"] = self._llm_comment(it.insight_name, details)
         detected = False
         return InsightResult(it.insight_id, it.insight_name, detected, details)

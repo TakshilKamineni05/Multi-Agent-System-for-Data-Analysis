@@ -4,7 +4,7 @@ from typing import Any, Iterable
 
 from langgraph.types import Command
 
-from .pipeline import Pipeline
+from pipeline import Pipeline
 
 
 def _render_content(content: Any) -> str:
@@ -78,10 +78,19 @@ if __name__ == "__main__":
     parser.add_argument("--mode", choices=["pipeline", "example"], default="pipeline", help="Run mode")
     parser.add_argument("--dataset", default="pedestrian_data_tabulated.csv", help="Path to dataset CSV")
     parser.add_argument("--insights", default="insights.json", help="Path to insights JSON")
+    parser.add_argument("--module", default=None, help="Module path for example mode (e.g., src.example or example)")
     args = parser.parse_args()
 
     if args.mode == "example":
-        run_graph("src.example")
+        module = args.module
+        if not module:
+            # Try package-first, then local module name
+            try:
+                importlib.import_module("src.example")
+                module = "src.example"
+            except Exception:
+                module = "example"
+        run_graph(module)
     else:
         pipe = Pipeline(dataset_path=args.dataset, insights_path=args.insights)
         result = pipe.run()

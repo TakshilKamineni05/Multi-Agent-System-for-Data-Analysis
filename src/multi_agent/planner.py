@@ -3,6 +3,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Dict, List, Literal, Optional
 
+from langchain.chat_models import init_chat_model
+
 from .profiler import ProfileReport
 
 
@@ -75,5 +77,38 @@ class Planner:
 
         if not items:
             notes.append("No insights provided.")
+
+        # LLM step: refine rationales and add guidance
+        try:
+            llm = init_chat_model("openai:gpt-4.1-mini")
+            sys = {
+                "role": "system",
+                "content": (
+                    "You are an analysis planner. Given dataset profile hints and a list of planned/" 
+                    "skipped insights with rationales, provide 2-4 concise notes to improve the plan. "
+                    "Do not change statuses; give tips (which columns to use, missing data handling)."
+                ),
+            }
+            plan_summary = [
+                {"insight": it.insight_name, "status": it.status, "why": it.rationale}
+                for it in items
+            ]
+            usr = {
+                "role": "user",
+                "content": (
+                    f"Numeric columns: {numeric_cols}\n"
+                    f"Datetime-like columns: {dt_cols}\n"
+                    f"Plan: {plan_summary}"
+                ),
+            }
+            msg = llm.invoke([sys, usr])
+            text = str(getattr(msg, "content", "")).strip()
+            if text:
+                for line in text.splitlines():
+                    line = line.strip("- •* ").strip()
+                    if line:
+                        notes.append(line)
+        except Exception:
+            pass
 
         return Plan(items=items, notes=notes)

@@ -6,10 +6,11 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Optional
 
-from .agents.profiler import Profiler
-from .agents.planner import Planner
-from .agents.coder import Coder
-from .agents.evaluator import Evaluator
+from multi_agent.profiler import Profiler
+from multi_agent.planner import Planner
+from multi_agent.coder import Coder
+from multi_agent.evaluator import Evaluator
+from multi_agent.summary import SummaryAgent
 
 
 class Pipeline:
@@ -27,15 +28,26 @@ class Pipeline:
     def run(self, max_iterations: int = 2) -> Dict:
         insights = self.load_insights()
 
-        # 1) Profiler -> Evaluator
+        # 1) Profiler -> Evaluator (iterate lightly)
         profiler = Profiler(self.dataset_path)
         profile = profiler.run()
         fb_profile = self.evaluator.review_profile(profile)
+        p_iters = 1
+        while not fb_profile.ok and p_iters < max_iterations:
+            # For now, rerun once; future: adjust profiler sampling/logic per feedback
+            profile = profiler.run()
+            fb_profile = self.evaluator.review_profile(profile)
+            p_iters += 1
 
-        # 2) Planner -> Evaluator (may iterate, but keep minimal for now)
+        # 2) Planner -> Evaluator (iterate lightly)
         planner = Planner(insights)
         plan = planner.run(profile)
         fb_plan = self.evaluator.review_plan(plan)
+        pl_iters = 1
+        while not fb_plan.ok and pl_iters < max_iterations:
+            plan = planner.run(profile)
+            fb_plan = self.evaluator.review_plan(plan)
+            pl_iters += 1
 
         # 3) Coder -> Evaluator loop (iterate until ok or max_iterations)
         coder = Coder(self.dataset_path)
@@ -48,6 +60,10 @@ class Pipeline:
             outcome = coder.run(profile, plan)
             fb_code = self.evaluator.review_code(plan, outcome)
             iters += 1
+
+        # 4) Summary agent aggregates everything
+        summarizer = SummaryAgent()
+        summary = summarizer.run(profile, plan, outcome, fb_profile, fb_plan, fb_code)
 
         # Persist artifacts
         self._save_json("profile.json", asdict(profile))
@@ -62,6 +78,7 @@ class Pipeline:
             "errors": outcome.errors,
         })
         self._save_json("feedback_code.json", asdict(fb_code))
+        self._save_json("summary.json", asdict(summary))
 
         return {
             "profile": asdict(profile),
@@ -76,6 +93,7 @@ class Pipeline:
                 "errors": outcome.errors,
             },
             "feedback_code": asdict(fb_code),
+            "summary": asdict(summary),
             "runs_dir": str(self.runs_dir),
         }
 
