@@ -1,0 +1,29 @@
+{
+  "version": "0.2",
+  "globals": { "min_rows": 30, "alpha": 0.05, "top_k": 5, "max_runtime_s": 45 },
+  "insights": [
+    {
+      "id": "trend_basic",
+      "name": "Time trend",
+      "category": "trend",
+      "description": "Detect monotone trend over time for a chosen numeric column.",
+      "requirements": {
+        "columns_needed": ["time", "value"],
+        "roles": { "time": ["date", "time", "timestamp"], "value": [] },
+        "types": { "time": "datetime", "value": "numeric" },
+        "min_rows": 30
+      },
+      "analysis_instructions":
+        "Compute a linear or robust trend over time. Prefer statsmodels OLS or TheilSenRegressor. Report slope, r2 (or Kendall tau), n. Plot series with fitted line/band.",
+      "library_hints": [
+        "pandas: read_csv, to_datetime, dropna, sort_values",
+        "scipy.stats: kendalltau, linregress",
+        "statsmodels.api: OLS",
+        "matplotlib.pyplot: plot, savefig/show"
+      ],
+      "metrics_expected": ["slope", "r2", "n"],
+      "quality_gates": { "r2_min": 0.6, "support_min": 30 },
+      "report_template": "Trend for {{value}}: slope={{slope}}, R²={{r2}}, n={{n}}."
+    }
+  ]
+}

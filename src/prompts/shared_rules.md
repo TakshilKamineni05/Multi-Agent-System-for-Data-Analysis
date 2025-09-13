@@ -1,0 +1,4 @@
+- Never guess column names. Use only names present in the Profile. Return valid JSON exactly matching the schema.
+- Prefer established library functions over writing algorithms by hand.
+- Keep code short, readable, and safe; no shell commands.
+- Charts: create with matplotlib and call `plt.show()` so artifacts are captured.
