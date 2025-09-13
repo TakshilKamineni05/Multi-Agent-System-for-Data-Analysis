@@ -95,3 +95,24 @@ if __name__ == "__main__":
         pipe = Pipeline(dataset_path=args.dataset, insights_path=args.insights)
         result = pipe.run()
         print("Run complete. Artifacts saved to:", result.get("runs_dir"))
+        # Display summary to user if available
+        summary = result.get("summary") or {}
+        if summary:
+            print("\n=== Summary ===")
+            highs = summary.get("highlights") or []
+            warns = summary.get("warnings") or []
+            steps = summary.get("next_steps") or []
+            if highs:
+                print("Highlights:")
+                for h in highs:
+                    print(f" - {h}")
+            if warns:
+                print("Warnings:")
+                for w in warns:
+                    print(f" - {w}")
+            if steps:
+                print("Next steps:")
+                for s in steps:
+                    print(f" - {s}")
+        else:
+            print("No summary available.")
