@@ -1,12 +1,11 @@
-# run_graph.py
-import importlib
-import sys
-
-
+import argparse
 import importlib
 from typing import Any, Iterable
 
 from langgraph.types import Command
+
+from .pipeline import Pipeline
+
 
 def _render_content(content: Any) -> str:
     # gpt-4.1 often returns a list of content parts
@@ -14,6 +13,7 @@ def _render_content(content: Any) -> str:
         texts = [part.get("text", "") for part in content if isinstance(part, dict)]
         return "\n".join([t for t in texts if t])
     return str(content)
+
 
 def _print_events(events: Iterable[dict]):
     for ev in events:
@@ -24,6 +24,7 @@ def _print_events(events: Iterable[dict]):
         mtype = getattr(msg, "type", None) or getattr(msg, "_type", None)
         if mtype == "ai":
             print("Bot:", _render_content(getattr(msg, "content", "")))
+
 
 def run_graph(module_name: str, thread_id: str | None = None):
     mod = importlib.import_module(module_name)
@@ -73,8 +74,15 @@ def run_graph(module_name: str, thread_id: str | None = None):
 
 
 if __name__ == "__main__":
-    # if len(sys.argv) < 2:
-    #     print("Usage: python run_graph.py <module_name> [thread_id]")
-    #     sys.exit(1)
-    # thread_id = sys.argv[2] if len(sys.argv) >= 3 else None
-    run_graph("src.example")
+    parser = argparse.ArgumentParser(description="FIT2082 multi-agent insights pipeline")
+    parser.add_argument("--mode", choices=["pipeline", "example"], default="pipeline", help="Run mode")
+    parser.add_argument("--dataset", default="pedestrian_data_tabulated.csv", help="Path to dataset CSV")
+    parser.add_argument("--insights", default="insights.json", help="Path to insights JSON")
+    args = parser.parse_args()
+
+    if args.mode == "example":
+        run_graph("src.example")
+    else:
+        pipe = Pipeline(dataset_path=args.dataset, insights_path=args.insights)
+        result = pipe.run()
+        print("Run complete. Artifacts saved to:", result.get("runs_dir"))
