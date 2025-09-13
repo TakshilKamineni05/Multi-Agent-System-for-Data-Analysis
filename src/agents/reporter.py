@@ -1,21 +1,19 @@
 from __future__ import annotations
 
-import json
 from dataclasses import asdict
 from pathlib import Path
 from typing import Dict, List
 
 from src.core.io import write_json, write_text
-from src.core.logging import get_logger
 from src.core.schemas import InsightResult, PlanItem
 
 
 def render_report(insights: List[InsightResult], plans: List[PlanItem], catalog: Dict, run_dir: Path) -> None:
-    logger = get_logger("reporter")
+    # logger = get_logger("reporter")
     # Map templates
     tmpl_map = {i["id"]: i.get("report_template", "") for i in catalog.get("insights", [])}
     md_lines: List[str] = []
-    md_lines.append(f"# Analysis Report\n")
+    md_lines.append("# Analysis Report\n")
 
     detected: List[str] = []
     not_detected: List[str] = []

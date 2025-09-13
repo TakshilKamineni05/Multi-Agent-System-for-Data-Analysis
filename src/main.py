@@ -1,14 +1,12 @@
 from __future__ import annotations
 
 import argparse
-import json
-from dataclasses import asdict
-from pathlib import Path
-from typing import Any, Dict, List
+from typing import List
+from dotenv import load_dotenv
 
-from src.core.io import ensure_dir, load_catalog, new_run_dir, read_json, to_abs, write_json
+from src.core.io import load_catalog, new_run_dir, to_abs
 from src.core.logging import get_logger
-from src.core.schemas import InsightResult, PlanItem, Profile
+from src.core.schemas import InsightResult, PlanItem
 from src.integrations.e2b import E2BSession
 from src.agents.profiler import profile_csv
 from src.agents.planner import make_plan
@@ -18,6 +16,7 @@ from src.agents.reporter import render_report
 
 
 def main() -> None:
+    load_dotenv()
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True, help="Path to CSV data file")
     ap.add_argument("--catalog", required=True, help="Path to insight catalog JSON")

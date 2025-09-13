@@ -1,13 +1,8 @@
 from __future__ import annotations
 
-import json
-import os
-from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
-from src.core.io import to_abs
-from src.core.logging import get_logger
 from src.core.schemas import EvalReport, InsightResult, PlanItem
 
 
@@ -51,7 +46,7 @@ def check_artifacts(fig_paths: List[str], outputs_dir: Path) -> Tuple[bool, List
 
 
 def evaluate_insight(plan: PlanItem, result: InsightResult, run_dir: Path, code_used: str) -> EvalReport:
-    logger = get_logger("evaluator")
+    # logger = get_logger("evaluator")
     struct_ok, struct_issues = check_structural(result, plan.metrics_expected)
     art_ok, art_issues = check_artifacts(result.evidence.get("plots", []), run_dir)
     gates_ok, gates_issues = check_quality_gates(result, plan.quality_gates)
