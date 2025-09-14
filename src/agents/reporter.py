@@ -1,10 +1,13 @@
 from __future__ import annotations
 
 from dataclasses import asdict
+import json
 from pathlib import Path
 from typing import Dict, List
 
 from src.core.io import write_json, write_text
+from langchain_openai import ChatOpenAI
+from langchain_core.prompts import ChatPromptTemplate
 from src.core.schemas import InsightResult, PlanItem
 
 
@@ -53,4 +56,36 @@ def render_report(insights: List[InsightResult], plans: List[PlanItem], catalog:
 
     write_text("\n".join(md_lines), run_dir / "report.md")
     # Machine-readable
+    write_json([asdict(r) for r in insights], run_dir / "insights.json")
+
+
+def render_report_llm(insights: List[InsightResult], plans: List[PlanItem], catalog: Dict, run_dir: Path) -> None:
+    """Use an LLM to produce report.md; still writes insights.json deterministically for reliability."""
+    tmpl_map = {i["id"]: i.get("report_template", "") for i in catalog.get("insights", [])}
+    payload = {
+        "plans": [{"insight_id": p.insight_id, "applicable": p.applicable} for p in plans],
+        "results": [
+            {
+                "insight_id": r.insight_id,
+                "status": r.status,
+                "metrics": r.metrics,
+                "evidence": r.evidence,
+            }
+            for r in insights
+        ],
+        "templates": tmpl_map,
+    }
+    sys_rules = "You are a technical writer. Return only Markdown content."
+    prompt = ChatPromptTemplate.from_messages([
+        ("system", sys_rules),
+        (
+            "user",
+            "Create a concise Markdown report with sections per detected insight using given templates when available.\n"
+            "Payload JSON follows; do not include the JSON itself in the report.\n"
+            + json.dumps(payload),
+        ),
+    ])
+    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    md = llm.invoke(prompt.format()).content
+    write_text(md, run_dir / "report.md")
     write_json([asdict(r) for r in insights], run_dir / "insights.json")

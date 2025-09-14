@@ -60,7 +60,49 @@ class E2BSession:
 
         # v2: pass callbacks to run_code, not as attributes
         self._tool.run_code(code=code, on_stdout=on_stdout, on_stderr=on_stderr, timeout=timeout)
-        return RunResult(0, "".join(stdout_buf), "".join(stderr_buf), [])
+
+        # Attempt to collect artifacts saved by code under /home/user/plots
+        artifacts: List[Path] = []
+        try:
+            plots_dir = "/home/user/plots"
+            # List remote files (SDK-specific; try to be resilient)
+            listing = []
+            try:
+                listing = self._tool.files.list(plots_dir)
+            except Exception:
+                listing = []
+            # Normalize listing entries to full paths
+            norm_paths: List[str] = []
+            for it in listing or []:
+                if isinstance(it, str):
+                    rp = it if it.startswith("/") else f"{plots_dir}/{it}"
+                elif isinstance(it, dict) and it.get("path"):
+                    rp = it["path"]
+                else:
+                    rp = getattr(it, "path", None) or getattr(it, "name", None)
+                    if rp:
+                        rp = rp if str(rp).startswith("/") else f"{plots_dir}/{rp}"
+                if rp:
+                    norm_paths.append(str(rp))
+
+            # Download known image/doc extensions
+            exts = {".png", ".jpg", ".jpeg", ".svg", ".pdf"}
+            for rp in norm_paths:
+                try:
+                    if Path(rp).suffix.lower() not in exts:
+                        continue
+                    content = self._tool.files.read(rp)
+                    lp = self.figs_dir / Path(rp).name
+                    with lp.open("wb") as f:
+                        # Some SDKs return bytes, others base64/str
+                        f.write(content if isinstance(content, (bytes, bytearray)) else bytes(str(content), "utf-8"))
+                    artifacts.append(lp)
+                except Exception as _:
+                    continue
+        except Exception:
+            pass
+
+        return RunResult(0, "".join(stdout_buf), "".join(stderr_buf), artifacts)
 
     def close(self) -> None:
         try:

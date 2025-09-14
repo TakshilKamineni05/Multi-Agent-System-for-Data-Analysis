@@ -8,6 +8,57 @@ from src.core.io import load_catalog
 from src.core.schemas import PlanItem, Profile
 
 
+def plan_with_llm(profile: Profile, catalog: Dict[str, Any]) -> List[PlanItem]:
+    """Use an LLM to decide applicability and bindings per insight.
+
+    Contract: Return a list of PlanItem as per schemas, respecting column names in profile,
+    applying catalog requirements (min_rows/roles/types) and copying instructions/library_hints/metrics_expected/quality_gates.
+    """
+    from langchain_openai import ChatOpenAI
+    from langchain_core.prompts import ChatPromptTemplate
+    import json as _json
+
+    prof_obj = {
+        "n_rows": profile.n_rows,
+        "columns": [{"name": c.name, "inferred_type": c.inferred_type, "role": c.role} for c in profile.columns],
+        "candidate_time_col": profile.candidate_time_col,
+        "numeric_cols": profile.numeric_cols,
+        "issues": profile.issues,
+    }
+    sys_rules = (
+        "You are a planning agent. Return valid JSON only.\n"
+        "Never guess column names; use only those from the profile.\n"
+    )
+    prompt = ChatPromptTemplate.from_messages([
+        ("system", sys_rules),
+        (
+            "user",
+            "Given a dataset profile and an insight catalog, decide applicability and bindings per insight.\n"
+            "Profile JSON:\n" + _json.dumps(prof_obj) + "\n\n"
+            "Catalog JSON:\n" + _json.dumps(catalog) + "\n\n"
+            "Return: a JSON array of items with keys: insight_id, applicable, reason, bindings, instructions, library_hints, metrics_expected, quality_gates.\n"
+        ),
+    ])
+    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    text = llm.invoke(prompt.format()).content
+    data = _json.loads(text)
+    items: List[PlanItem] = []
+    for d in data:
+        items.append(
+            PlanItem(
+                insight_id=d["insight_id"],
+                applicable=bool(d.get("applicable", True)),
+                reason=d.get("reason"),
+                bindings=dict(d.get("bindings", {})),
+                instructions=str(d.get("instructions", "")),
+                library_hints=list(d.get("library_hints", []) or []),
+                metrics_expected=list(d.get("metrics_expected", []) or []),
+                quality_gates=dict(d.get("quality_gates", {})),
+            )
+        )
+    return items
+
+
 ROLE_ALIASES = {
     "time": ["date", "time", "timestamp"],
 }

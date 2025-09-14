@@ -8,6 +8,67 @@ from typing import List
 import pandas as pd
 
 from src.core.schemas import ColumnInfo, Profile
+from src.integrations.e2b import E2BSession
+
+
+def profile_with_e2b_llm(session: E2BSession, dataset_remote_path: str, max_runtime_s: int = 60) -> Profile:
+    """Use an LLM to generate profiling Python, run it in E2B, and parse a Profile.
+
+    The generated code must:
+    - Load the CSV from dataset_remote_path with pandas
+    - Infer column types (numeric, datetime, boolean, string) and an optional role (time/value)
+    - Identify candidate_time_col, numeric_cols, n_rows, and issues (empty_dataset if 0 rows)
+    - Optionally create a quick plot and call plt.show() so E2B emits artifacts
+    - Print a single JSON object on the last line with keys: {n_rows, columns[{name,inferred_type,role}], candidate_time_col, numeric_cols, issues}
+    """
+    from langchain_openai import ChatOpenAI
+    from langchain_core.prompts import ChatPromptTemplate
+    import json as _json
+
+    sys_rules = (
+        "You are an expert Python data analyst writing code for an E2B Data Analysis sandbox.\n"
+        "Rules: Use pandas, avoid shell commands, handle NA/dtypes, and call plt.show() for any charts.\n"
+        "Return ONLY executable Python code (no backticks).\n"
+    )
+    prompt = ChatPromptTemplate.from_messages([
+        ("system", sys_rules),
+        (
+            "user",
+            "Generate a concise Python 3.11 script that:\n"
+            "- Imports json, pandas as pd, matplotlib.pyplot as plt.\n"
+            f"- Loads the CSV from '{dataset_remote_path}'.\n"
+            "- For each column, infer type in {numeric, datetime, boolean, string}.\n"
+            "- Assign role 'time' if column is datetime or name hints (date/time/timestamp), else 'value' for numeric.\n"
+            "- Compute: n_rows, candidate_time_col, numeric_cols list, issues (empty_dataset if n_rows==0).\n"
+            "- Optionally show one quick plot (hist or line) and call plt.show().\n"
+            "- Finally, print(json.dumps({\"n_rows\": n_rows, \"columns\": columns, \"candidate_time_col\": candidate_time_col, \"numeric_cols\": numeric_cols, \"issues\": issues})) as the ONLY last line of stdout.\n"
+        ),
+    ])
+    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    code = llm.invoke(prompt.format()).content
+    rr = session.run_code(code, timeout=max_runtime_s)
+
+    parsed = None
+    for line in rr.stdout.splitlines():
+        s = line.strip()
+        if s.startswith("{") and s.endswith("}") and '"n_rows"' in s:
+            try:
+                parsed = _json.loads(s)
+            except Exception:
+                continue
+    if parsed is None:
+        raise RuntimeError("Profiler did not produce JSON output")
+
+    cols: List[ColumnInfo] = []
+    for c in parsed.get("columns", []) or []:
+        cols.append(ColumnInfo(name=c.get("name"), inferred_type=c.get("inferred_type"), role=c.get("role")))
+    return Profile(
+        n_rows=int(parsed.get("n_rows", 0)),
+        columns=cols,
+        candidate_time_col=parsed.get("candidate_time_col"),
+        numeric_cols=list(parsed.get("numeric_cols", []) or []),
+        issues=list(parsed.get("issues", []) or []),
+    )
 
 
 INFER_NUMERIC = {"int64", "float64", "int32", "float32"}
@@ -57,17 +118,3 @@ def profile_csv(csv_path: Path | str) -> Profile:
         numeric_cols=numeric_cols,
         issues=issues,
     )
-
-
-def main(csv_path: str) -> None:
-    p = profile_csv(csv_path)
-    print(json.dumps(asdict(p)))
-
-
-if __name__ == "__main__":
-    import argparse
-
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--data", required=True)
-    args = ap.parse_args()
-    main(args.data)

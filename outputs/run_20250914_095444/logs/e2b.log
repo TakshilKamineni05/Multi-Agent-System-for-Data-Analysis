@@ -1,0 +1,4 @@
+2025-09-14 09:54:45,099 [INFO] e2b.api: Request POST https://api.e2b.app/sandboxes
+2025-09-14 09:54:46,412 [INFO] e2b.api: Response 201
+2025-09-14 09:54:46,731 [INFO] e2b.sandbox_sync.main: Request: POST https://49983-i4qim47sulec5k2294lnd.e2b.app/files
+2025-09-14 09:55:06,883 [INFO] e2b.sandbox_sync.main: Response: 200 https://49983-i4qim47sulec5k2294lnd.e2b.app/files
