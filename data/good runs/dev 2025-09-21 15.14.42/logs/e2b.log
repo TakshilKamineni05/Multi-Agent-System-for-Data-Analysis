@@ -1,0 +1,118 @@
+2025-09-21 15:14:42,939 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-09-21 15:14:43,666 [INFO] Response 201
+2025-09-21 15:14:44,000 [INFO] Request: POST https://49983-ib99y8egi1o52756gbtb5.e2b.app/files
+2025-09-21 15:14:45,145 [INFO] Response: 200 https://49983-ib99y8egi1o52756gbtb5.e2b.app/files
+2025-09-21 15:15:33,903 [INFO] Request: POST https://49999-ib99y8egi1o52756gbtb5.e2b.app/execute
+2025-09-21 15:15:34,227 [INFO] Response: 200 https://49999-ib99y8egi1o52756gbtb5.e2b.app/execute
+2025-09-21 15:15:36,993 [INFO] Reading CSV from: /home/user/pedestrian_data_tabulated.csv
+Initial shape: (7296, 79)
+Expected rows: 7296, Actual rows: 7296
+2025-09-21 15:15:37,167 [ERROR] /tmp/ipykernel_630/2645835331.py:40: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df['Date_Time'] = pd.to_datetime(df['Date_Time_original'], errors='coerce')
+2025-09-21 15:15:38,142 [INFO] Parsed Date_Time; unparsed count: 0
+Identified 74 sensor/location columns
+Columns with >50% missingness: 8
+Columns with any coerced non-numeric->NaN: 1
+Computed maxima for 73 sensor columns (non-NaN)
+Global maximum value across sensors: 9509.0
+Columns with global max (count=1): ['Bourke St Bridge']
+Selected column after tie-breaker (alphabetical): Bourke St Bridge
+Number of rows with the global max in selected column: 1
+Wrote summary JSON to: /home/user/maximum_summary.json
+2025-09-21 15:15:38,347 [ERROR] /tmp/ipykernel_630/2645835331.py:133: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.barplot(x=max_per_col_sorted.index, y=max_per_col_sorted.values, palette=colors)
+2025-09-21 15:15:40,338 [INFO] Saved plot to: /home/user/plots/max_per_location_bar.png
+SUMMARY_OUTPUT_START
+{
+  "summary": {
+    "maximum": 9509.0,
+    "location": "Bourke St Bridge",
+    "Date_Time": "2022-05-13T22:00:00",
+    "Date_Time_original": "nan",
+    "Year": 2022,
+    "Month": "May",
+    "Mdate": 13,
+    "Day": "Friday",
+    "Time": 22,
+    "row_index": 4014
+  },
+  "json_path": "/home/user/maximum_summary.json",
+  "plot_path": "/home/user/plots/max_per_location_bar.png",
+  "num_rows": 7296,
+  "num_sensor_columns": 74,
+  "num_nonnull_sensor_columns": 73,
+  "high_missing_columns_count": 8,
+  "conversion_warnings_sample": {
+    "Victoria Point": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "New Quay": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "Waterfront City": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "Webb Bridge": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "Princes Bridge": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "Sandridge Bridge": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "The Arts Centre": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "Bourke St Bridge": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "Lygon St (West)": {
+      "before_nonnull": 7296,
+      "after_nonnull": 7296,
+      "coerced_to_na": 0
+    },
+    "Alfred Place": {
+      "before_nonnull": 7224,
+      "after_nonnull": 7224,
+      "coerced_to_na": 0
+    }
+  }
+}
+SUMMARY_OUTPUT_END
+
+Warning: columns with >50% missingness (showing up to 20):
+ - Collins Place (North): missing_fraction=0.503
+ - Town Hall (West): missing_fraction=0.503
+ - Birrarung Marr: missing_fraction=0.911
+ - Elizabeth St-Lonsdale St (South): missing_fraction=0.503
+ - Elizabeth St-La Trobe St (East): missing_fraction=0.868
+ - Bourke St - Spencer St (South): missing_fraction=0.806
+ - Errol St (West): missing_fraction=0.595
+ - Date_Time_original: missing_fraction=1.000
+
+RESULT_JSON:
+{"success": true, "artifacts": ["/home/user/maximum_summary.json", "/home/user/plots/max_per_location_bar.png"], "summary": {"maximum": 9509.0, "location": "Bourke St Bridge", "Date_Time": "2022-05-13T22:00:00", "Date_Time_original": "nan", "Year": 2022, "Month": "May", "Mdate": 13, "Day": "Friday", "Time": 22, "row_index": 4014}}
+2025-09-21 15:15:40,509 [INFO] Request: GET https://49983-ib99y8egi1o52756gbtb5.e2b.app/files
+2025-09-21 15:15:40,686 [INFO] Response: 200 https://49983-ib99y8egi1o52756gbtb5.e2b.app/files
+2025-09-21 15:16:48,954 [INFO] Request DELETE https://api.e2b.app/sandboxes/ib99y8egi1o52756gbtb5
+2025-09-21 15:16:49,356 [INFO] Response 204
