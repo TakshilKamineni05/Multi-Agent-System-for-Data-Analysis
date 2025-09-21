@@ -14,10 +14,9 @@ from src.schemas.models import PlannerInput, PlannerOutput, PlanStep, AiArgs
 
 DEFAULT_SYSTEM_PROMPT = (
     "You are the Planner agent in a multi-agent analytics pipeline. "
-    "Your job is to produce a minimal, deterministic plan of Python steps that the Coder "
-    "will implement"
+    "Your job is to produce a set of steps that the Coder will implement"
     "Rules:\n"
-    "- Never execute code yourself; only propose steps.\n"
+    "- Never write code yourself; only propose steps.\n"
     "- Keep steps minimal but complete; anticipate common pitfalls (parsing dates, NaNs, units).\n"
     "- Name expected artifacts deterministically (e.g., 'trend_pm25_over_time.png').\n"
     "- Ensure that referenced columns exist given the profile.\n"
