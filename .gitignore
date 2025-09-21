@@ -2,8 +2,6 @@
 .env
 runs
 outputs
-**/__pycache__
-*/*/__pycache__
-*/__pycache__
+**/__pycache__/
 .mypy_cache
 .ruff_cache
