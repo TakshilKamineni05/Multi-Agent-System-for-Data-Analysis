@@ -8,16 +8,18 @@ from pathlib import Path
 from dotenv import load_dotenv
 from openai import OpenAI
 
+from src.agents.coder import Coder, CoderOutput
 # Agents
 from src.agents.profiler import Profiler
 from src.agents.planner import Planner
+from src.agents.reporter import Reporter
 
 # Schemas
 from src.schemas.models import (
-    AiArgs,           # dataclass: model:str, openai:OpenAI
+    AiArgs,  # dataclass: model:str, openai:OpenAI
     DatasetRef,
     InsightSpec,
-    PlannerInput,
+    PlannerInput, ReporterInput,
 )
 
 # E2B integration (central tool)
@@ -26,31 +28,22 @@ from src.tools import e2b
 
 def main() -> None:
     load_dotenv()
-
     csv_path = r"./data/pedestrian_data_tabulated.csv"
-
-    # 1) Initialize E2B session for this run (so e2b.run_python is ready)
     run_dir = Path(f"./runs/{datetime.now().strftime('dev %Y-%m-%d %H.%M.%S')}/")
-
-
-    # 2) Construct shared AI args (no temperature per your spec)
     ai = AiArgs(model="gpt-5-mini", openai=OpenAI())
-
-    # 3) Instantiate agents
     profiler = Profiler(ai=ai)
     planner = Planner(ai=ai)
+    coder = Coder(ai=ai)
+    reporter = Reporter(ai=ai)
 
-    # 5) Run the Profiler (read-only, via e2b.run_python under the hood)
     e2b.init(run_dir)
     remote_path = e2b.upload_file(csv_path)
     profile = profiler.run(DatasetRef(csv_path=remote_path))
     e2b.close()
 
-    # (Optional) peek at what the profiler found
     print("=== PROFILE ===")
     print(profile.model_dump_json(indent=2))
 
-    # 6) Define an insight (no inputs — works from profile)
     insight = InsightSpec(
         id="max",
         title="Maximum",
@@ -58,7 +51,6 @@ def main() -> None:
         acceptance_criteria={"must_include": ["maximum"]},
     )
 
-    # 7) Build Planner input and run
     p_input = PlannerInput(
         insight=insight,
         profile=profile,
@@ -69,7 +61,30 @@ def main() -> None:
     print("\n=== PLAN ===")
     print(plan.model_dump_json(indent=2))
 
+    e2b.init(run_dir)
+    remote_path = e2b.upload_file(csv_path)
+    code: CoderOutput = coder.run(
+        DatasetRef(csv_path=remote_path),
+        insight,
+        profile,
+        plan
+    )
+    e2b.close()
 
+    print("=== CODE ===")
+    print(code.model_dump_json(indent=2))
+
+    report = reporter.run(ReporterInput(
+        profile=profile,
+        plan=plan,
+        analysis=code,
+    ))
+
+    # Save report to markdown file
+    report_path = run_dir / "report.md"
+    report_path.write_text(report.summary_md)
+
+    print("=== DONE ===")
 
 if __name__ == "__main__":
     main()
