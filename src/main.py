@@ -2,6 +2,7 @@
 # File: main.py
 # Purpose: Minimal demo wiring Profiler → Planner (no CLI args)
 # ──────────────────────────────────────────────────────────────────────────────
+from datetime import datetime
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -26,9 +27,11 @@ from src.tools import e2b
 def main() -> None:
     load_dotenv()
 
+    csv_path = r"./data/pedestrian_data_tabulated.csv"
+
     # 1) Initialize E2B session for this run (so e2b.run_python is ready)
-    run_dir = Path("./reports/dev-run")
-    e2b.init(run_dir)
+    run_dir = Path(f"./runs/{datetime.now().strftime('dev %Y-%m-%d %H.%M.%S')}/")
+
 
     # 2) Construct shared AI args (no temperature per your spec)
     ai = AiArgs(model="gpt-5-mini", openai=OpenAI())
@@ -37,11 +40,11 @@ def main() -> None:
     profiler = Profiler(ai=ai)
     planner = Planner(ai=ai)
 
-    # 4) Point to a CSV (adjust as needed)
-    dataset = DatasetRef(csv_path="/data/sample.csv")
-
     # 5) Run the Profiler (read-only, via e2b.run_python under the hood)
-    profile = profiler.run(dataset)
+    e2b.init(run_dir)
+    remote_path = e2b.upload_file(csv_path)
+    profile = profiler.run(DatasetRef(csv_path=remote_path))
+    e2b.close()
 
     # (Optional) peek at what the profiler found
     print("=== PROFILE ===")
@@ -57,7 +60,6 @@ def main() -> None:
 
     # 7) Build Planner input and run
     p_input = PlannerInput(
-        dataset=dataset,
         insight=insight,
         profile=profile,
     )
@@ -67,8 +69,6 @@ def main() -> None:
     print("\n=== PLAN ===")
     print(plan.model_dump_json(indent=2))
 
-    # 8) Cleanup E2B session
-    e2b.close()
 
 
 if __name__ == "__main__":

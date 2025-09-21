@@ -29,17 +29,14 @@ def _build_user_prompt(inp: PlannerInput) -> str:
     cols = [f"- {c.name} (dtype={c.dtype}, missing={c.missing_pct}%)" for c in inp.profile.columns]
     columns_block = "\n".join(cols) if cols else "(no columns)"
 
-    preview = inp.dataset.sample_preview or "(no preview provided)"
-
     return (
         f"INSIGHT ID: {inp.insight.id}\n"
         f"TITLE: {inp.insight.title}\n\n"
         f"INSTRUCTIONS:\n{inp.insight.instructions}\n\n"
         f"ACCEPTANCE CRITERIA (JSON):\n{json.dumps(inp.insight.acceptance_criteria, indent=2)}\n\n"
-        f"DATASET: {inp.dataset.csv_path}\n"
         f"ROW COUNT: {inp.profile.row_count}\n"
         f"COLUMNS:\n{columns_block}\n\n"
-        f"PREVIEW:\n{preview}\n\n"
+        f"DATASET DESCRIPTION:\n{inp.profile.dataset_detailed_description}\n\n"
         "Return only a structured plan conforming to the PlannerOutput schema."
     )
 

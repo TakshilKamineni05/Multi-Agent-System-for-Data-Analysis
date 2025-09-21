@@ -7,7 +7,7 @@ from typing import Dict, Any, Iterable
 import json
 import importlib
 
-from src.schemas.tools import tool_name_to_path
+from src.schemas.tools import tool_name_to_canonical_name, canonincal_name_to_path
 
 
 class ToolExecutionError(Exception):
@@ -29,7 +29,7 @@ def execute_tool_call(tool_name: str, args: Dict[str, Any], allowed_tools: Itera
     if tool_name not in set(allowed_tools):
         return json.dumps({"error": f"Tool '{tool_name}' not permitted for this agent."})
 
-    fq_path = tool_name_to_path(tool_name)  # tools.e2b.run_python etc.
+    fq_path = canonincal_name_to_path(tool_name)  # tools.e2b.run_python etc.
 
     try:
         module_path, _, func_name = fq_path.rpartition(".")

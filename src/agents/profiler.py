@@ -12,11 +12,13 @@ from pydantic import ValidationError
 from openai import OpenAI
 
 from src.schemas.models import DatasetRef, ColumnSchema, ProfilerOutput, AiArgs
-from src.schemas.tools import TOOL_SCHEMAS
+from src.schemas.tools import TOOL_SCHEMAS, tool_name_to_canonical_name
+from src.tools import e2b
 from src.tools.executor import execute_tool_call
 
+# List of canonical names
 _ALLOWED_TOOLS = [
-    "e2b.run_python",   # read-only profiling code only
+    "e2b.run_python",
 ]
 
 DEFAULT_SYSTEM_PROMPT = (
@@ -63,7 +65,7 @@ class Profiler:
             input=input_list,
             tools=self._tool_defs,
         )
-
+        n_tool_calls = 0
         while True:
             input_list += resp.output
 
@@ -73,7 +75,7 @@ class Profiler:
                 if item.type == 'function_call':
                     tool_uses.append(item)
 
-            if not tool_uses:
+            if not tool_uses or n_tool_calls >= 6:
                 # Try to parse final ProfilerOutput
                 try:
                     parsed = self.client.responses.parse(
@@ -95,26 +97,15 @@ class Profiler:
                         raise ValidationError([f"Profiler did not return valid output: {e}"]) from e
 
             # Execute tools centrally with allowed list
-            tool_outputs = []
             for call in tool_uses:
                 tool_name = call.name
-                call_id = call.id
-                args = json.loads(call.args or "{}")
+                args = json.loads(call.arguments or "{}")
 
-                # Extra safeguard for Profiler e2b code
-                # if tool_name == "e2b.run_python":
-                #     code = args.get("code", "")
-                #     forbidden = ["to_csv(", "open(", "plt.savefig(", "os.remove(", "subprocess", "shutil", "Path.write_text", "Path.write_bytes"]
-                #     if any(f in code for f in forbidden):
-                #         output = json.dumps({"error": "Write/exec operations are not allowed in Profiler."})
-                #     else:
-                #         output = execute_tool_call(tool_name, args, allowed_tools=_ALLOWED_TOOLS)
-                # else:
-                output = execute_tool_call(tool_name, args, allowed_tools=_ALLOWED_TOOLS)
-
+                output = execute_tool_call(tool_name_to_canonical_name(tool_name), args, allowed_tools=_ALLOWED_TOOLS)
+                n_tool_calls += 1
                 input_list.append({
                     "type": "function_call_output",
-                    "call_id": call_id,
+                    "call_id": call.call_id,
                     "output": output
                 })
 

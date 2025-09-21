@@ -12,7 +12,7 @@ from pydantic import BaseModel, Field
 
 
 class DatasetRef(BaseModel):
-    csv_path: str = Field(..., description="Absolute path to the CSV file")
+    csv_path: str = Field(..., description="Path to the CSV file")
 
 
 class InsightSpec(BaseModel):
@@ -34,6 +34,7 @@ class ColumnSchema(BaseModel):
 class ProfilerOutput(BaseModel):
     columns: List[ColumnSchema]
     row_count: int
+    dataset_detailed_description: str
     warnings: List[str] = []
     artifacts: List[str] = []
 
@@ -44,7 +45,6 @@ class PlanStep(BaseModel):
 
 
 class PlannerInput(BaseModel):
-    dataset: DatasetRef
     insight: InsightSpec
     profile: ProfilerOutput
 

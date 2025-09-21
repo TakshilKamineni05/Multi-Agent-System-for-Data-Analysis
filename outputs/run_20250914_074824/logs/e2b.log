@@ -1,3 +1,0 @@
-2025-09-14 07:48:24,270 [ERROR] e2b: E2BDataAnalysisTool not available; using fallback execution.
-2025-09-14 07:48:24,270 [ERROR] e2b: No module named 'langchain_community.tools.e2b'
-2025-09-14 07:48:24,270 [INFO] e2b: [fallback] Using local path as remote: C:\Users\Gabriel\Sync\1Uni\2025 S2\FIT2082\FIT2082\data\pedestrian_data.csv

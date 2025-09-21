@@ -42,6 +42,10 @@ TOOL_SCHEMAS: Dict[str, Any] = {
 }
 
 
-def tool_name_to_path(name: str) -> str:
+def tool_name_to_canonical_name(name: str) -> str:
     prefix, _, func = name.partition("-")
-    return f"tools.{prefix}.{func}"
+    return f"{prefix}.{func}"
+
+def canonincal_name_to_path(name: str) -> str:
+    prefix, _, func = name.partition(".")
+    return f"src.tools.{prefix}.{func}"
