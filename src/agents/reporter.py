@@ -14,7 +14,6 @@ from pydantic import BaseModel, Field
 from src.schemas.models import (
     ColumnSchema,
     ProfilerOutput,
-    ReporterFinding,
     ReporterInput,
     ReporterOutput,
     AiArgs,
@@ -30,6 +29,7 @@ DEFAULT_SYSTEM_PROMPT = (
     "  and link any artifacts by file name.\n"
     "- Add a brief Methods & Data section summarizing dataset size, columns, and any caveats from the profile.\n"
     "- Add a short Limitations section (missing data, small n, non-normality, etc.).\n"
+    "- Do not suggest follow up tasks as the user will not be able to respond to this report."
     "- Output must be a ReporterOutput object with 'summary_md' and 'attachments'.\n"
 )
 
@@ -40,31 +40,15 @@ def _columns_summary(cols: List[ColumnSchema]) -> str:
 
 
 def _build_user_prompt(inp: ReporterInput) -> str:
-    # Compact JSON for findings so the model can quote numbers accurately
-    findings_json = json.dumps(
-        [
-            {
-                "insight_id": f.insight_id,
-                "title": f.title,
-                "key_results": f.key_results,
-                "artifacts": f.artifacts,
-                "method": f.method,
-                "notes": f.notes,
-            }
-            for f in inp.findings
-        ],
-        indent=2,
-    )
-
     return (
             "DATA PROFILE\n"
             f"Row count: {inp.profile.row_count}\n"
             f"Columns:\n{_columns_summary(inp.profile.columns)}\n\n"
             f"Dataset description from Profiler:\n{inp.profile.dataset_detailed_description}\n\n"
-            "FINDINGS (JSON):\n" + findings_json + "\n\n"
-                                                   "Return only a structured ReporterOutput with Markdown and an attachment list."
+            f"Insight spec:\n{inp.insight.model_dump_json(indent=2)}\n\n"
+            f"Plan:\n{inp.plan.model_dump_json(indent=2)}\n\n"
+            f"Analysis:\n{inp.analysis.model_dump_json(indent=2)}\n\n"
     )
-
 
 class Reporter:
     """Reporter agent that composes a Markdown report using Structured Outputs."""

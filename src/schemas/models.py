@@ -43,7 +43,8 @@ class ProfilerOutput(BaseModel):
 
 class PlanStep(BaseModel):
     description: str = Field(..., description="A short, plain-English explanation of the step")
-    reasoning: str = Field(..., description="A short explanation why this step was performed and how it helps reach the goal")
+    reasoning: str = Field(...,
+                           description="A short explanation why this step was performed and how it helps reach the goal")
 
 
 class PlannerInput(BaseModel):
@@ -54,37 +55,19 @@ class PlannerInput(BaseModel):
 class PlannerOutput(BaseModel):
     plan: List[PlanStep] = Field(..., description="A deterministic, minimal sequence of steps to execute")
     assumptions: List[str] = Field(default_factory=list,
-        description="Assumptions about data semantics and preprocessing", )
+                                   description="Assumptions about data semantics and preprocessing", )
     data_checks: List[str] = Field(default_factory=list,
-        description="Concrete preconditions to verify before running the plan", )
-
-# ── Reporter I/O schemas (kept local; move to src/schemas/models.py if desired) ─
-class ReporterFinding(BaseModel):
-    insight_id: str
-    title: str
-    key_results: Dict[str, Any] = Field(
-        default_factory=dict,
-        description="Key numbers/flags that the Evaluator accepted (e.g., p-values, effect sizes, maxima).",
-    )
-    artifacts: List[str] = Field(
-        default_factory=list,
-        description="Local artifact paths (e.g., figs) produced by the Coder for this insight.",
-    )
-    method: Optional[str] = Field(
-        default=None,
-        description="Optional short method string, if you want to display a method per insight.",
-    )
-    notes: Optional[str] = None
+                                   description="Concrete preconditions to verify before running the plan", )
 
 
 class ReporterInput(BaseModel):
+    insight: InsightSpec
     profile: ProfilerOutput
     plan: PlannerOutput
     analysis: CoderOutput
 
 
 class ReporterOutput(BaseModel):
-    findings: List[ReporterFinding]
     summary_md: str = Field(..., description="Markdown report body")
     attachments: List[str] = Field(
         default_factory=list, description="All artifact paths referenced in the report"
@@ -98,10 +81,18 @@ class ExecutionLog(BaseModel):
     artifacts: List[str] = Field(default_factory=list)
 
 
+class CoderInput(BaseModel):
+    dataset: DatasetRef
+    insight: InsightSpec
+    profile: ProfilerOutput
+    plan: PlannerOutput
+
+
 class CoderOutput(BaseModel):
     success: bool
     result_payload: Dict[str, Any]
     logs: List[ExecutionLog] = Field(default_factory=list)
+
 
 @dataclass
 class AiArgs:
