@@ -45,33 +45,32 @@ def main() -> None:
     coder = Coder(ai=ai)
     reporter = Reporter(ai=ai)
 
-    # e2b.init(run_dir)
-    # remote_path = e2b.upload_file(csv_path)
-    # profile = profiler.run(DatasetRef(csv_path=remote_path))
-    # e2b.close()
-    #
-    # print("=== PROFILE ===")
-    # print(profile.model_dump_json(indent=2))
-    #
-    # insight = InsightSpec(id="max", title="Maximum", instructions="Find the single maximum count at any location",
-    #     acceptance_criteria={"must_include": ["maximum"]}, )
-    #
-    # p_input = PlannerInput(insight=insight, profile=profile, )
-    #
-    # plan = planner.run(p_input)
-    #
-    # print("\n=== PLAN ===")
-    # print(plan.model_dump_json(indent=2))
+    e2b.init(run_dir)
+    remote_path = e2b.upload_file(csv_path)
+    profile = profiler.run(DatasetRef(csv_path=remote_path))
+    e2b.close()
 
-    # save_state("before_coder", {'insight': insight, 'profile': profile, 'plan': plan})
-    #
-    # e2b.init(run_dir)
-    # remote_path = e2b.upload_file(csv_path)
-    # code: CoderOutput = coder.run(
-    #     CoderInput(dataset=DatasetRef(csv_path=remote_path), insight=insight, profile=profile, plan=plan))
-    # e2b.close()
-    #
-    # save_state("after_coder", {'insight': insight, 'profile': profile, 'plan': plan, 'code': code})
+    print("=== PROFILE ===")
+    print(profile.model_dump_json(indent=2))
+
+    # todo: Get insight from insight spec. For now we will do one at a time.
+
+    p_input = PlannerInput(insight=insight, profile=profile, )
+
+    plan = planner.run(p_input)
+
+    print("\n=== PLAN ===")
+    print(plan.model_dump_json(indent=2))
+
+    save_state("before_coder", {'insight': insight, 'profile': profile, 'plan': plan})
+
+    e2b.init(run_dir)
+    remote_path = e2b.upload_file(csv_path)
+    code: CoderOutput = coder.run(
+        CoderInput(dataset=DatasetRef(csv_path=remote_path), insight=insight, profile=profile, plan=plan))
+    e2b.close()
+
+    save_state("after_coder", {'insight': insight, 'profile': profile, 'plan': plan, 'code': code})
 
     results = load_state("after_coder")
     insight = results["insight"]
