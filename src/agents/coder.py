@@ -8,9 +8,10 @@ from openai.types.responses import ResponseFunctionToolCall
 from pydantic import ValidationError
 
 from src.models import (
-    AiArgs,
+    AiArgs, CoderResponse,
 )
 from src.models import CoderInput, CoderOutput
+from src.tools.e2b import E2BSession
 from src.tools.executor import execute_tool_call
 from src.tools.schema import TOOL_SCHEMAS, tool_name_to_canonical_name
 
@@ -32,8 +33,7 @@ DEFAULT_SYSTEM_PROMPT = (
     "- Read the CSV from the path provided in the prompt.\n"
     "- Save any plots to /home/user/plots with deterministic names.\n"
     "- After each code run, inspect stdout/stderr and iterate if needed.\n"
-    "- Return a CoderOutput with: success flag, result_payload (numbers/tables/paths),\n"
-    "  and logs for each run (code, stdout, stderr, artifacts).\n"
+    "- Return a CoderOutput with: success flag, and result_payload json (numbers/tables/paths),"
 )
 
 
@@ -45,17 +45,15 @@ def _build_user_prompt(inp: CoderInput) -> str:
     ]
     columns_block = "\n".join(cols) if cols else "(no columns)"
 
-
     return (
-            f"DATASET: {inp.dataset.csv_path}\n"
-            f"INSIGHT: {inp.insight.id} — {inp.insight.title}\n\n"
-            f"INSTRUCTIONS:\n{inp.insight.instructions}\n\n"
-            f"ACCEPTANCE CRITERIA (JSON):\n{json.dumps(inp.insight.acceptance_criteria, indent=2)}\n\n"
-            f"PROFILE (ROW COUNT): {inp.profile.row_count}\n"
-            f"PROFILE (COLUMNS):\n{columns_block}\n\n"
-            f"DATASET DESCRIPTION:\n{inp.profile.dataset_detailed_description}\n\n"
-            f"PLANNER STEPS (natural language):\n{"\n".join(f"• {s.description} — {s.reasoning}" for s in inp.plan.plan)}"
-            f"Implement and run the analysis in tool-called code blocks. Return only a CoderOutput."
+        f"DATASET: {inp.dataset.csv_path}\n"
+        f"INSIGHT: {inp.insight.id} — {inp.insight.title}\n\n"
+        # f"INSTRUCTIONS:\n{inp.insight.instructions}\n\n"
+        f"PROFILE (ROW COUNT): {inp.profile.row_count}\n"
+        f"PROFILE (COLUMNS):\n{columns_block}\n\n"
+        f"DATASET DESCRIPTION:\n{inp.profile.dataset_detailed_description}\n\n"
+        f"PLANNER STEPS (natural language):\n{"\n".join(f"• {s.description} — {s.reasoning}" for s in inp.plan.plan)}"
+        f"Implement and run the analysis in tool-called code blocks. Return only a CoderOutput."
     )
 
 
@@ -102,10 +100,12 @@ class Coder:
                             {"role": "user", "content": user_prompt},
                             {"role": "assistant", "content": resp.output_text},
                         ],
-                        text_format=CoderOutput,
+                        text_format=CoderResponse,
+                        strict=False
                     )
-                    return parsed.output_parsed
-                except Exception:
+                    return _build_output(parsed.output_parsed, func_call_extra_args['e2b'])
+                except Exception as e:
+                    print(e)
                     # Fallback: JSON parse for resilience
                     try:
                         payload = json.loads(resp.output_text or "{}")
@@ -117,7 +117,6 @@ class Coder:
             for call in tool_uses:
                 tool_name = call.name
                 args = json.loads(call.arguments or "{}")
-
 
                 output = execute_tool_call(
                     tool_name_to_canonical_name(tool_name),
@@ -138,3 +137,14 @@ class Coder:
                 input=input_list,
                 tools=self._tool_defs,
             )
+
+
+def _build_output(res: CoderResponse, e2b: E2BSession, input_list) -> CoderOutput:
+    logs: list[str] = [x for x in input_list if x["type"] == "function_call_output"]
+    return CoderOutput(
+        success=res.success,
+        artifacts=list(set(e2b.artifacts)),
+        short_result=res.result_str,
+        results=json.loads(res.result_json),
+        logs=logs,
+    )

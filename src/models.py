@@ -100,10 +100,18 @@ class CoderInput(BaseModel):
     plan: PlannerOutput
 
 
+class CoderResponse(BaseModel):
+    success: bool
+    result_str: str = Field(..., description="The result of the analysis in a short paragraph")
+    result_json: str = Field(..., description="A full description of the analysis' results and findings")
+
+
 class CoderOutput(BaseModel):
     success: bool
-    result_payload: Dict[str, Any]
-    logs: List[ExecutionLog] = Field(default_factory=list)
+    artifacts: List[str]
+    short_result: str
+    results: Dict
+    logs: List[str] = Field(default_factory=list)
 
 
 @dataclass

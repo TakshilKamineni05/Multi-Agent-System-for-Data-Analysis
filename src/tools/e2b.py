@@ -69,6 +69,7 @@ class E2BSession:
             self.logger.error("E2B_API_KEY is not set; Sandbox.create() will fail.")
         env_vars = {**(env or {})}
         self.sandbox: Sandbox = Sandbox.create(envs=env_vars)
+        self.artifacts = []
 
     # ---- files ----
     def upload_file(self, local_path: Path | str, remote_path: Optional[str] = None) -> str:
@@ -141,7 +142,7 @@ class E2BSession:
                     norm.append(str(rp))
             for rp in norm:
                 try:
-                    if Path(rp).suffix.lower() not in {".png", ".jpg", ".jpeg", ".svg", ".pdf"}:
+                    if Path(rp).suffix.lower() not in {".png", ".jpg", ".jpeg", ".svg", ".pdf", ".json", ".md", ".pdf"}:
                         continue
                     content = self.sandbox.files.read(rp)
                     lp = self.plots_dir / Path(rp).name
@@ -158,6 +159,8 @@ class E2BSession:
             code_rc = getattr(execn, "code", 0)
         if code_rc is None:
             code_rc = 0
+
+        self.artifacts += artifacts
 
         return RunResult(int(code_rc), "\n".join(stdout_buf), "\n".join(stderr_buf), artifacts)
 

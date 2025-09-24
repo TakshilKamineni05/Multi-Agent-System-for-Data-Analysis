@@ -42,6 +42,7 @@ def _build_user_prompt(inp: ReporterInput) -> str:
             f"Analysis:\n{inp.analysis.model_dump_json(indent=2)}\n\n"
             "\n\n\n\n"
         )
+
     txt = (
         "## Data Profile\n"
         f"{inp.profile.model_dump_json(indent=2)}\n\n"

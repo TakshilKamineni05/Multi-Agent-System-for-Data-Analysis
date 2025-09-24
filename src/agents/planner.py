@@ -9,8 +9,8 @@ DEFAULT_SYSTEM_PROMPT = (
     "Rules:\n"
     "- Never write code yourself; only propose steps.\n"
     "- Keep steps minimal but complete; anticipate common pitfalls (parsing dates, NaNs, units).\n"
-    "- Name expected artifacts deterministically (e.g., 'trend_pm25_over_time.png').\n"
-    "- Ensure that referenced columns exist given the profile.\n"
+    "- Name expected artifacts (e.g., 'trend_pm25_over_time.png').\n"
+    "- Make sure to reference specific columns within the dataset when providing instructions."
 )
 
 
@@ -23,8 +23,7 @@ def _build_user_prompt(inp: PlannerInput) -> str:
     return (
         f"INSIGHT ID: {inp.insight.id}\n"
         f"TITLE: {inp.insight.title}\n\n"
-        f"INSTRUCTIONS:\n{inp.insight.instructions}\n\n"
-        f"ACCEPTANCE CRITERIA (JSON):\n{json.dumps(inp.insight.acceptance_criteria, indent=2)}\n\n"
+        f"INSTRUCTIONS:\n{"\n\n".join(inp.insight.instructions)}\n\n"
         f"ROW COUNT: {inp.profile.row_count}\n"
         f"COLUMNS:\n{columns_block}\n\n"
         f"DATASET DESCRIPTION:\n{inp.profile.dataset_detailed_description}\n\n"
