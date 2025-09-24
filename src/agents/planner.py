@@ -1,16 +1,7 @@
-# ──────────────────────────────────────────────────────────────────────────────
-# File: src/agents/planner.py
-# Purpose: Concrete Planner agent that produces a stepwise plan using
-#          OpenAI Structured Outputs that conform to the PlannerOutput Pydantic model.
-# ──────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 import json
-from typing import Optional
-from pydantic import ValidationError
 
-from openai import OpenAI
-
-from src.schemas.models import PlannerInput, PlannerOutput, PlanStep, AiArgs
+from src.models import PlannerInput, PlannerOutput, AiArgs
 
 DEFAULT_SYSTEM_PROMPT = (
     "You are the Planner agent in a multi-agent analytics pipeline. "
@@ -25,7 +16,7 @@ DEFAULT_SYSTEM_PROMPT = (
 
 def _build_user_prompt(inp: PlannerInput) -> str:
     """Render a compact, grounding-rich user message for the model."""
-    # Summarize columns for the model context
+    # Summarise columns for the model context
     cols = [f"- {c.name} (dtype={c.dtype}, missing={c.missing_pct}%)" for c in inp.profile.columns]
     columns_block = "\n".join(cols) if cols else "(no columns)"
 

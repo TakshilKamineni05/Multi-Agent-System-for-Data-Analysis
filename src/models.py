@@ -18,10 +18,18 @@ class DatasetRef(BaseModel):
 class InsightSpec(BaseModel):
     id: str
     title: str
-    instructions: str = Field(..., description="Natural language instructions for the AI to accomplish")
-    acceptance_criteria: Dict[str, Any] = Field(
-        default_factory=dict,
-        description="Keys/thresholds the Evaluator will check"
+    category: str
+    short_description: str
+    instructions: List[str] = Field(..., description="Natural language instructions for the AI to accomplish")
+
+
+def newInsight(id, title, category, short_description, instructions):
+    return InsightSpec(
+        id=id,
+        title=title,
+        category=category,
+        short_description=short_description,
+        instructions=instructions,
     )
 
 
@@ -60,11 +68,15 @@ class PlannerOutput(BaseModel):
                                    description="Concrete preconditions to verify before running the plan", )
 
 
-class ReporterInput(BaseModel):
+class AnalysisOutput(BaseModel):
     insight: InsightSpec
-    profile: ProfilerOutput
     plan: PlannerOutput
     analysis: CoderOutput
+
+
+class ReporterInput(BaseModel):
+    profile: ProfilerOutput
+    reports: list[AnalysisOutput]
 
 
 class ReporterOutput(BaseModel):

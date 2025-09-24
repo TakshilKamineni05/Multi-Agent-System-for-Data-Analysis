@@ -1,8 +1,3 @@
-# ──────────────────────────────────────────────────────────────────────────────
-# File: src/agents/profiler.py
-# Purpose: Profiler agent that inspects a CSV dataset and returns a structured
-#          schema/profile. Tool-enabled via E2B only; read-only profiling.
-# ──────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 from typing import Dict, Any, List
 import json
@@ -11,9 +6,8 @@ from openai.types.responses import ResponseFunctionToolCall
 from pydantic import ValidationError
 from openai import OpenAI
 
-from src.schemas.models import DatasetRef, ColumnSchema, ProfilerOutput, AiArgs
-from src.schemas.tools import TOOL_SCHEMAS, tool_name_to_canonical_name
-from src.tools import e2b
+from src.models import DatasetRef, ColumnSchema, ProfilerOutput, AiArgs
+from src.tools.schema import TOOL_SCHEMAS, tool_name_to_canonical_name
 from src.tools.executor import execute_tool_call
 
 # List of canonical names
@@ -31,6 +25,7 @@ DEFAULT_SYSTEM_PROMPT = (
     "- Return only a ProfilerOutput object."
 )
 
+
 def _build_user_prompt(dataset: DatasetRef) -> str:
     return (
         f"DATASET: {dataset.csv_path}\n"
@@ -39,6 +34,7 @@ def _build_user_prompt(dataset: DatasetRef) -> str:
         "- per-column: inferred dtype, missing_pct, distinct_count, and up to 3 example values\n"
         "Return a ProfilerOutput with that information."
     )
+
 
 class Profiler:
     """Profiler agent using OpenAI Responses API with tool calling."""
@@ -50,11 +46,11 @@ class Profiler:
             TOOL_SCHEMAS[k] for k in _ALLOWED_TOOLS if k in TOOL_SCHEMAS
         ]
 
-    def run(self, dataset: DatasetRef) -> ProfilerOutput:
+    def run(self, dataset: DatasetRef, func_call_extra_args: Dict) -> ProfilerOutput:
         system_prompt = DEFAULT_SYSTEM_PROMPT
         user_prompt = _build_user_prompt(dataset)
 
-        input_list=[
+        input_list = [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt},
         ]
@@ -99,9 +95,10 @@ class Profiler:
             # Execute tools centrally with allowed list
             for call in tool_uses:
                 tool_name = call.name
-                args = json.loads(call.arguments or "{}")
+                args: Dict = json.loads(call.arguments or "{}")
 
-                output = execute_tool_call(tool_name_to_canonical_name(tool_name), args, allowed_tools=_ALLOWED_TOOLS)
+                output = execute_tool_call(tool_name_to_canonical_name(tool_name), args | func_call_extra_args,
+                                           allowed_tools=_ALLOWED_TOOLS)
                 n_tool_calls += 1
                 input_list.append({
                     "type": "function_call_output",

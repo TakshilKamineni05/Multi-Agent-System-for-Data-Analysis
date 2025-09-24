@@ -1,8 +1,3 @@
-# ──────────────────────────────────────────────────────────────────────────────
-# File: src/schemas/tools.py
-# Purpose: Central registry of Tool JSON Schemas (for all agents)
-# Note: Planner itself does not call tools, but tools are centralised here.
-# ──────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 from typing import Dict, Any
 
@@ -26,7 +21,25 @@ TOOL_SCHEMAS: Dict[str, Any] = {
             "required": ["code"],
             "additionalProperties": False,
         },
-
+    },
+    "e2b.install_python_packages": {
+        "type": "function",
+        "name": "e2b-install_python_packages",
+        "description": "Install python packages to the sandbox",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "packages": {
+                    "type": "array",
+                    "description": "The libraries to install",
+                    "items": {
+                        "type": "string",
+                    }
+                }
+            },
+            "required": ["packages"],
+            "additionalProperties": False,
+        },
     },
     "viz.save_plot": {
         "type": "function",

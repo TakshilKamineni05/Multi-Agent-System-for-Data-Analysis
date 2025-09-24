@@ -1,13 +1,9 @@
-# ──────────────────────────────────────────────────────────────────────────────
-# File: src/tools/executor.py
-# Purpose: Centralized tool execution + enforcement of allowed tools per agent
-# ──────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 from typing import Dict, Any, Iterable
 import json
 import importlib
 
-from src.schemas.tools import tool_name_to_canonical_name, canonincal_name_to_path
+from src.tools.schema import tool_name_to_canonical_name, canonincal_name_to_path
 
 
 class ToolExecutionError(Exception):

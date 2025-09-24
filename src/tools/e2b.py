@@ -1,7 +1,3 @@
-# ──────────────────────────────────────────────────────────────────────────────
-# File: src/tools/e2b.py
-# Purpose: E2B-backed functions with reliable text capture for simple prints.
-# ──────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 import os
 import logging
@@ -11,10 +7,12 @@ from typing import Dict, List, Optional, Tuple, Iterable, Any
 
 from e2b_code_interpreter import Sandbox
 
+
 # ---------- small local helpers ----------
 def _ensure_dir(p: Path) -> Path:
     p.mkdir(parents=True, exist_ok=True)
     return p
+
 
 def _get_logger(name: str, log_file: Path) -> logging.Logger:
     logger = logging.getLogger(name)
@@ -27,14 +25,16 @@ def _get_logger(name: str, log_file: Path) -> logging.Logger:
         logger.addHandler(fh)
     return logger
 
+
 # ---------- preinstalled package filter ----------
 _PREINSTALLED = {
-    "jupyter-server","ipykernel","ipython","orjson","pandas","matplotlib","pillow",
-    "e2b_charts","aiohttp","beautifulsoup4","bokeh","gensim","imageio","joblib",
-    "librosa","nltk","numpy","numba","opencv-python","openpyxl","plotly","kaleido",
-    "pytest","python-docx","pytz","requests","scikit-image","scikit-learn","scipy",
-    "seaborn","soundfile","spacy","textblob","tornado","urllib3","xarray","xlrd","sympy",
+    "jupyter-server", "ipykernel", "ipython", "orjson", "pandas", "matplotlib", "pillow",
+    "e2b_charts", "aiohttp", "beautifulsoup4", "bokeh", "gensim", "imageio", "joblib",
+    "librosa", "nltk", "numpy", "numba", "opencv-python", "openpyxl", "plotly", "kaleido",
+    "pytest", "python-docx", "pytz", "requests", "scikit-image", "scikit-learn", "scipy",
+    "seaborn", "soundfile", "spacy", "textblob", "tornado", "urllib3", "xarray", "xlrd", "sympy",
 }
+
 
 def _norm_pkg_name(s: str) -> str:
     s = s.strip()
@@ -48,6 +48,7 @@ def _norm_pkg_name(s: str) -> str:
         s = s.split("[", 1)[0]
     return s.lower().replace("_", "-")
 
+
 @dataclass
 class RunResult:
     code: int
@@ -55,8 +56,10 @@ class RunResult:
     stderr: str
     artifacts: List[Path]
 
+
 class E2BSession:
     """v2 wrapper with correct run_code result handling."""
+
     def __init__(self, run_dir: Path, env: Optional[Dict[str, str]] = None):
         self.run_dir = Path(run_dir)
         self.plots_dir = _ensure_dir(self.run_dir / "figs")
@@ -164,32 +167,24 @@ class E2BSession:
         except Exception:
             pass
 
-# ---------- module-level API used by tools/executor ----------
-_global: Optional[E2BSession] = None
 
-def init(run_dir: str | Path, env: Optional[Dict[str, str]] = None) -> None:
-    global _global
-    _global = E2BSession(Path(run_dir), env=env)
+def run_python(e2b: E2BSession, code: str, timeout: int = 60) -> Dict[str, Any]:
+    if e2b is None:
+        raise RuntimeError("E2B session is not initialized/provided.")
+    res = e2b.run_code(code, timeout=timeout)
+    return {"stdout": res.stdout, "stderr": res.stderr, "artifacts": [str(p) for p in res.artifacts],
+            "exit_code": res.code}
 
-def run_python(code: str, timeout: int = 60) -> Dict[str, Any]:
-    if _global is None:
-        raise RuntimeError("E2B session is not initialized. Call tools.e2b.init(run_dir, env) first.")
-    res = _global.run_code(code, timeout=timeout)
-    return {"stdout": res.stdout, "stderr": res.stderr, "artifacts": [str(p) for p in res.artifacts], "exit_code": res.code}
 
-def upload_file(local_path: str | Path, remote_path: Optional[str] = None) -> str:
-    if _global is None:
-        raise RuntimeError("E2B session is not initialized. Call tools.e2b.init(run_dir, env) first.")
-    return _global.upload_file(local_path, remote_path)
+def upload_file(e2b: E2BSession, local_path: str | Path, remote_path: Optional[str] = None) -> str:
+    if e2b is None:
+        raise RuntimeError("E2B session is not initialized/provided.")
+    return e2b.upload_file(local_path, remote_path)
 
-def install_python_packages(packages: Iterable[str] | str) -> Dict[str, Any]:
-    if _global is None:
-        raise RuntimeError("E2B session is not initialized. Call tools.e2b.init(run_dir, env) first.")
-    ok, output, skipped = _global.install_python_packages(list(packages) if not isinstance(packages, str) else [packages])
+
+def install_python_packages(e2b: E2BSession, packages: Iterable[str] | str) -> Dict[str, Any]:
+    if e2b is None:
+        raise RuntimeError("E2B session is not initialized/provided.")
+    ok, output, skipped = e2b.install_python_packages(
+        list(packages) if not isinstance(packages, str) else [packages])
     return {"ok": ok, "output": output, "skipped": skipped}
-
-def close() -> None:
-    global _global
-    if _global is not None:
-        _global.close()
-        _global = None

@@ -1,31 +1,18 @@
-# ──────────────────────────────────────────────────────────────────────────────
-# File: src/agents/coder.py
-# Purpose: Coder agent that translates a Planner's plan into executable Python
-#          (run in E2B) and returns structured results + execution logs.
-#          Uses OpenAI Responses API with tool calling and Pydantic Structured Outputs.
-# ──────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
-import json
-from typing import Dict, Any, List, Optional
 
-from openai.types.responses import ResponseFunctionToolCall
+import json
+from typing import Dict, Any, List
+
 from openai import OpenAI
+from openai.types.responses import ResponseFunctionToolCall
 from pydantic import ValidationError
 
-from src.schemas.models import (
+from src.models import (
     AiArgs,
-    DatasetRef,
-    InsightSpec,
-    ProfilerOutput,
-    PlannerOutput,
-    # --- Coder schemas to be added to src/schemas/models.py ---
-    # CoderInput,
-    # CoderOutput,
 )
-from src.schemas.tools import TOOL_SCHEMAS, tool_name_to_canonical_name
+from src.models import CoderInput, CoderOutput
 from src.tools.executor import execute_tool_call
-
-from src.schemas.models import CoderInput, CoderOutput
+from src.tools.schema import TOOL_SCHEMAS, tool_name_to_canonical_name
 
 # Allowed tools for the Coder (keep minimal). We purposely do NOT expose any
 # package installation or network tools. All analysis should rely on
@@ -80,7 +67,7 @@ class Coder:
         self.model: str = ai.model
         self._tool_defs = [TOOL_SCHEMAS[k] for k in _ALLOWED_TOOLS if k in TOOL_SCHEMAS]
 
-    def run(self, inp: CoderInput, max_tool_calls: int = 12) -> CoderOutput:
+    def run(self, inp: CoderInput, func_call_extra_args: Dict, max_tool_calls: int = 12) -> CoderOutput:
         system_prompt = DEFAULT_SYSTEM_PROMPT
         user_prompt = _build_user_prompt(inp)
 
@@ -134,7 +121,7 @@ class Coder:
 
                 output = execute_tool_call(
                     tool_name_to_canonical_name(tool_name),
-                    args,
+                    args | func_call_extra_args,
                     allowed_tools=_ALLOWED_TOOLS,
                 )
 
