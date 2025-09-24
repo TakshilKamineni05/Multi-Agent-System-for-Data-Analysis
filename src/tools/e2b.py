@@ -68,7 +68,7 @@ class E2BSession:
         if not os.getenv("E2B_API_KEY"):
             self.logger.error("E2B_API_KEY is not set; Sandbox.create() will fail.")
         env_vars = {**(env or {})}
-        self.sandbox: Sandbox = Sandbox.create(envs=env_vars)
+        self.sandbox: Sandbox = Sandbox.create(envs=env_vars, timeout=600)
         self.artifacts = []
 
     # ---- files ----
@@ -144,7 +144,7 @@ class E2BSession:
                 try:
                     if Path(rp).suffix.lower() not in {".png", ".jpg", ".jpeg", ".svg", ".pdf", ".json", ".md", ".pdf"}:
                         continue
-                    content = self.sandbox.files.read(rp)
+                    content = self.sandbox.files.read(rp, format="bytes")
                     lp = self.plots_dir / Path(rp).name
                     with lp.open("wb") as f:
                         f.write(content if isinstance(content, (bytes, bytearray)) else bytes(str(content), "utf-8"))

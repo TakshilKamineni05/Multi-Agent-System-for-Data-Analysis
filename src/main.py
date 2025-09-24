@@ -36,7 +36,7 @@ def main() -> None:
     load_dotenv()
     csv_path = r"./data/pedestrian_data_tabulated.csv"
     run_dir = Path(f"./runs/{datetime.now().strftime('dev %Y-%m-%d %H.%M.%S')}/")
-    ai = AiArgs(model="gpt-5-mini", openai=OpenAI())
+    ai = AiArgs(model="gpt-5", openai=OpenAI())
 
     profiler = Profiler(ai=ai)
     e2b = E2BSession(run_dir)
@@ -48,7 +48,7 @@ def main() -> None:
 
     save_state("profile_for_ped_data", {'profile': profile})
 
-    insights = [InsightList.trend, InsightList.outstanding_no1]
+    insights = [InsightList.trend]
 
     results = []
 

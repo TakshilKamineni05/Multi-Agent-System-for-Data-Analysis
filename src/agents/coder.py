@@ -101,18 +101,20 @@ class Coder:
                             {"role": "assistant", "content": resp.output_text},
                         ],
                         text_format=CoderResponse,
-                        strict=False
                     )
                     return _build_output(parsed.output_parsed, func_call_extra_args['e2b'])
                 except Exception as e:
                     print(e)
                     # Fallback: JSON parse for resilience
-                    try:
-                        payload = json.loads(resp.output_text or "{}")
-                        return CoderOutput.model_validate(payload)
-                    except Exception as e:
-                        raise ValidationError([f"Coder did not return valid output: {e}"]) from e
-
+                    parsed = self.client.responses.parse(
+                        model=self.model,
+                        input=[
+                            {"role": "system", "content": system_prompt},
+                            {"role": "user", "content": user_prompt},
+                            {"role": "assistant", "content": resp.output_text},
+                        ],
+                        text_format=CoderResponse,
+                    )
             # Execute tool calls and feed outputs back
             for call in tool_uses:
                 tool_name = call.name

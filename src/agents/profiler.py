@@ -21,6 +21,7 @@ DEFAULT_SYSTEM_PROMPT = (
     "- Do NOT transform, rename, filter, or modify the dataset.\n"
     "- All inspection must be done by writing small, read-only pandas code via e2b.run_python\n"
     "  (e.g., infer dtypes, compute missingness %, distinct counts, and a few example values).\n"
+    "- Please understand that this dataset may be multivariate or have a non-standard format. This needs to be accounted for.\n"
     "- Never write files or create plots. Do not save artifacts.\n"
     "- Return only a ProfilerOutput object."
 )

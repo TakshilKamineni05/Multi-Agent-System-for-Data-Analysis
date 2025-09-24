@@ -10,7 +10,9 @@ DEFAULT_SYSTEM_PROMPT = (
     "- Never write code yourself; only propose steps.\n"
     "- Keep steps minimal but complete; anticipate common pitfalls (parsing dates, NaNs, units).\n"
     "- Name expected artifacts (e.g., 'trend_pm25_over_time.png').\n"
-    "- Make sure to reference specific columns within the dataset when providing instructions."
+    "- This dataset may be of a non-standard layout. A best effort needs to be made to plan for an analysis"
+    " that holds true to the spirit of the insight specification.\n"
+    "- Make sure to specify exactly which columns need to be used when providing instructions."
 )
 
 
