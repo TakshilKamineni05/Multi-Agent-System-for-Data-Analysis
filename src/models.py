@@ -5,7 +5,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import List, Optional, Dict, Any
+from typing import List, Optional, Dict, Any, Literal
 
 from openai import OpenAI
 from pydantic import BaseModel, Field
@@ -36,9 +36,13 @@ def newInsight(id, title, category, short_description, instructions):
 class ColumnSchema(BaseModel):
     name: str
     dtype: str
+    value_type: Literal["Nominal", "Ordinal", "Discrete", "Continuous"]
     distinct_count: Optional[int] = None
     missing_pct: Optional[float] = None
     example_values: Optional[List[str]] = None
+    min_value: Optional[str] = None
+    max_value: Optional[str] = None
+    categorical_full_values_list: Optional[List[str]] = None
 
 
 class ProfilerOutput(BaseModel):
@@ -102,16 +106,15 @@ class CoderInput(BaseModel):
 
 class CoderResponse(BaseModel):
     success: bool
-    result_str: str = Field(..., description="The result of the analysis in a short paragraph")
-    result_json: str = Field(..., description="A full description of the analysis' results and findings")
+    result_short: str = Field(..., description="The result of the analysis in a short paragraph. It should include a short summary of the major findings if any.")
+    result_long: str = Field(..., description="The full result of the analysis given in detail.")
 
 
 class CoderOutput(BaseModel):
     success: bool
+    result_short: str
+    result_long: str
     artifacts: List[str]
-    short_result: str
-    results: Dict
-    logs: List[str] = Field(default_factory=list)
 
 
 @dataclass

@@ -38,23 +38,7 @@ DEFAULT_SYSTEM_PROMPT = (
 
 
 def _build_user_prompt(inp: CoderInput) -> str:
-    # Columns summary for grounding
-    cols = [
-        f"- {c.name} (dtype={c.dtype}, missing={c.missing_pct}%, distinct={c.distinct_count})"
-        for c in (inp.profile.columns or [])
-    ]
-    columns_block = "\n".join(cols) if cols else "(no columns)"
-
-    return (
-        f"DATASET: {inp.dataset.csv_path}\n"
-        f"INSIGHT: {inp.insight.id} — {inp.insight.title}\n\n"
-        # f"INSTRUCTIONS:\n{inp.insight.instructions}\n\n"
-        f"PROFILE (ROW COUNT): {inp.profile.row_count}\n"
-        f"PROFILE (COLUMNS):\n{columns_block}\n\n"
-        f"DATASET DESCRIPTION:\n{inp.profile.dataset_detailed_description}\n\n"
-        f"PLANNER STEPS (natural language):\n{"\n".join(f"• {s.description} — {s.reasoning}" for s in inp.plan.plan)}"
-        f"Implement and run the analysis in tool-called code blocks. Return only a CoderOutput."
-    )
+    return inp.model_dump_json(indent=2)
 
 
 class Coder:
@@ -102,7 +86,6 @@ class Coder:
                         ],
                         text_format=CoderResponse,
                     )
-                    return _build_output(parsed.output_parsed, func_call_extra_args['e2b'])
                 except Exception as e:
                     print(e)
                     # Fallback: JSON parse for resilience
@@ -115,6 +98,7 @@ class Coder:
                         ],
                         text_format=CoderResponse,
                     )
+                return _build_output(parsed.output_parsed, func_call_extra_args['e2b'], input_list)
             # Execute tool calls and feed outputs back
             for call in tool_uses:
                 tool_name = call.name
@@ -141,12 +125,10 @@ class Coder:
             )
 
 
-def _build_output(res: CoderResponse, e2b: E2BSession, input_list) -> CoderOutput:
-    logs: list[str] = [x for x in input_list if x["type"] == "function_call_output"]
+def _build_output(res: CoderResponse, e2b: E2BSession, _input_list) -> CoderOutput:
     return CoderOutput(
         success=res.success,
         artifacts=list(set(e2b.artifacts)),
-        short_result=res.result_str,
-        results=json.loads(res.result_json),
-        logs=logs,
+        result_short=res.result_short,
+        result_long=res.result_long,
     )

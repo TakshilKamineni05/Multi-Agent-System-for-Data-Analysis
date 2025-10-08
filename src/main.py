@@ -34,9 +34,9 @@ def load_state(name: str):
 
 def main() -> None:
     load_dotenv()
-    csv_path = r"./data/pedestrian_data_tabulated.csv"
+    csv_path = r"./data/pedestrian_data_lean.csv"
     run_dir = Path(f"./runs/{datetime.now().strftime('dev %Y-%m-%d %H.%M.%S')}/")
-    ai = AiArgs(model="gpt-5", openai=OpenAI())
+    ai = AiArgs(model="gpt-5-mini", openai=OpenAI())
 
     profiler = Profiler(ai=ai)
     e2b = E2BSession(run_dir)
@@ -48,13 +48,15 @@ def main() -> None:
 
     save_state("profile_for_ped_data", {'profile': profile})
 
-    insights = [InsightList.trend]
+    insights = [InsightList.outlier]
 
     results = []
 
     for i, insight in enumerate(insights):
         output = run_analysis(insight, i + 1, ai, csv_path, profile, run_dir)
         results.append(output)
+
+    save_state("res", {'results': results, profile: profile})
 
     reporter = Reporter(ai=ai)
     report = reporter.run(ReporterInput(reports=results, profile=profile))

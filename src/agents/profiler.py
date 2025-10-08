@@ -33,7 +33,9 @@ def _build_user_prompt(dataset: DatasetRef) -> str:
         "Write pandas code in e2b.run_python that reads this CSV path directly and computes:\n"
         "- row_count\n"
         "- per-column: inferred dtype, missing_pct, distinct_count, and up to 3 example values\n"
-        "Return a ProfilerOutput with that information."
+        "- If a column is categorical (for example 'Sensor_Name') then make sure to list out all values. "
+        "You might have to do more analysis and run more code to get these values.\n"
+        "Return a ProfilerOutput with that information.\n"
     )
 
 

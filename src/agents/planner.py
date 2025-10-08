@@ -17,20 +17,7 @@ DEFAULT_SYSTEM_PROMPT = (
 
 
 def _build_user_prompt(inp: PlannerInput) -> str:
-    """Render a compact, grounding-rich user message for the model."""
-    # Summarise columns for the model context
-    cols = [f"- {c.name} (dtype={c.dtype}, missing={c.missing_pct}%)" for c in inp.profile.columns]
-    columns_block = "\n".join(cols) if cols else "(no columns)"
-
-    return (
-        f"INSIGHT ID: {inp.insight.id}\n"
-        f"TITLE: {inp.insight.title}\n\n"
-        f"INSTRUCTIONS:\n{"\n\n".join(inp.insight.instructions)}\n\n"
-        f"ROW COUNT: {inp.profile.row_count}\n"
-        f"COLUMNS:\n{columns_block}\n\n"
-        f"DATASET DESCRIPTION:\n{inp.profile.dataset_detailed_description}\n\n"
-        "Return only a structured plan conforming to the PlannerOutput schema."
-    )
+    return inp.model_dump_json(indent=2)
 
 
 class Planner:
