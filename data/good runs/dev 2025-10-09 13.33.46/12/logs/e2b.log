@@ -1,0 +1,6 @@
+2025-10-09 14:49:53,201 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:49:53,860 [INFO] Response 201
+2025-10-09 14:49:54,126 [INFO] Request: POST https://49983-ij2yuye4vouh2okcovldm.e2b.app/files
+2025-10-09 14:50:05,104 [INFO] Response: 200 https://49983-ij2yuye4vouh2okcovldm.e2b.app/files
+2025-10-09 14:50:44,785 [INFO] Request DELETE https://api.e2b.app/sandboxes/ij2yuye4vouh2okcovldm
+2025-10-09 14:50:45,184 [INFO] Response 204

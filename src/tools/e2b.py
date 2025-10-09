@@ -68,7 +68,7 @@ class E2BSession:
         if not os.getenv("E2B_API_KEY"):
             self.logger.error("E2B_API_KEY is not set; Sandbox.create() will fail.")
         env_vars = {**(env or {})}
-        self.sandbox: Sandbox = Sandbox.create(envs=env_vars, timeout=600)
+        self.sandbox: Sandbox = Sandbox.create(envs=env_vars, timeout=3_600) # 1 hour
         self.artifacts = []
 
     # ---- files ----
@@ -169,6 +169,11 @@ class E2BSession:
             self.sandbox.kill()
         except Exception:
             pass
+
+    def get_artifact_paths(self) -> List[str]:
+        paths = [str(x) for x in self.artifacts]
+        self.logger.debug(paths)
+        return paths
 
 
 def run_python(e2b: E2BSession, code: str, timeout: int = 60) -> Dict[str, Any]:

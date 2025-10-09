@@ -31,32 +31,34 @@ def load_state(name: str):
     with open(f"temp/{name}.pkl", "rb") as f:
         return pickle.load(f)
 
-
 def main() -> None:
     load_dotenv()
     csv_path = r"./data/pedestrian_data_lean.csv"
     run_dir = Path(f"./runs/{datetime.now().strftime('dev %Y-%m-%d %H.%M.%S')}/")
     ai = AiArgs(model="gpt-5-mini", openai=OpenAI())
 
-    profiler = Profiler(ai=ai)
-    e2b = E2BSession(run_dir)
-    remote_path = e2b.upload_file(csv_path)
-    profile = profiler.run(DatasetRef(csv_path=remote_path), {'e2b': e2b})
-    e2b.close()
-    print("=== PROFILE ===")
-    print(profile.model_dump_json(indent=2))
+    # profiler = Profiler(ai=ai)
+    # e2b = E2BSession(run_dir)
+    # remote_path = e2b.upload_file(csv_path)
+    # profile = profiler.run(DatasetRef(csv_path=remote_path), {'e2b': e2b})
+    # e2b.close()
+    # print("=== PROFILE ===")
+    # print(profile.model_dump_json(indent=2))
 
-    save_state("profile_for_ped_data", {'profile': profile})
+    # save_state("profile_for_ped_data", {'profile': profile})
+    x = load_state("profile_for_ped_data")
+    profile = x["profile"]
 
-    insights = [InsightList.outlier]
+    insights = InsightList.all
 
     results = []
 
     for i, insight in enumerate(insights):
-        output = run_analysis(insight, i + 1, ai, csv_path, profile, run_dir)
-        results.append(output)
-
-    save_state("res", {'results': results, profile: profile})
+        try:
+            output = run_analysis(insight, i + 1, ai, csv_path, profile, run_dir)
+            results.append(output)
+        except:
+            print(f"Failed to run analysis for insight {insight.title}")
 
     reporter = Reporter(ai=ai)
     report = reporter.run(ReporterInput(reports=results, profile=profile))
@@ -77,7 +79,6 @@ def run_analysis(insight: InsightSpec, insight_no: int, ai: AiArgs, csv_path: st
     coder = Coder(ai=ai)
 
     p_input = PlannerInput(insight=insight, profile=profile)
-
     plan = planner.run(p_input)
 
     print("\n=== PLAN ===")

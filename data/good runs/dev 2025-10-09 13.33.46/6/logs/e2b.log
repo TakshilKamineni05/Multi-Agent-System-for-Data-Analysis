@@ -1,0 +1,1135 @@
+2025-10-09 13:51:28,802 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 13:51:29,417 [INFO] Response 201
+2025-10-09 13:51:29,671 [INFO] Request: POST https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 13:51:40,177 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 13:52:39,107 [INFO] Request: POST https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 13:52:39,436 [INFO] Response: 200 https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 13:52:39,947 [INFO] Loading /home/user/pedestrian_data_lean.csv
+2025-10-09 13:52:40,498 [INFO] Rows loaded: 484437
+Columns: ['Year', 'Month', 'Day', 'Weekday', 'Hour', 'Sensor_Name', 'Hourly_Counts']
+2025-10-09 13:52:53,502 [INFO] Invalid timestamps: 0
+Bad month rows: 0 Bad hour rows: 0
+Missing Hourly_Counts: 0
+2025-10-09 13:52:53,810 [INFO] Rows before dedup: 484437 after dedup: 484437
+Sensors found: 73
+2025-10-09 14:09:27,314 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:27,501 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:27,541 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:27,708 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:27,740 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:27,950 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,167 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,347 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,405 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,570 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,588 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,754 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,763 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,929 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:28,940 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,103 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,149 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,315 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,326 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,492 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,501 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,667 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,677 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,844 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:29,849 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,012 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,020 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,183 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,205 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,387 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,602 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,770 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,777 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,937 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:30,980 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,151 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,228 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,408 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,415 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,606 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,646 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,819 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,829 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:31,996 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,006 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,172 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,183 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,348 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,394 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,559 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,571 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,733 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,741 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,905 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:32,925 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,091 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,097 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,264 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,268 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,433 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,454 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,620 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,627 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,793 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,803 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,964 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:33,974 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,141 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,153 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,313 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,357 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,526 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,584 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,749 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,756 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,922 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:34,950 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,122 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,196 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,361 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,370 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,543 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,623 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,790 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,800 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,964 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:35,980 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,153 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,188 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,353 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,366 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,533 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,542 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,705 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,722 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,889 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:36,921 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,089 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,096 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,257 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,297 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,464 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,484 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,650 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,656 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,823 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,832 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:37,999 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,006 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,171 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,188 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,361 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,374 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,545 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,606 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,767 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,773 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,936 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:38,944 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,110 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,129 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,295 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,313 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,480 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,487 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,652 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,692 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,853 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:39,861 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,026 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,032 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,203 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,255 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,421 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,452 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,627 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,669 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,852 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:40,868 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:41,040 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:41,063 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:41,229 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:41,236 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:41,406 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:41,431 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:41,596 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:55,392 [INFO] Request: POST https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 14:09:55,622 [INFO] Response: 200 https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 14:09:56,101 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,287 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,359 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,527 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,541 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,712 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,729 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,898 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:56,920 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,094 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,131 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,306 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,319 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,493 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,518 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,692 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,709 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,883 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:57,899 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,073 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,126 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,292 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,334 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,503 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,531 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,695 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,754 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,924 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:58,999 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,158 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,208 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,374 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,402 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,581 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,634 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,804 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,810 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:09:59,976 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,052 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,215 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,234 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,401 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,411 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,576 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,586 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,750 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:00,836 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,001 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,049 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,211 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,217 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,380 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,396 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,557 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,566 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,732 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,739 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,902 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:01,909 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,080 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,113 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,276 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,294 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,460 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,500 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,662 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,682 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,852 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:02,930 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,100 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,166 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,332 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,340 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,506 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,512 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,677 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,692 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,857 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:03,867 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,030 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,050 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,220 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,258 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,424 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,434 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,600 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,607 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,770 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,786 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,951 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:04,964 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,130 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,165 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,331 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,345 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,511 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,544 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,708 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,722 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,891 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:05,923 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,091 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,122 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,282 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,305 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,467 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,487 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,650 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,666 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,827 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:06,849 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,010 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,040 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,207 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,215 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,377 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,390 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,555 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,563 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,730 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,735 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,897 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:07,902 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,080 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,122 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,285 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,306 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,467 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,501 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,666 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,673 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,836 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:08,856 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,022 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,068 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,231 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,237 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,397 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,407 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,574 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,601 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,767 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,781 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,948 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:09,962 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:10,126 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:14,838 [INFO] Request: POST https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 14:10:14,999 [INFO] Response: 200 https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 14:10:15,522 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:15,692 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:15,760 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:15,923 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:15,939 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,108 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,140 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,302 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,311 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,477 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,486 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,651 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,683 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,850 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:16,861 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,028 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,038 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,213 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,224 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,390 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,398 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,562 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,585 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,750 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,765 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,931 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:17,959 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,129 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,199 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,363 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,374 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,537 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,591 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,758 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,767 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,933 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:18,974 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,135 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,150 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,320 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,386 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,546 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,557 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,720 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,739 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,908 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:19,983 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,148 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,160 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,328 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,368 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,533 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,562 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,731 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,791 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,956 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:20,962 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,125 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,133 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,298 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,303 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,463 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,483 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,657 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,723 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,884 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:21,893 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,056 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,078 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,244 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,254 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,418 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,449 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,615 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,622 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,785 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,798 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,962 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:22,984 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,145 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,169 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,329 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,339 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,505 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,515 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,682 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,741 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,903 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:23,913 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,077 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,091 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,254 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,263 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,427 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,443 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,604 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,612 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,776 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,790 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:24,962 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,018 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,180 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,192 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,358 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,363 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,528 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,545 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,716 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,766 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,933 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:25,937 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,098 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,105 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,270 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,278 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,441 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,484 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,652 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,660 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,828 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,832 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:26,999 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,015 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,185 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,188 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,355 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,395 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,567 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,614 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,776 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,790 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,955 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:27,985 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,151 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,181 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,345 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,357 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,518 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,524 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,687 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,694 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,865 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:28,888 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:29,052 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:29,067 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:29,232 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:41,276 [INFO] Request: POST https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 14:10:41,438 [INFO] Response: 200 https://49999-ieek2suwffb0knnpeah7u.e2b.app/execute
+2025-10-09 14:10:41,682 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:41,843 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:41,889 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,053 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,061 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,228 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,234 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,396 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,405 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,569 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,602 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,767 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,776 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:42,944 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,013 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,178 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,220 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,384 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,425 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,589 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,598 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,765 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,775 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,941 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:43,955 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,121 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,128 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,292 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,314 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,479 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,524 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,689 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,697 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,863 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:44,873 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,037 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,056 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,221 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,229 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,395 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,404 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,570 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,580 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,750 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,821 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:45,989 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,064 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,231 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,278 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,449 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,488 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,653 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,661 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,831 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:46,891 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,062 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,107 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,271 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,275 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,443 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,475 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,639 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,655 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,818 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,837 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:47,998 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,007 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,168 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,218 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,379 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,452 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,613 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,620 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,786 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,793 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:48,973 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,004 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,175 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,181 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,340 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,387 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,554 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,565 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,735 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,803 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,968 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:49,977 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,142 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,148 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,308 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,317 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,483 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,519 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,682 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,697 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,862 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:50,871 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,031 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,064 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,229 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,263 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,433 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,467 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,636 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,666 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,832 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:51,868 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,033 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,041 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,207 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,223 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,388 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,395 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,561 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,569 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,731 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,736 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,901 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:52,933 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,099 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,105 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,270 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,275 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,447 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,457 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,618 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,640 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,804 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,820 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:53,985 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,007 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,173 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,223 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,388 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,405 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,595 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,617 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,783 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,789 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,956 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:54,969 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:55,139 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:55,162 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:55,326 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:55,331 [INFO] Request: GET https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:10:55,494 [INFO] Response: 200 https://49983-ieek2suwffb0knnpeah7u.e2b.app/files
+2025-10-09 14:12:16,475 [INFO] Request DELETE https://api.e2b.app/sandboxes/ieek2suwffb0knnpeah7u
+2025-10-09 14:12:16,952 [INFO] Response 204
+2025-10-09 14:13:10,058 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:13:11,153 [INFO] Response 201
+2025-10-09 14:13:11,411 [INFO] Request: POST https://49983-i4xryeh0tsagup3yak6gc.e2b.app/files
+2025-10-09 14:13:21,932 [INFO] Response: 200 https://49983-i4xryeh0tsagup3yak6gc.e2b.app/files
+2025-10-09 14:15:24,655 [INFO] Request: POST https://49999-i4xryeh0tsagup3yak6gc.e2b.app/execute
+2025-10-09 14:15:24,986 [INFO] Response: 200 https://49999-i4xryeh0tsagup3yak6gc.e2b.app/execute
+2025-10-09 14:15:25,492 [INFO] Reading CSV...
+2025-10-09 14:15:26,031 [INFO] Shape: (484437, 7)
+2025-10-09 14:15:26,730 [INFO] Building timestamps...
+2025-10-09 14:15:27,722 [INFO] Dropped 0 rows due to invalid timestamp or counts.
+Detecting duplicates by (Sensor_Name, timestamp)...
+2025-10-09 14:17:46,852 [INFO] Request: POST https://49999-i4xryeh0tsagup3yak6gc.e2b.app/execute
+2025-10-09 14:17:47,451 [INFO] Response: 200 https://49999-i4xryeh0tsagup3yak6gc.e2b.app/execute
+2025-10-09 14:18:04,182 [INFO] Request: POST https://49999-i4xryeh0tsagup3yak6gc.e2b.app/execute
+2025-10-09 14:18:04,350 [INFO] Response: 200 https://49999-i4xryeh0tsagup3yak6gc.e2b.app/execute
+2025-10-09 14:19:55,774 [INFO] Request DELETE https://api.e2b.app/sandboxes/i4xryeh0tsagup3yak6gc
+2025-10-09 14:19:56,253 [INFO] Response 204
+2025-10-09 14:20:38,080 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:20:38,799 [INFO] Response 201
+2025-10-09 14:20:39,059 [INFO] Request: POST https://49983-ikswgbgtdqtpfasgyneij.e2b.app/files
+2025-10-09 14:20:50,311 [INFO] Response: 200 https://49983-ikswgbgtdqtpfasgyneij.e2b.app/files
+2025-10-09 14:21:57,330 [INFO] Request: POST https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:21:57,722 [INFO] Response: 200 https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:21:59,216 [INFO] Loading data...
+2025-10-09 14:21:59,804 [INFO] Read rows,cols: (484437, 7)
+Missing required columns: []
+Invalid month rows: 0
+Invalid day rows: 0
+Invalid hour rows: 0
+Negative Hourly_Counts rows: 0
+NaT after to_datetime: 0
+2025-10-09 14:22:00,016 [INFO] Duplicate rows (same sensor, dt): 0
+Overall series points: 7296
+Number of sensors: 73
+Analyzing overall series...
+2025-10-09 14:22:00,106 [ERROR] /tmp/ipykernel_630/3062783920.py:98: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(ser_df.index.min(), ser_df.index.max(), freq='H')
+2025-10-09 14:23:35,132 [INFO] Request: POST https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:23:35,576 [INFO] Response: 200 https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:25:08,326 [INFO] Request: POST https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:25:08,614 [INFO] Response: 200 https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:25:29,808 [INFO] Request: POST https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:25:29,971 [INFO] Response: 200 https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:25:50,000 [INFO] Request: POST https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:25:50,177 [INFO] Response: 200 https://49999-ikswgbgtdqtpfasgyneij.e2b.app/execute
+2025-10-09 14:25:51,186 [ERROR] /tmp/ipykernel_898/379221184.py:16: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(re['dt'].min(), re['dt'].max(), freq='H')
+2025-10-09 14:26:49,593 [INFO] Request DELETE https://api.e2b.app/sandboxes/ikswgbgtdqtpfasgyneij
+2025-10-09 14:26:50,061 [INFO] Response 204
+2025-10-09 14:27:44,475 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:27:45,114 [INFO] Response 201
+2025-10-09 14:27:45,385 [INFO] Request: POST https://49983-iogh36otzbh58zawtbijx.e2b.app/files
+2025-10-09 14:27:56,072 [INFO] Response: 200 https://49983-iogh36otzbh58zawtbijx.e2b.app/files
+2025-10-09 14:29:16,571 [INFO] Request: POST https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:29:16,889 [INFO] Response: 200 https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:29:24,280 [INFO] Request: POST https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:29:24,443 [INFO] Response: 200 https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:29:24,457 [INFO] {'metrics_rows': 0, 'candidates': None, 'plots_count': 0, 'plots': [], 'report_exists': False, 'no_season_exists': False}
+2025-10-09 14:29:39,900 [INFO] Request: POST https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:29:40,062 [INFO] Response: 200 https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:29:40,823 [INFO] Constructing timestamps...
+2025-10-09 14:29:48,752 [INFO] NaT count: 0
+num sensors 73
+2025-10-09 14:29:48,927 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:49,187 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:49,459 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:49,731 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:50,009 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:50,278 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:50,572 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:50,850 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:51,143 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:51,401 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:51,648 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:51,917 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+/tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:29:51,948 [INFO] skip reasons count: Counter({'ok': 71, 'too_many_gaps': 2})
+Victoria Point ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+New Quay ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Waterfront City ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Webb Bridge ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Princes Bridge ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Sandridge Bridge ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+The Arts Centre ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Bourke St Bridge ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Lygon St (West) ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Alfred Place ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 0.9901315789473685})
+Lygon St (East) ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 0.9901315789473685})
+Queen St (West) ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 0.9902686403508771})
+Southbank ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Collins Place (North) ('too_many_gaps', 0.4967105263157895)
+Town Hall (West) ('too_many_gaps', 0.4967105263157895)
+Swanston St - RMIT Building 80 ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Collins Place (South) ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 0.8388157894736842})
+Collins St (North) ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 0.8847313596491229})
+Bourke Street Mall (South) ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+Bourke Street Mall (North) ('ok', {'median_interval': 1.0, 'span_hours': 7295.0, 'fraction_present': 1.0})
+agg median_interval 1.0
+done
+2025-10-09 14:29:51,948 [ERROR] /tmp/ipykernel_630/4149758822.py:42: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(ser.index.min(), ser.index.max(), freq='H')
+2025-10-09 14:30:43,793 [INFO] Request: POST https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:30:43,962 [INFO] Response: 200 https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:30:44,213 [INFO] Loading data...
+2025-10-09 14:30:44,591 [INFO] Rows: 484437
+Making timestamps...
+2025-10-09 14:30:52,466 [INFO] Sensors count: 73
+Analyzing Victoria Point: span_hours=7295.0, candidates=60
+2025-10-09 14:30:52,524 [ERROR] /tmp/ipykernel_630/318219954.py:77: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  expected_idx = pd.date_range(series.index.min(), series.index.max(), freq='H')
+2025-10-09 14:30:56,919 [INFO] Analyzing New Quay: span_hours=7295.0, candidates=60
+2025-10-09 14:31:01,412 [INFO] Analyzing Waterfront City: span_hours=7295.0, candidates=60
+2025-10-09 14:31:05,892 [INFO] Analyzing Webb Bridge: span_hours=7295.0, candidates=60
+2025-10-09 14:31:10,261 [INFO] Analyzing Princes Bridge: span_hours=7295.0, candidates=60
+2025-10-09 14:31:14,362 [INFO] Analyzing Sandridge Bridge: span_hours=7295.0, candidates=60
+2025-10-09 14:31:18,572 [INFO] Analyzing The Arts Centre: span_hours=7295.0, candidates=60
+2025-10-09 14:31:22,717 [INFO] Analyzing Bourke St Bridge: span_hours=7295.0, candidates=60
+2025-10-09 14:31:26,995 [INFO] Analyzing Lygon St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:31:31,083 [INFO] Analyzing Alfred Place: span_hours=7295.0, candidates=60
+2025-10-09 14:31:34,718 [INFO] Analyzing Lygon St (East): span_hours=7295.0, candidates=60
+2025-10-09 14:31:38,629 [INFO] Analyzing Queen St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:31:42,485 [INFO] Analyzing Southbank: span_hours=7295.0, candidates=60
+2025-10-09 14:31:46,753 [INFO] Analyzing Swanston St - RMIT Building 80: span_hours=7295.0, candidates=60
+2025-10-09 14:31:51,091 [INFO] Analyzing Collins Place (South): span_hours=7295.0, candidates=60
+2025-10-09 14:31:54,798 [INFO] Analyzing Collins St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:31:58,694 [INFO] Analyzing Bourke Street Mall (South): span_hours=7295.0, candidates=60
+2025-10-09 14:32:02,866 [INFO] Analyzing Bourke Street Mall (North): span_hours=7295.0, candidates=60
+2025-10-09 14:32:07,358 [INFO] Analyzing Melbourne Central: span_hours=7295.0, candidates=60
+2025-10-09 14:32:11,976 [INFO] Analyzing State Library - New: span_hours=7295.0, candidates=60
+2025-10-09 14:32:16,731 [INFO] Analyzing QV Market-Elizabeth St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:32:21,119 [INFO] Analyzing Spencer St-Collins St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:32:25,731 [INFO] Analyzing Spencer St-Collins St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:32:29,948 [INFO] Analyzing Southern Cross Station: span_hours=7295.0, candidates=60
+2025-10-09 14:32:30,028 [ERROR] /usr/local/lib/python3.12/site-packages/numpy/lib/function_base.py:2897: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/usr/local/lib/python3.12/site-packages/numpy/lib/function_base.py:2898: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+2025-10-09 14:32:33,910 [INFO] Analyzing Melbourne Convention Exhibition Centre: span_hours=7224.0, candidates=60
+2025-10-09 14:32:38,066 [INFO] Analyzing Birrarung Marr: span_hours=743.0, candidates=10
+2025-10-09 14:32:38,455 [INFO] Analyzing Flinders Street Station Underpass: span_hours=7295.0, candidates=60
+2025-10-09 14:32:42,776 [INFO] Analyzing Chinatown-Lt Bourke St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:32:46,950 [INFO] Analyzing Chinatown-Swanston St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:32:50,700 [INFO] Analyzing Bourke St-Russell St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:32:54,991 [INFO] Analyzing QV Market-Peel St: span_hours=7295.0, candidates=60
+2025-10-09 14:32:58,759 [INFO] Analyzing Lonsdale St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:33:02,757 [INFO] Analyzing Lonsdale St-Spring St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:33:07,166 [INFO] Analyzing St Kilda Rd-Alexandra Gardens: span_hours=7295.0, candidates=60
+2025-10-09 14:33:11,476 [INFO] Analyzing QVM-Queen St (East): span_hours=7295.0, candidates=60
+2025-10-09 14:33:15,671 [INFO] Analyzing Melbourne Central-Elizabeth St (East): span_hours=7295.0, candidates=60
+2025-10-09 14:33:20,271 [INFO] Analyzing Grattan St-Swanston St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:33:24,956 [INFO] Analyzing Tin Alley-Swanston St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:33:29,058 [INFO] Analyzing Monash Rd-Swanston St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:33:32,327 [INFO] Analyzing Flinders La-Swanston St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:33:36,478 [INFO] Analyzing Pelham St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:33:40,811 [INFO] Analyzing Elizabeth St-Lonsdale St (South): span_hours=3623.0, candidates=50
+2025-10-09 14:33:43,631 [INFO] Analyzing QVM-Therry St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:33:48,159 [INFO] Analyzing QVM-Franklin St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:33:52,798 [INFO] Analyzing Faraday St-Lygon St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:33:57,634 [INFO] Analyzing Lincoln-Swanston(West): span_hours=7295.0, candidates=60
+2025-10-09 14:34:02,528 [INFO] Analyzing Elizabeth St-La Trobe St (East): span_hours=960.0, candidates=13
+2025-10-09 14:34:03,197 [INFO] Analyzing Lonsdale St - Elizabeth St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:34:07,513 [INFO] Analyzing Bourke St - Spencer St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:34:11,991 [INFO] Analyzing Swanston St - RMIT Building 14: span_hours=7295.0, candidates=60
+2025-10-09 14:34:15,680 [INFO] Analyzing La Trobe St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:34:20,172 [INFO] Analyzing 231 Bourke St: span_hours=7295.0, candidates=60
+2025-10-09 14:34:24,083 [INFO] Analyzing Royal Pde - Grattan St: span_hours=7295.0, candidates=60
+2025-10-09 14:34:27,199 [INFO] Analyzing Swanston St - City Square: span_hours=7295.0, candidates=60
+2025-10-09 14:34:31,254 [INFO] Analyzing Flinders Ln - Degraves St (Crossing): span_hours=7295.0, candidates=60
+2025-10-09 14:34:35,598 [INFO] Analyzing Flinders Ln - Degraves St (North): span_hours=7295.0, candidates=60
+2025-10-09 14:34:40,250 [INFO] Analyzing Flinders Ln - Degraves St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:34:44,698 [INFO] Analyzing Errol Street (East): span_hours=7295.0, candidates=60
+2025-10-09 14:34:49,270 [INFO] Analyzing Westwood Place: span_hours=7295.0, candidates=60
+2025-10-09 14:34:53,253 [INFO] Analyzing Bourke St - Spencer St (South): span_hours=1415.0, candidates=19
+2025-10-09 14:34:54,133 [INFO] Analyzing Flinders St - ACMI: span_hours=7295.0, candidates=60
+2025-10-09 14:34:58,713 [INFO] Analyzing Spring St - Flinders St (West): span_hours=7295.0, candidates=60
+2025-10-09 14:35:03,500 [INFO] Analyzing Macaulay Rd - Bellair St: span_hours=7295.0, candidates=60
+2025-10-09 14:35:07,929 [INFO] Analyzing Harbour Esplanade (West) - Bike Path: span_hours=7176.0, candidates=60
+2025-10-09 14:35:12,276 [INFO] Analyzing Harbour Esplanade (West) - Ped Path: span_hours=7295.0, candidates=60
+2025-10-09 14:35:16,540 [INFO] Analyzing Flinders St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:35:20,540 [INFO] Analyzing Elizabeth St - Flinders St (East) - New footpath: span_hours=7295.0, candidates=60
+2025-10-09 14:35:25,012 [INFO] Analyzing Macaulay Rd (North): span_hours=7295.0, candidates=60
+2025-10-09 14:35:29,611 [INFO] Analyzing Queensberry St - Errol St (South): span_hours=7295.0, candidates=60
+2025-10-09 14:35:33,508 [INFO] Analyzing Little Collins St-Swanston St (East): span_hours=5639.0, candidates=60
+2025-10-09 14:35:37,415 [INFO] Analyzing Errol St (West): span_hours=2951.0, candidates=40
+2025-10-09 14:35:39,477 [INFO] Analyzing ALL_SENSORS_AGG: span_hours=7295.0, candidates=60
+2025-10-09 14:35:43,845 [INFO] Wrote /home/user/candidate_periods.json
+Wrote /home/user/seasonality_periods_table.csv
+Chosen sensors count: 0
+Wrote /home/user/no_seasonality_detected.txt
+Done
+2025-10-09 14:35:53,838 [INFO] Request: POST https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:35:54,002 [INFO] Response: 200 https://49999-iogh36otzbh58zawtbijx.e2b.app/execute
+2025-10-09 14:35:54,038 [INFO] metrics rows 4152
+Top 10 by r_shift:
+                          Sensor_Name  period_hours  r_shift  acf_lagP  permutation_pvalue  signal_to_noise  fraction_of_cycles_with_corr
+           Bourke Street Mall (North)           168 0.967960  0.967960                 1.0        28.220133                           1.0
+           Bourke Street Mall (South)           168 0.962297  0.962297                 1.0        24.579746                           1.0
+           Bourke Street Mall (North)           336 0.961067  0.961067                 1.0        32.145627                           1.0
+Melbourne Central-Elizabeth St (East)           168 0.959730  0.959730                 1.0        23.494503                           1.0
+    Flinders Ln - Degraves St (North)           168 0.956370  0.956370                 1.0        31.992507                           1.0
+                  State Library - New           168 0.955648  0.955648                 1.0        21.685443                           1.0
+   Lonsdale St - Elizabeth St (North)           168 0.955007  0.955007                 1.0        21.131358                           1.0
+           Bourke Street Mall (North)           504 0.954670  0.954670                 1.0        35.279343                           1.0
+Melbourne Central-Elizabeth St (East)           336 0.952449  0.952449                 1.0        25.447519                           1.0
+    Flinders Ln - Degraves St (North)           336 0.952040  0.952040                 1.0        34.420328                           1.0
+
+Top 10 by signal_to_noise:
+                      Sensor_Name  period_hours  r_shift  signal_to_noise  permutation_pvalue
+                  Errol St (West)           768 0.866742      1429.919151                 1.0
+              Lonsdale St (South)          1248 0.484249       558.528272                 1.0
+                  Errol St (West)           744 0.871338       466.819825                 1.0
+Queensberry St - Errol St (South)          1080 0.831617       399.918947                 1.0
+                  Errol St (West)           960 0.866307       309.527692                 1.0
+                  Errol St (West)           792 0.871902       292.581025                 1.0
+  Elizabeth St-La Trobe St (East)           264 0.900419       291.810864                 1.0
+Queensberry St - Errol St (South)          1224 0.820777       288.852061                 1.0
+Queensberry St - Errol St (South)          1392 0.824241       284.224390                 1.0
+                  Errol St (West)           912 0.869797       280.096677                 1.0
+
+Sample candidate periods for a couple sensors:
+Victoria Point [24, 48, 72, 96, 120, 144, 168, 192, 216, 240]
+New Quay [24, 48, 72, 96, 120, 144, 168, 192, 216, 240]
+Waterfront City [24, 48, 72, 96, 120, 144, 168, 192, 216, 240]
+Webb Bridge [24, 48, 72, 96, 120, 144, 168, 192, 216, 240]
+Princes Bridge [24, 48, 72, 96, 120, 144, 168, 192, 216, 240]
+
+Plots dir contents: []
+
+no_seasonality_detected.txt first 400 chars:
+ No sensors met seasonality criteria.
+
+Skipped sensors and reasons:
+Collins Place (North): {'reason': 'too_many_gaps', 'fraction_present': 0.4967105263157895}
+Town Hall (West): {'reason': 'too_many_gaps', 'fraction_present': 0.4967105263157895}
+2025-10-09 14:36:56,798 [INFO] Request DELETE https://api.e2b.app/sandboxes/iogh36otzbh58zawtbijx
+2025-10-09 14:36:57,275 [INFO] Response 204
+2025-10-09 14:37:33,973 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:37:34,545 [INFO] Response 201
+2025-10-09 14:37:34,807 [INFO] Request: POST https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:37:45,795 [INFO] Response: 200 https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:38:09,856 [INFO] Request: POST https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:38:10,194 [INFO] Response: 200 https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:38:12,526 [INFO] Reading CSV: /home/user/pedestrian_data_lean.csv
+2025-10-09 14:38:13,412 [INFO] Rows, cols: (484437, 7)
+Dtypes:
+Hour             int64
+Hourly_Counts    int64
+dtype: object
+Valid rows: 484437
+Unique (Hour,Hourly_Counts) pairs: 39782
+Hourly_Counts skewness: 3.0385927449733834
+sampled 100000 rows from 484437 -> rows for clustering: 100000
+2025-10-09 14:40:26,174 [INFO] Request: POST https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:40:26,610 [INFO] Response: 200 https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:42:26,587 [INFO] Request: POST https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:42:26,868 [INFO] Response: 200 https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:42:32,077 [INFO] Streaming CSV to build reservoir sample (cols: Hour,Hourly_Counts)
+2025-10-09 14:42:50,909 [INFO] Total valid rows seen (approx): 484437
+2025-10-09 14:42:51,115 [INFO] Sample size for clustering: 50000
+Sample Hourly_Counts skewness: 3.1202689867970195
+raw k=2 inertia=54146.08 sil=0.4714 db=0.8162 sizes=[26498 23502] largest_frac=0.530 smallest_frac=0.470 mcd=1.9185
+2025-10-09 14:42:51,540 [INFO] raw k=3 inertia=27766.36 sil=0.5312 db=0.6627 sizes=[23207 21573  5220] largest_frac=0.464 smallest_frac=0.104 mcd=1.8294
+2025-10-09 14:42:51,798 [INFO] raw k=4 inertia=20352.95 sil=0.4774 db=0.7599 sizes=[14162 17400  4538 13900] largest_frac=0.348 smallest_frac=0.091 mcd=1.2010
+log1p k=2 inertia=43695.14 sil=0.4977 db=0.7478 sizes=[17835 32165] largest_frac=0.643 smallest_frac=0.357 mcd=2.2145
+2025-10-09 14:42:52,306 [INFO] log1p k=3 inertia=30713.88 sil=0.4080 db=0.9013 sizes=[19007 15532 15461] largest_frac=0.380 smallest_frac=0.309 mcd=1.2926
+2025-10-09 14:42:52,649 [INFO] log1p k=4 inertia=22224.26 sil=0.3861 db=0.8334 sizes=[13081 16202 10425 10292] largest_frac=0.324 smallest_frac=0.206 mcd=1.3209
+
+Candidate summary:
+raw 2 reject= False score= 0.3898135598350638 reasons= []
+raw 3 reject= False score= 0.4649550033347032 reasons= []
+raw 4 reject= False score= 0.40138337425833703 reasons= []
+log1p 2 reject= False score= 0.42295338804914095 reasons= []
+log1p 3 reject= False score= 0.3178299324318742 reasons= []
+log1p 4 reject= False score= 0.3027573095944804 reasons= []
+
+Chosen: raw k= 3 reject= False
+2025-10-09 14:42:54,149 [INFO] Wrote cluster_labels.csv
+Wrote cluster_centers.csv
+2025-10-09 14:42:56,072 [INFO] Saved plot to /home/user/plots/cluster_scatter_k3_raw.png
+Wrote clustering_summary.txt
+
+Final centers:
+cluster 0: hour=5.11, hourly_counts=111.7, size=23207, frac=0.464
+cluster 1: hour=17.58, hourly_counts=296.2, size=21573, frac=0.431
+cluster 2: hour=14.89, hourly_counts=1581.5, size=5220, frac=0.104
+
+Artifacts created: cluster_labels.csv, cluster_centers.csv, clustering_summary.txt, plot at /home/user/plots/cluster_scatter_k3_raw.png
+2025-10-09 14:42:56,369 [INFO] Request: GET https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:42:56,535 [INFO] Response: 200 https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:43:40,788 [INFO] Request DELETE https://api.e2b.app/sandboxes/ij1jbter645dpdwe52nwo
+2025-10-09 14:43:41,264 [INFO] Response 204
+2025-10-09 14:44:35,934 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:44:36,525 [INFO] Response 201
+2025-10-09 14:44:36,793 [INFO] Request: POST https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:44:47,649 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:28,347 [INFO] Request: POST https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:28,667 [INFO] Response: 200 https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:29,170 [INFO] Reading CSV from /home/user/pedestrian_data_lean.csv...
+2025-10-09 14:46:29,769 [INFO] CSV loaded. Rows: 484437
+Building timestamp column from Year/Month/Day/Hour...
+2025-10-09 14:46:30,131 [INFO] Distinct sensors: 73
+No sensors specified. Selected top two by count: x="Princes Bridge", y="Elizabeth St - Flinders St (East) - New footpath"
+Filtered rows for the two sensors: 14592
+Duplicate (timestamp,Sensor_Name) pairs before aggregation: 0
+After aggregation rows: 14592 coerced non-numeric to NaN count: 0
+Aligned timestamps: before dropping missing 7296, after intersection 7296
+Saved aligned CSV to aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.csv
+Number of aligned paired observations n = 7296
+Wrote basic stats to correlation_summary_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+No detrending (using original series).
+Saved for-correlation CSV to aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath_for_correlation.csv
+Computing correlation metrics...
+2025-10-09 14:46:31,314 [INFO] Recorded Pearson, Spearman, Kendall in summary.
+Sign agreement computed: 0.8108704648917092
+2025-10-09 14:46:33,712 [INFO] Bootstrap completed.
+2025-10-09 14:46:34,143 [INFO] Saved timeseries plot to /home/user/plots/timeseries_plot_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+2025-10-09 14:46:34,527 [INFO] Saved scatter plot to /home/user/plots/scatter_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+2025-10-09 14:46:34,844 [INFO] Saved rolling correlation plot to /home/user/plots/rolling_corr_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+2025-10-09 14:46:34,982 [INFO] Saved outlier influence plot to /home/user/plots/outlier_influence_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+Wrote verdict to verdict_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+
+All done. Generated files:
+- aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.csv
+- correlation_summary_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+- aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath_for_correlation.csv
+- /home/user/plots/timeseries_plot_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- /home/user/plots/scatter_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- /home/user/plots/rolling_corr_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- /home/user/plots/outlier_influence_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- verdict_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+2025-10-09 14:46:35,153 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,324 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,331 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,509 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,560 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,722 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,738 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,900 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:40,906 [INFO] Request: POST https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:41,068 [INFO] Response: 200 https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:41,077 [INFO] Correlation summary for Princes Bridge vs Elizabeth St - Flinders St (East) - New footpath
+n = 7296
+
+Basic stats:
+Princes Bridge: min=0.0, max=5740.0, mean=850.0752467105264, median=765.0, std=734.0691951264955
+Elizabeth St - Flinders St (East) - New footpath: min=0.0, max=3057.0, mean=892.4705317982456, median=869.5, std=667.3588931069671
+
+Correlation metrics (on data used for correlation):
+Pearson r = 0.8735, p = 0
+Spearman rho = 0.9332, p = 0
+Kendall tau = 0.7821, p = 0
+Fraction sign agreement (drops zero diffs) = 0.8109 (based on 7249 diff points)
+
+Robustness checks:
+Outlier trimming: trimming top 1.00% rows -> threshold z >= 2.9313, count=73
+Pearson after outlier trimming = 0.8890
+Spearman after outlier trimming = 0.9321
+Max absolute change in Pearson after removing each of top 10 extreme points = 0.0014
+Bootstrap Pearson (n=7296, iters=1000) 95% CI = [0.8659, 0.8806]
+
+End of robustness checks.
+
+Generated files:
+aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.csv
+correlation_summary_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath_for_correlation.csv
+/home/user/plots/timeseries_plot_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+/home/user/plots/scatter_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+/home/user/plots/rolling_corr_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+/home/user/plots/outlier_influence_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+verdict_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+2025-10-09 14:46:41,239 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,401 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,406 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,567 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,571 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,730 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,738 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,897 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:48,431 [INFO] Request: POST https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:48,593 [INFO] Response: 200 https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:48,602 [INFO] Flagged as Correlation: the series rise together. Pearson r=0.873, Spearman rho=0.933, sign_agreement=0.811, n=7296. Bootstrap 95% CI=[0.866,0.881].
+2025-10-09 14:46:48,765 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:48,930 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:48,955 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,121 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,175 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,337 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,384 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,543 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:49:05,866 [INFO] Request DELETE https://api.e2b.app/sandboxes/iegv3auff3wyivqg70vv3
+2025-10-09 14:49:06,280 [INFO] Response 204
+2025-10-09 14:49:53,201 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:49:53,860 [INFO] Response 201
+2025-10-09 14:49:54,126 [INFO] Request: POST https://49983-ij2yuye4vouh2okcovldm.e2b.app/files
+2025-10-09 14:50:05,104 [INFO] Response: 200 https://49983-ij2yuye4vouh2okcovldm.e2b.app/files
+2025-10-09 14:50:44,785 [INFO] Request DELETE https://api.e2b.app/sandboxes/ij2yuye4vouh2okcovldm
+2025-10-09 14:50:45,184 [INFO] Response 204

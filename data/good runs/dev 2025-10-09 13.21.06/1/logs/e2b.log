@@ -1,0 +1,249 @@
+2025-10-09 13:22:40,302 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 13:22:40,859 [INFO] Response 201
+2025-10-09 13:22:41,282 [INFO] Request: POST https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:22:52,657 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:25:14,210 [INFO] Request: POST https://49999-ip9svuaovumgmvkj4r64y.e2b.app/execute
+2025-10-09 13:25:14,546 [INFO] Response: 200 https://49999-ip9svuaovumgmvkj4r64y.e2b.app/execute
+2025-10-09 13:25:15,578 [INFO] Read rows: 484437
+2025-10-09 13:25:27,614 [INFO] Sensors: 73
+2025-10-09 13:27:06,321 [INFO] Done. Wrote outputs to /home/user/*.csv, plots to /home/user/plots
+Issues logged: 10
+Outliers detected: 3960
+2025-10-09 13:27:06,592 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:06,821 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,025 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,207 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,303 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,466 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,483 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,661 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,684 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,846 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:07,866 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,030 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,051 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,224 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,256 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,418 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,432 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,596 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,613 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,799 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:08,856 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,046 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,131 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,303 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,334 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,528 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,588 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,766 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,822 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:09,999 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,065 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,245 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,285 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,454 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,529 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,705 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,756 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,930 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:10,955 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:11,174 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:11,374 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:11,561 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:11,621 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:11,790 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:11,874 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,040 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,070 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,253 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,299 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,472 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,498 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,671 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,696 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,881 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:12,942 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,108 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,118 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,284 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,294 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,479 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,552 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,717 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,730 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,893 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:13,901 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,069 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,095 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,259 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,271 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,462 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,538 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,717 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,783 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,957 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:14,983 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,162 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,205 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,392 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,449 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,638 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,694 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,882 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:15,952 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,121 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,130 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,293 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,303 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,475 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,486 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,668 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,718 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,893 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:16,910 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:17,088 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:17,096 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:17,287 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:17,329 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:17,514 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:17,541 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:17,729 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:57,914 [INFO] Request: POST https://49999-ip9svuaovumgmvkj4r64y.e2b.app/execute
+2025-10-09 13:27:58,107 [INFO] Response: 200 https://49999-ip9svuaovumgmvkj4r64y.e2b.app/execute
+2025-10-09 13:27:58,156 [INFO] Sensors analyzed: 73
+
+Top sensors by num_outliers:
+                  Sensor_Name  total_points  num_outliers  num_single_hour_spikes  num_multi_hour_spikes  num_level_shifts  num_long_zero_runs  note
+       Southern Cross Station          7033           411                     160                    119                 3                   1   NaN
+        QVM-Therry St (South)          7296           363                      18                     40                55                   0   NaN
+               Westwood Place          7128           309                     169                     56                 5                   0   NaN
+             Bourke St Bridge          7296           279                     111                     67                 2                   0   NaN
+   Bourke Street Mall (South)          7296           276                      13                     26                43                   0   NaN
+Grattan St-Swanston St (West)          7296           251                      36                     31                29                   0   NaN
+       Royal Pde - Grattan St          3696           234                      19                     68                14                   1   NaN
+   Bourke Street Mall (North)          7296           232                      24                     20                34                   0   NaN
+ Monash Rd-Swanston St (West)          5160           155                      38                     24                10                   1   NaN
+                     New Quay          7296           126                      53                     16                 6                   0   NaN
+
+Total logged data issues: 10
+issue
+long_zero_run    10
+
+Total outlier rows: 3960
+Unique sensors with outliers: 50
+
+Sample outliers (first 10):
+ orig_index    Sensor_Name           timestamp  Hourly_Counts           outlier_type                               reason  window_length_if_multi_point
+      14872 Victoria Point 2022-01-15 21:00:00          732.0 short_multi_hour_spike         contiguous spike of length 2                             2
+      14873 Victoria Point 2022-01-15 22:00:00          393.0 short_multi_hour_spike         contiguous spike of length 2                             2
+      14896 Victoria Point 2022-01-16 21:00:00          413.0      single_hour_spike spike with one neighbor also unusual                             1
+      14944 Victoria Point 2022-01-18 21:00:00          400.0      single_hour_spike spike with one neighbor also unusual                             1
+      14992 Victoria Point 2022-01-20 21:00:00          981.0 short_multi_hour_spike         contiguous spike of length 2                             2
+      14993 Victoria Point 2022-01-20 22:00:00          403.0 short_multi_hour_spike         contiguous spike of length 2                             2
+      15015 Victoria Point 2022-01-21 20:00:00          341.0 short_multi_hour_spike         contiguous spike of length 3                             3
+      15016 Victoria Point 2022-01-21 21:00:00         1109.0 short_multi_hour_spike         contiguous spike of length 3                             3
+      15017 Victoria Point 2022-01-21 22:00:00          537.0 short_multi_hour_spike         contiguous spike of length 3                             3
+      15040 Victoria Point 2022-01-22 21:00:00          636.0 short_multi_hour_spike         contiguous spike of length 2                             2
+2025-10-09 13:27:58,367 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:58,531 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:58,548 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:58,723 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:58,755 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:58,921 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:58,938 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,099 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,115 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,281 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,300 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,486 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,574 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,755 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,817 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,984 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:27:59,999 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,180 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,236 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,419 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,455 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,623 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,646 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,831 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:00,896 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,099 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,156 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,322 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,338 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,514 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,577 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,761 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,801 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:01,983 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,034 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,217 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,263 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,446 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,495 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,675 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,696 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,868 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:02,875 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,043 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,116 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,298 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,346 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,529 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,571 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,752 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,807 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:03,989 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,038 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,203 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,214 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,397 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,450 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,626 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,654 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,819 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:04,833 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,006 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,031 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,208 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,255 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,421 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,429 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,612 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,661 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,839 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:05,896 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,071 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,076 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,251 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,277 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,454 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,496 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,662 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,669 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,837 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:06,845 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,019 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,043 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,226 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,263 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,438 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,458 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,632 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,654 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,835 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:07,885 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,067 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,100 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,276 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,291 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,457 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,463 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,640 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,668 [INFO] Request: GET https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:28:08,845 [INFO] Response: 200 https://49983-ip9svuaovumgmvkj4r64y.e2b.app/files
+2025-10-09 13:29:31,424 [INFO] Request DELETE https://api.e2b.app/sandboxes/ip9svuaovumgmvkj4r64y
+2025-10-09 13:29:31,916 [INFO] Response 204

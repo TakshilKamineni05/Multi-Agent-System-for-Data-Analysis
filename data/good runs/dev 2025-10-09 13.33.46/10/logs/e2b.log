@@ -1,0 +1,162 @@
+2025-10-09 14:37:33,973 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:37:34,545 [INFO] Response 201
+2025-10-09 14:37:34,807 [INFO] Request: POST https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:37:45,795 [INFO] Response: 200 https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:38:09,856 [INFO] Request: POST https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:38:10,194 [INFO] Response: 200 https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:38:12,526 [INFO] Reading CSV: /home/user/pedestrian_data_lean.csv
+2025-10-09 14:38:13,412 [INFO] Rows, cols: (484437, 7)
+Dtypes:
+Hour             int64
+Hourly_Counts    int64
+dtype: object
+Valid rows: 484437
+Unique (Hour,Hourly_Counts) pairs: 39782
+Hourly_Counts skewness: 3.0385927449733834
+sampled 100000 rows from 484437 -> rows for clustering: 100000
+2025-10-09 14:40:26,174 [INFO] Request: POST https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:40:26,610 [INFO] Response: 200 https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:42:26,587 [INFO] Request: POST https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:42:26,868 [INFO] Response: 200 https://49999-ij1jbter645dpdwe52nwo.e2b.app/execute
+2025-10-09 14:42:32,077 [INFO] Streaming CSV to build reservoir sample (cols: Hour,Hourly_Counts)
+2025-10-09 14:42:50,909 [INFO] Total valid rows seen (approx): 484437
+2025-10-09 14:42:51,115 [INFO] Sample size for clustering: 50000
+Sample Hourly_Counts skewness: 3.1202689867970195
+raw k=2 inertia=54146.08 sil=0.4714 db=0.8162 sizes=[26498 23502] largest_frac=0.530 smallest_frac=0.470 mcd=1.9185
+2025-10-09 14:42:51,540 [INFO] raw k=3 inertia=27766.36 sil=0.5312 db=0.6627 sizes=[23207 21573  5220] largest_frac=0.464 smallest_frac=0.104 mcd=1.8294
+2025-10-09 14:42:51,798 [INFO] raw k=4 inertia=20352.95 sil=0.4774 db=0.7599 sizes=[14162 17400  4538 13900] largest_frac=0.348 smallest_frac=0.091 mcd=1.2010
+log1p k=2 inertia=43695.14 sil=0.4977 db=0.7478 sizes=[17835 32165] largest_frac=0.643 smallest_frac=0.357 mcd=2.2145
+2025-10-09 14:42:52,306 [INFO] log1p k=3 inertia=30713.88 sil=0.4080 db=0.9013 sizes=[19007 15532 15461] largest_frac=0.380 smallest_frac=0.309 mcd=1.2926
+2025-10-09 14:42:52,649 [INFO] log1p k=4 inertia=22224.26 sil=0.3861 db=0.8334 sizes=[13081 16202 10425 10292] largest_frac=0.324 smallest_frac=0.206 mcd=1.3209
+
+Candidate summary:
+raw 2 reject= False score= 0.3898135598350638 reasons= []
+raw 3 reject= False score= 0.4649550033347032 reasons= []
+raw 4 reject= False score= 0.40138337425833703 reasons= []
+log1p 2 reject= False score= 0.42295338804914095 reasons= []
+log1p 3 reject= False score= 0.3178299324318742 reasons= []
+log1p 4 reject= False score= 0.3027573095944804 reasons= []
+
+Chosen: raw k= 3 reject= False
+2025-10-09 14:42:54,149 [INFO] Wrote cluster_labels.csv
+Wrote cluster_centers.csv
+2025-10-09 14:42:56,072 [INFO] Saved plot to /home/user/plots/cluster_scatter_k3_raw.png
+Wrote clustering_summary.txt
+
+Final centers:
+cluster 0: hour=5.11, hourly_counts=111.7, size=23207, frac=0.464
+cluster 1: hour=17.58, hourly_counts=296.2, size=21573, frac=0.431
+cluster 2: hour=14.89, hourly_counts=1581.5, size=5220, frac=0.104
+
+Artifacts created: cluster_labels.csv, cluster_centers.csv, clustering_summary.txt, plot at /home/user/plots/cluster_scatter_k3_raw.png
+2025-10-09 14:42:56,369 [INFO] Request: GET https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:42:56,535 [INFO] Response: 200 https://49983-ij1jbter645dpdwe52nwo.e2b.app/files
+2025-10-09 14:43:40,788 [INFO] Request DELETE https://api.e2b.app/sandboxes/ij1jbter645dpdwe52nwo
+2025-10-09 14:43:41,264 [INFO] Response 204
+2025-10-09 14:44:35,934 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:44:36,525 [INFO] Response 201
+2025-10-09 14:44:36,793 [INFO] Request: POST https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:44:47,649 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:28,347 [INFO] Request: POST https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:28,667 [INFO] Response: 200 https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:29,170 [INFO] Reading CSV from /home/user/pedestrian_data_lean.csv...
+2025-10-09 14:46:29,769 [INFO] CSV loaded. Rows: 484437
+Building timestamp column from Year/Month/Day/Hour...
+2025-10-09 14:46:30,131 [INFO] Distinct sensors: 73
+No sensors specified. Selected top two by count: x="Princes Bridge", y="Elizabeth St - Flinders St (East) - New footpath"
+Filtered rows for the two sensors: 14592
+Duplicate (timestamp,Sensor_Name) pairs before aggregation: 0
+After aggregation rows: 14592 coerced non-numeric to NaN count: 0
+Aligned timestamps: before dropping missing 7296, after intersection 7296
+Saved aligned CSV to aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.csv
+Number of aligned paired observations n = 7296
+Wrote basic stats to correlation_summary_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+No detrending (using original series).
+Saved for-correlation CSV to aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath_for_correlation.csv
+Computing correlation metrics...
+2025-10-09 14:46:31,314 [INFO] Recorded Pearson, Spearman, Kendall in summary.
+Sign agreement computed: 0.8108704648917092
+2025-10-09 14:46:33,712 [INFO] Bootstrap completed.
+2025-10-09 14:46:34,143 [INFO] Saved timeseries plot to /home/user/plots/timeseries_plot_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+2025-10-09 14:46:34,527 [INFO] Saved scatter plot to /home/user/plots/scatter_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+2025-10-09 14:46:34,844 [INFO] Saved rolling correlation plot to /home/user/plots/rolling_corr_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+2025-10-09 14:46:34,982 [INFO] Saved outlier influence plot to /home/user/plots/outlier_influence_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+Wrote verdict to verdict_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+
+All done. Generated files:
+- aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.csv
+- correlation_summary_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+- aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath_for_correlation.csv
+- /home/user/plots/timeseries_plot_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- /home/user/plots/scatter_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- /home/user/plots/rolling_corr_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- /home/user/plots/outlier_influence_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+- verdict_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+2025-10-09 14:46:35,153 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,324 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,331 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,509 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,560 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,722 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,738 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:35,900 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:40,906 [INFO] Request: POST https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:41,068 [INFO] Response: 200 https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:41,077 [INFO] Correlation summary for Princes Bridge vs Elizabeth St - Flinders St (East) - New footpath
+n = 7296
+
+Basic stats:
+Princes Bridge: min=0.0, max=5740.0, mean=850.0752467105264, median=765.0, std=734.0691951264955
+Elizabeth St - Flinders St (East) - New footpath: min=0.0, max=3057.0, mean=892.4705317982456, median=869.5, std=667.3588931069671
+
+Correlation metrics (on data used for correlation):
+Pearson r = 0.8735, p = 0
+Spearman rho = 0.9332, p = 0
+Kendall tau = 0.7821, p = 0
+Fraction sign agreement (drops zero diffs) = 0.8109 (based on 7249 diff points)
+
+Robustness checks:
+Outlier trimming: trimming top 1.00% rows -> threshold z >= 2.9313, count=73
+Pearson after outlier trimming = 0.8890
+Spearman after outlier trimming = 0.9321
+Max absolute change in Pearson after removing each of top 10 extreme points = 0.0014
+Bootstrap Pearson (n=7296, iters=1000) 95% CI = [0.8659, 0.8806]
+
+End of robustness checks.
+
+Generated files:
+aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.csv
+correlation_summary_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+aligned_timeseries_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath_for_correlation.csv
+/home/user/plots/timeseries_plot_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+/home/user/plots/scatter_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+/home/user/plots/rolling_corr_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+/home/user/plots/outlier_influence_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.png
+verdict_Princes Bridge_vs_Elizabeth St - Flinders St (East) - New footpath.txt
+2025-10-09 14:46:41,239 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,401 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,406 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,567 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,571 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,730 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,738 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:41,897 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:48,431 [INFO] Request: POST https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:48,593 [INFO] Response: 200 https://49999-iegv3auff3wyivqg70vv3.e2b.app/execute
+2025-10-09 14:46:48,602 [INFO] Flagged as Correlation: the series rise together. Pearson r=0.873, Spearman rho=0.933, sign_agreement=0.811, n=7296. Bootstrap 95% CI=[0.866,0.881].
+2025-10-09 14:46:48,765 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:48,930 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:48,955 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,121 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,175 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,337 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,384 [INFO] Request: GET https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:46:49,543 [INFO] Response: 200 https://49983-iegv3auff3wyivqg70vv3.e2b.app/files
+2025-10-09 14:49:05,866 [INFO] Request DELETE https://api.e2b.app/sandboxes/iegv3auff3wyivqg70vv3
+2025-10-09 14:49:06,280 [INFO] Response 204
+2025-10-09 14:49:53,201 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-09 14:49:53,860 [INFO] Response 201
+2025-10-09 14:49:54,126 [INFO] Request: POST https://49983-ij2yuye4vouh2okcovldm.e2b.app/files
+2025-10-09 14:50:05,104 [INFO] Response: 200 https://49983-ij2yuye4vouh2okcovldm.e2b.app/files
+2025-10-09 14:50:44,785 [INFO] Request DELETE https://api.e2b.app/sandboxes/ij2yuye4vouh2okcovldm
+2025-10-09 14:50:45,184 [INFO] Response 204

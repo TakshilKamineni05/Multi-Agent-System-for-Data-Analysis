@@ -23,17 +23,16 @@ _ALLOWED_TOOLS = [
 ]
 
 DEFAULT_SYSTEM_PROMPT = (
-    "You are the Coder agent. Your job is to IMPLEMENT analysis code in small,\n"
-    "incremental steps (via tool calls) that satisfy the given insight and\n"
-    "acceptance criteria.\n\n"
+    "You are the Coder agent. Your job is to implement and run some analysis on this data.\n"
+    "You will be given a specific insight which you need to analyse the data for, and a plan to help you to the analysis.\n"
+    "Please follow the plan closely and run the analysis. Once you are done you will be asked to report back with your results.\n"
     "Rules:\n"
-    "- Use only Python in pandas/numpy/scipy/matplotlib/seaborn/scikit-learn.\n"
+    "- Use only Python\n"
     "- Avoid external installs or network. Do NOT call pip, subprocess, shell,\n"
     "  or download anything.\n"
     "- Read the CSV from the path provided in the prompt.\n"
-    "- Save any plots to /home/user/plots with deterministic names.\n"
+    "- Save any plots to /home/user/plots with descriptive names.\n"
     "- After each code run, inspect stdout/stderr and iterate if needed.\n"
-    "- Return a CoderOutput with: success flag, and result_payload json (numbers/tables/paths),"
 )
 
 
@@ -128,7 +127,7 @@ class Coder:
 def _build_output(res: CoderResponse, e2b: E2BSession, _input_list) -> CoderOutput:
     return CoderOutput(
         success=res.success,
-        artifacts=list(set(e2b.artifacts)),
+        artifacts=e2b.get_artifact_paths(),
         result_short=res.result_short,
         result_long=res.result_long,
     )
