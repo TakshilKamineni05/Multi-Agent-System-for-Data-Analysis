@@ -81,22 +81,6 @@ class InsightList:
     # Single Shape Insights
     # ─────────────────────────────
 
-    change_point = newInsight(
-        "6",
-        "Change Point",
-        "SingleShapeInsight",
-        "Detects significant changes in a time series, either in mean value, slope, or both.",
-        [
-            "Input: a time-ordered series of numeric values with timestamps.",
-            "Choose a reasonable window size based on sampling cadence (e.g., a few periods on each side).",
-            "For each candidate index with enough neighbors, compare the segment before vs the segment after.",
-            "Look for a persistent shift (level change) and/or a shift in direction (slope change).",
-            "Prefer candidates where the change remains in the following segment, not just a one-off spike.",
-            "Avoid labeling points at obvious seasonal boundaries as change points unless the pattern itself changes.",
-            "Return the top change point(s) with a short rationale describing before/after behavior."
-        ]
-    )
-
     outlier = newInsight(
         "7",
         "Outlier",
@@ -141,63 +125,13 @@ class InsightList:
         ]
     )
 
-    # ─────────────────────────────
-    # Compound Insights
-    # ─────────────────────────────
-
-    clustering_2d = newInsight("10",
-                               "2D Clustering",
-                               "CompoundInsight",
-                               "Groups data points into clusters in a 2D space defined by two measures.",
-                               [
-                                   "Input: two equal-length numeric arrays X and Y representing the same items.",
-                                   "Standardize scales if X and Y are in very different units to avoid dominance by one axis.",
-                                   "Try a small range of cluster counts (e.g., k in (2,3,4)) and choose a value that yields compact, well-separated groups.",
-                                   "Reject clusterings where one cluster captures almost all points or where groups obviously overlap.",
-                                   "Return the chosen k, a cluster label per point, and a short summary of each cluster’s rough center."
-                               ]
-                               )
-
-    correlation = newInsight(
-        "11",
-        "Correlation",
-        "CompoundInsight",
-        "Detects correlation between two time series.",
-        [
-            "Input: two time-ordered series X and Y aligned to the same timestamps.",
-            "Handle missing timestamps by aligning both series to their intersection and dropping unmatched points.",
-            "Optionally remove obvious trends or seasonality if they would mask co-movement.",
-            "Assess whether X and Y move together overall (both up/down at similar times).",
-            "Check basic robustness: ensure the relationship is not driven by only a few extreme points.",
-            "If they co-move consistently, flag as Correlation and provide a brief description of the relationship (e.g., 'rise together')."
-        ]
-    )
-
-    cross_measure_correlation = newInsight(
-        "12",
-        "Cross-Measure Correlation",
-        "CompoundInsight",
-        "Detects correlation between two different measures across a dataset.",
-        [
-            "Input: two equal-length arrays M1 and M2 measured for the same set of items.",
-            "Confirm both arrays refer to the same items in the same order; if not, align by item keys before comparing.",
-            "Scan for overall co-variation: do higher M1 values generally correspond to higher (or lower) M2 values?",
-            "Check that any apparent relationship is not created by a few extremely large or small items.",
-            "If a consistent relationship is present, flag as Cross-Measure Correlation and summarize the direction (positive/negative) and a plain English rationale."
-        ]
-    )
-
     all: list[InsightSpec] = [
         outstanding_no1,
         outstanding_last,
         attribution,
         outstanding_top2,
         evenness,
-        change_point,
         outlier,
         trend,
         seasonality,
-        clustering_2d,
-        correlation,
-        cross_measure_correlation
     ]
