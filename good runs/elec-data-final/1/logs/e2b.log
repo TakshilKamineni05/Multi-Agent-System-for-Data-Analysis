@@ -1,0 +1,628 @@
+2025-10-18 15:03:26,029 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:03:26,705 [INFO] Response 201
+2025-10-18 15:03:26,725 [INFO] Request: POST https://49983-i1g29jpk8fkb9t9xcq1bs.e2b.app/files
+2025-10-18 15:03:27,325 [INFO] Response: 200 https://49983-i1g29jpk8fkb9t9xcq1bs.e2b.app/files
+2025-10-18 15:04:16,674 [INFO] Request: POST https://49999-i1g29jpk8fkb9t9xcq1bs.e2b.app/execute
+2025-10-18 15:04:17,175 [INFO] Response: 200 https://49999-i1g29jpk8fkb9t9xcq1bs.e2b.app/execute
+2025-10-18 15:04:17,541 [INFO] Reading /home/user/electricity_price_data.csv
+Columns: ['REGION', 'SETTLEMENTDATE', 'TOTALDEMAND', 'RRP']
+TOTALDEMAND non-null before convert: 8928
+TOTALDEMAND non-null after convert: 8928
+Total valid observations: 8928
+2025-10-18 15:04:18,362 [INFO] Saved outputs: /home/user/outstanding_candidates_TOTALDEMAND.csv /home/user/outstanding_no1_report_TOTALDEMAND.json /home/user/outstanding_summary_TOTALDEMAND.txt
+Plots dir: /home/user/plots
+Result summary:
+[
+  {
+    "group_id": "all",
+    "number_of_points": 8928,
+    "negative_count": 0,
+    "data_quality_issue": false,
+    "x_max": 8733.41,
+    "x_max_count_ties": 1,
+    "x_max_index_in_sorted": 0,
+    "x_max_row_index": 7689,
+    "x_max_settlementdate": "2025-01-27T16:50:00",
+    "second_largest": 8710.95,
+    "suspicious_fill_value": false,
+    "suspicious_values_list": [],
+    "baseline_count": 8927,
+    "baseline_zero_fraction": 0.0,
+    "model": {
+      "a": 10.197818560981569,
+      "b": -0.2273297851792485,
+      "r2": 0.7015826612784122,
+      "robust_sigma": 0.047629541825879126
+    },
+    "expected_value": 26844.56237972993,
+    "ratio": 0.32533255250957316,
+    "gap": 1.0025783640131098,
+    "z_like_score": -23.575859398734448,
+    "possible_unit_error": false,
+    "unit_divisors_matching": [],
+    "sentinel_value_flag": false,
+    "outstanding_no1": false,
+    "decision_reasons": [
+      "insufficient_margin"
+    ],
+    "rank_size_plot": "/home/user/plots/rank_size_plot_TOTALDEMAND.png",
+    "time_series_plot": "/home/user/plots/time_series_flag_TOTALDEMAND.png"
+  }
+]
+2025-10-18 15:04:18,548 [INFO] Request: GET https://49983-i1g29jpk8fkb9t9xcq1bs.e2b.app/files
+2025-10-18 15:04:18,731 [INFO] Response: 200 https://49983-i1g29jpk8fkb9t9xcq1bs.e2b.app/files
+2025-10-18 15:04:18,744 [INFO] Request: GET https://49983-i1g29jpk8fkb9t9xcq1bs.e2b.app/files
+2025-10-18 15:04:18,912 [INFO] Response: 200 https://49983-i1g29jpk8fkb9t9xcq1bs.e2b.app/files
+2025-10-18 15:05:00,019 [INFO] Request DELETE https://api.e2b.app/sandboxes/i1g29jpk8fkb9t9xcq1bs
+2025-10-18 15:05:00,449 [INFO] Response 204
+2025-10-18 15:05:47,114 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:05:47,879 [INFO] Response 201
+2025-10-18 15:05:47,905 [INFO] Request: POST https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:05:48,598 [INFO] Response: 200 https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:06:50,643 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:06:51,151 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:06:59,179 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:06:59,347 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:06:59,362 [INFO] Found JSON reports: []
+
+Plots in /home/user/plots :
+
+
+Diagnostics CSVs: []
+2025-10-18 15:07:03,165 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:03,334 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:03,344 [INFO] cwd /home/user
+listing:
+.bash_logout
+.bashrc
+.profile
+electricity_price_data.csv
+plots
+plots dir exists? True
+plots contents: []
+2025-10-18 15:07:13,893 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:14,070 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:14,214 [INFO] Read df shape (8928, 4)
+Columns ['REGION', 'SETTLEMENTDATE', 'TOTALDEMAND', 'RRP']
+Column TOTALDEMAND non_missing 8928
+sorted head {'original_index': {0: 145, 1: 148, 2: 149}, 'TOTALDEMAND': {0: 1400.13, 1: 1427.43, 2: 1433.27}, 'SETTLEMENTDATE': {0: Timestamp('2025-01-01 12:10:00'), 1: Timestamp('2025-01-01 12:25:00'), 2: Timestamp('2025-01-01 12:30:00')}, 'REGION': {0: 'VIC1', 1: 'VIC1', 2: 'VIC1'}}
+Wrote /home/user/diagnostics_TOTALDEMAND.csv
+Wrote /home/user/outstanding_last_report_TOTALDEMAND.json
+Column RRP non_missing 8928
+sorted head {'original_index': {0: 6211, 1: 6212, 2: 444}, 'RRP': {0: -1000.0, 1: -1000.0, 2: -442.83}, 'SETTLEMENTDATE': {0: Timestamp('2025-01-22 13:40:00'), 1: Timestamp('2025-01-22 13:45:00'), 2: Timestamp('2025-01-02 13:05:00')}, 'REGION': {0: 'VIC1', 1: 'VIC1', 2: 'VIC1'}}
+Wrote /home/user/diagnostics_RRP.csv
+Wrote /home/user/outstanding_last_report_RRP.json
+plots dir exists: True
+2025-10-18 15:07:53,544 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:53,725 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:59,704 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:59,876 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:07:59,887 [INFO] /home/user/outstanding_last_report_TOTALDEMAND.json exists? True
+/home/user/outstanding_last_report_RRP.json exists? True
+/home/user/diagnostics_TOTALDEMAND.csv exists? True
+/home/user/diagnostics_RRP.csv exists? True
+
+=== TOTALDEMAND report ===
+column : TOTALDEMAND
+sample_min : 1400.13
+
+=== RRP report ===
+column : RRP
+sample_min : -1000.0
+
+Plots dir listing:
+[]
+2025-10-18 15:08:05,051 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:08:05,218 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:08:05,228 [INFO] --- /home/user/outstanding_last_report_TOTALDEMAND.json
+length 48
+{"column": "TOTALDEMAND", "sample_min": 1400.13}
+--- /home/user/outstanding_last_report_RRP.json
+length 40
+{"column": "RRP", "sample_min": -1000.0}
+2025-10-18 15:08:10,295 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:08:10,466 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:08:10,516 [INFO] Diagnostics TOTALDEMAND head
+   original_index      SETTLEMENTDATE REGION  TOTALDEMAND
+0             145 2025-01-01 12:10:00   VIC1      1400.13
+1             148 2025-01-01 12:25:00   VIC1      1427.43
+2             149 2025-01-01 12:30:00   VIC1      1433.27
+3             151 2025-01-01 12:40:00   VIC1      1437.60
+4             147 2025-01-01 12:20:00   VIC1      1438.95
+
+Diagnostics RRP head
+   original_index      SETTLEMENTDATE REGION      RRP
+0            6211 2025-01-22 13:40:00   VIC1 -1000.00
+1            6212 2025-01-22 13:45:00   VIC1 -1000.00
+2             444 2025-01-02 13:05:00   VIC1  -442.83
+3             445 2025-01-02 13:10:00   VIC1  -410.05
+4             446 2025-01-02 13:15:00   VIC1  -406.77
+
+Audit log exists? False
+no audit log
+
+List files in /home/user:
+['diagnostics_TOTALDEMAND.csv', 'outstanding_last_report_TOTALDEMAND.json', 'diagnostics_RRP.csv', 'outstanding_last_report_RRP.json']
+2025-10-18 15:08:50,102 [INFO] Request: POST https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:08:50,275 [INFO] Response: 200 https://49999-iqbs5j9ofbgd7teatimk9.e2b.app/execute
+2025-10-18 15:08:50,552 [INFO] 
+Processing TOTALDEMAND
+non_missing 8928
+Wrote /home/user/outstanding_last_report_TOTALDEMAND.json
+Wrote /home/user/diagnostics_TOTALDEMAND.csv
+2025-10-18 15:08:50,802 [INFO] Wrote /home/user/plots/ranked_values_TOTALDEMAND.png
+2025-10-18 15:08:50,989 [INFO] Wrote /home/user/plots/time_series_with_min_TOTALDEMAND.png
+
+Processing RRP
+non_missing 8928
+Wrote /home/user/outstanding_last_report_RRP.json
+2025-10-18 15:08:51,078 [INFO] Wrote /home/user/diagnostics_RRP.csv
+2025-10-18 15:08:51,369 [INFO] Wrote /home/user/plots/ranked_values_RRP.png
+2025-10-18 15:08:51,444 [INFO] Wrote /home/user/plots/time_series_with_min_RRP.png
+
+Final listing of generated files:
+diagnostics_TOTALDEMAND.csv
+outstanding_last_report_TOTALDEMAND.json
+diagnostics_RRP.csv
+outstanding_last_report_RRP.json
+Plots: ['ranked_values_TOTALDEMAND.png', 'time_series_with_min_TOTALDEMAND.png', 'ranked_values_RRP.png', 'time_series_with_min_RRP.png']
+
+---- /home/user/outstanding_last_report_TOTALDEMAND.json
+{
+  "column": "TOTALDEMAND",
+  "x_min_value": 1400.13,
+  "x_min_index": 145,
+  "x_min_settlementdate": "2025-01-01 12:10:00",
+  "expected_xmin": 524.3576501565263,
+  "prediction_interval_lower": 517.1583179458819,
+  "prediction_interval_upper": 531.6572038708779,
+  "mean_rest": 4408.59850005601,
+  "median_rest": 4337.53,
+  "sd_rest": 1121.4859758730893,
+  "MAD_rest": 591.4700000000003,
+  "count_rest": 8927,
+  "fold_change": 0.37450640308866057,
+  "standardized_diff": -0.7809035232577699,
+  "percentile_of_x_min": 1.0,
+  "zero_count": 0,
+  "flag_boolean": false,
+  "flag_reasons": [],
+  "alternative_explanations": [],
+  "short_explanation": "TOTALDEMAND: not flagged. Reasons: fold_change_below_threshold, standardized_diff_below_threshold.",
+  "model_method": "loglog"
+}
+
+---- /home/user/outstanding_last_report_RRP.json
+{
+  "column": "RRP",
+  "x_min_value": -1000.0,
+  "x_min_index": 6211,
+  "x_min_settlementdate": "2025-01-22 13:40:00",
+  "expected_xmin": 60.29,
+  "prediction_interval_lower": 0.0,
+  "prediction_interval_upper": 226.30383847999997,
+  "mean_rest": 48.46448414921026,
+  "median_rest": 60.29,
+  "sd_rest": 76.91470479492389,
+  "MAD_rest": 57.13,
+  "count_rest": 8927,
+  "fold_change": 60290000000000.0,
+  "standardized_diff": 13.785270356650651,
+  "percentile_of_x_min": 0.9998879802845301,
+  "zero_count": 93,
+  "flag_boolean": true,
+  "flag_reasons": [
+    "fold_and_standardized_diff_rule",
+    "below_model_prediction_interval"
+  ],
+  "alternative_explanations": [
+    "possible_unit_mismatch"
+  ],
+  "short_explanation": "RRP: flagged as Outstanding Last (fold=60290000000000.00, std_diff=13.79). Alternatives: possible_unit_mismatch.",
+  "model_method": "median_mad"
+}
+2025-10-18 15:08:51,625 [INFO] Request: GET https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:08:51,802 [INFO] Response: 200 https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:08:51,826 [INFO] Request: GET https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:08:51,993 [INFO] Response: 200 https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:08:52,002 [INFO] Request: GET https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:08:52,172 [INFO] Response: 200 https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:08:52,191 [INFO] Request: GET https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:08:52,368 [INFO] Response: 200 https://49983-iqbs5j9ofbgd7teatimk9.e2b.app/files
+2025-10-18 15:09:56,978 [INFO] Request DELETE https://api.e2b.app/sandboxes/iqbs5j9ofbgd7teatimk9
+2025-10-18 15:09:57,565 [INFO] Response 204
+2025-10-18 15:10:24,418 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:10:25,130 [INFO] Response 201
+2025-10-18 15:10:25,151 [INFO] Request: POST https://49983-iw58cf4ixr0lx1zhysugu.e2b.app/files
+2025-10-18 15:10:26,358 [INFO] Response: 200 https://49983-iw58cf4ixr0lx1zhysugu.e2b.app/files
+2025-10-18 15:11:12,921 [INFO] Request: POST https://49999-iw58cf4ixr0lx1zhysugu.e2b.app/execute
+2025-10-18 15:11:13,475 [INFO] Response: 200 https://49999-iw58cf4ixr0lx1zhysugu.e2b.app/execute
+2025-10-18 15:11:14,186 [INFO] Wrote plot to /home/user/plots/top5_shares.png
+Process completed.
+
+RESULT SUMMARY:
+Classification: Not Attribution | Total sum of TOTALDEMAND: 39356958.940000005 | Leader value: 8733.41 (share: 0.000222) | Second-largest value: 8710.95 (share: 0.000221) | Leader identifiers (count 1): [{'index': 7689, 'SETTLEMENTDATE': '2025-01-27 16:50:00', 'REGION': 'VIC1'}]
+
+DIAGNOSTICS:
+{
+  "rows_total": 8928,
+  "rows_after_drop_nan": 8928,
+  "nan_total_count": 0,
+  "negative_count": 0,
+  "negative_examples": [],
+  "nonconvertible_examples": [],
+  "settl_parse_failures": [],
+  "near_zero_tol": 1e-08,
+  "ties_detected": []
+}
+
+Saved artifacts:
+ - /home/user/attribution_result.json
+ - /home/user/attribution_summary.txt
+ - /home/user/plots/top5_shares.png
+2025-10-18 15:11:14,363 [INFO] Request: GET https://49983-iw58cf4ixr0lx1zhysugu.e2b.app/files
+2025-10-18 15:11:14,540 [INFO] Response: 200 https://49983-iw58cf4ixr0lx1zhysugu.e2b.app/files
+2025-10-18 15:11:49,613 [INFO] Request DELETE https://api.e2b.app/sandboxes/iw58cf4ixr0lx1zhysugu
+2025-10-18 15:11:50,039 [INFO] Response 204
+2025-10-18 15:12:25,102 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:12:25,749 [INFO] Response 201
+2025-10-18 15:12:25,780 [INFO] Request: POST https://49983-i45vlcwdf4p14ajg0tq2t.e2b.app/files
+2025-10-18 15:12:27,026 [INFO] Response: 200 https://49983-i45vlcwdf4p14ajg0tq2t.e2b.app/files
+2025-10-18 15:13:04,898 [INFO] Request: POST https://49999-i45vlcwdf4p14ajg0tq2t.e2b.app/execute
+2025-10-18 15:13:05,420 [INFO] Response: 200 https://49999-i45vlcwdf4p14ajg0tq2t.e2b.app/execute
+2025-10-18 15:13:19,954 [INFO] {
+  "outstanding_top2": true,
+  "v1": 479.49,
+  "v2": 337.21,
+  "metrics": {
+    "n_rest": 8926,
+    "mean_rest": 48.26638471879902,
+    "median_rest": 60.185,
+    "std_rest": 77.52100452965519,
+    "MAD_rest": 57.160000000000004,
+    "MAD_scaled": 84.745416,
+    "v1_classic_z": 5.56266805232431,
+    "v1_robust_z": 4.947819242518085,
+    "v1_ratio_to_mean": 9.93424311337008,
+    "v2_classic_z": 3.7272945188767173,
+    "v2_robust_z": 3.268908373757938,
+    "v2_ratio_to_mean": 6.986435838619209,
+    "avg_top2": 408.35,
+    "ratio_avg_to_mean": 8.460339475994646,
+    "combined_z_equivalent": 6.568995531065462
+  },
+  "explanation": "Analyzed column: RRP\nOriginal count: 8928, cleaned finite count: 8928\nv1 (largest): 479.49\nv2 (2nd largest): 337.21\nBaseline count (rest): 8926\nmean_rest: 48.26638471879902\nmedian_rest: 60.185\nstd_rest (sample): 77.52100452965519\nMAD_rest: 57.160000000000004 -> MAD_scaled: 84.745416\n\nIndividual metrics:\n v1 classic_z: 5.56266805232431\n v1 robust_z: 4.947819242518085\n v1 ratio_to_mean: 9.93424311337008\n v2 classic_z: 3.7272945188767173\n v2 robust_z: 3.268908373757938\n v2 ratio_to_mean: 6.986435838619209\n\nCombined metrics:\n avg_top2: 408.35\n ratio_avg_to_mean: 8.460339475994646\n combined_z_equivalent: 6.568995531065462\n\nDecision logic:\n - Each of v1 and v2 must exceed robust_z >= 3.0 OR classic_z >= 3.0\n - Combined requirement: ratio_avg_to_mean >= 2.0 OR combined_z >= 3.0\n\nIndividual exceptional? v1: True, v2: True\nCombined dominance? True\nOutstanding Top 2 verdict: True",
+  "artifact_paths": [
+    "/home/user/plots/outstanding_top2_summary.txt",
+    "/home/user/plots/outstanding_top2_table.csv",
+    "/home/user/plots/outstanding_top2_plot.png"
+  ]
+}
+2025-10-18 15:13:20,132 [INFO] Request: GET https://49983-i45vlcwdf4p14ajg0tq2t.e2b.app/files
+2025-10-18 15:13:20,301 [INFO] Response: 200 https://49983-i45vlcwdf4p14ajg0tq2t.e2b.app/files
+2025-10-18 15:13:44,070 [INFO] Request DELETE https://api.e2b.app/sandboxes/i45vlcwdf4p14ajg0tq2t
+2025-10-18 15:13:44,496 [INFO] Response 204
+2025-10-18 15:14:30,745 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:14:31,352 [INFO] Response 201
+2025-10-18 15:14:31,378 [INFO] Request: POST https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:14:32,332 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:18,991 [INFO] Request: POST https://49999-i0f38t330mneihhq7e7wo.e2b.app/execute
+2025-10-18 15:15:19,467 [INFO] Response: 200 https://49999-i0f38t330mneihhq7e7wo.e2b.app/execute
+2025-10-18 15:15:20,865 [INFO] Processed TOTALDEMAND: n=8928, median=4337.36, range=7333.28, IQR=1177.56, within5%=0.182, class=Not Even
+2025-10-18 15:15:21,474 [INFO] Processed RRP: n=8928, median=60.25, range=1479.49, IQR=127.89, within5%=0.016, class=Not Even
+
+Saved artifacts:
+/home/user/plots/evenness_metrics_TOTALDEMAND.json
+/home/user/plots/evenness_statement_TOTALDEMAND.txt
+/home/user/plots/histogram_TOTALDEMAND.png
+/home/user/plots/boxplot_TOTALDEMAND.png
+/home/user/plots/timeseries_spread_TOTALDEMAND.png
+/home/user/plots/evenness_metrics_RRP.json
+/home/user/plots/evenness_statement_RRP.txt
+/home/user/plots/histogram_RRP.png
+/home/user/plots/boxplot_RRP.png
+/home/user/plots/timeseries_spread_RRP.png
+/home/user/plots/evenness_summary.json
+
+Done
+{"artifacts": ["/home/user/plots/evenness_metrics_TOTALDEMAND.json", "/home/user/plots/evenness_statement_TOTALDEMAND.txt", "/home/user/plots/histogram_TOTALDEMAND.png", "/home/user/plots/boxplot_TOTALDEMAND.png", "/home/user/plots/timeseries_spread_TOTALDEMAND.png", "/home/user/plots/evenness_metrics_RRP.json", "/home/user/plots/evenness_statement_RRP.txt", "/home/user/plots/histogram_RRP.png", "/home/user/plots/boxplot_RRP.png", "/home/user/plots/timeseries_spread_RRP.png", "/home/user/plots/evenness_summary.json"], "summary_path": "/home/user/plots/evenness_summary.json", "parsed_dates": true}
+2025-10-18 15:15:21,659 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:21,835 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:21,840 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,017 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,021 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,192 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,196 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,369 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,374 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,548 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,550 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,725 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,735 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,913 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:22,917 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:23,090 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:23,111 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:23,276 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:29,388 [INFO] Request: POST https://49999-i0f38t330mneihhq7e7wo.e2b.app/execute
+2025-10-18 15:15:29,560 [INFO] Response: 200 https://49999-i0f38t330mneihhq7e7wo.e2b.app/execute
+2025-10-18 15:15:29,602 [INFO] {'RRP': {'classification': 'Not Even',
+         'column': 'RRP',
+         'confidence': 'high',
+         'flagged_capped': False,
+         'flagged_rounded': False,
+         'iqr': 127.89,
+         'is_even': False,
+         'low_confidence': False,
+         'mad': 57.160000000000004,
+         'max': 479.49,
+         'max_min_ratio': -0.47949,
+         'mean': 48.34704861111111,
+         'median': 60.25,
+         'median_step': 0.030000000000001137,
+         'min': -1000.0,
+         'mode_count': 322,
+         'mode_prop': 0.0360663082437276,
+         'n_non_missing': 8928,
+         'n_total': 8928,
+         'p10': -43.867999999999995,
+         'p25': -19.99,
+         'p75': 107.9,
+         'p90': 135.94,
+         'prop_at_max': 0.00011200716845878136,
+         'prop_at_min': 0.00022401433691756272,
+         'prop_on_step': 0.28651433691756273,
+         'range': 1479.49,
+         'std': 77.70673143484335,
+         'unique_count': 4593,
+         'within_1pct_of_median': 0.0017921146953405018,
+         'within_5pct_of_median': 0.015568996415770609},
+ 'TOTALDEMAND': {'classification': 'Not Even',
+                 'column': 'TOTALDEMAND',
+                 'confidence': 'high',
+                 'flagged_capped': False,
+                 'flagged_rounded': False,
+                 'iqr': 1177.5625,
+                 'is_even': False,
+                 'low_confidence': False,
+                 'mad': 591.3449999999996,
+                 'max': 8733.41,
+                 'max_min_ratio': 6.237570796997421,
+                 'mean': 4408.261530017921,
+                 'median': 4337.36,
+                 'median_step': 0.3000000000001819,
+                 'min': 1400.13,
+                 'mode_count': 2,
+                 'mode_prop': 0.00022401433691756272,
+                 'n_non_missing': 8928,
+                 'n_total': 8928,
+                 'p10': 2988.0060000000003,
+                 'p25': 3800.6825,
+                 'p75': 4978.245,
+                 'p90': 5768.523,
+                 'prop_at_max': 0.00011200716845878136,
+                 'prop_at_min': 0.00011200716845878136,
+                 'prop_on_step': 0.20004480286738352,
+                 'range': 7333.28,
+                 'std': 1121.8750675451242,
+                 'unique_count': 8781,
+                 'within_1pct_of_median': 0.036290322580645164,
+                 'within_5pct_of_median': 0.18189964157706093}}
+2025-10-18 15:15:29,781 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:29,958 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:29,962 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,138 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,141 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,310 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,313 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,486 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,489 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,666 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,668 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,841 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:30,847 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:31,015 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:31,022 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:31,207 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:31,216 [INFO] Request: GET https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:15:31,387 [INFO] Response: 200 https://49983-i0f38t330mneihhq7e7wo.e2b.app/files
+2025-10-18 15:16:10,455 [INFO] Request DELETE https://api.e2b.app/sandboxes/i0f38t330mneihhq7e7wo
+2025-10-18 15:16:11,023 [INFO] Response 204
+2025-10-18 15:16:50,955 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:16:51,644 [INFO] Response 201
+2025-10-18 15:16:51,681 [INFO] Request: POST https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:16:52,596 [INFO] Response: 200 https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:18:01,533 [INFO] Request: POST https://49999-if0punt8uezazi4kv0bz3.e2b.app/execute
+2025-10-18 15:18:02,051 [INFO] Response: 200 https://49999-if0punt8uezazi4kv0bz3.e2b.app/execute
+2025-10-18 15:18:02,578 [INFO] Reading CSV...
+Initial shape: (8928, 4)
+Missing SETTLEMENTDATE: 0
+Median sampling interval (s): 300.0, std: 0.0
+Duplicate SETTLEMENTDATE count: 0
+Shape after dropping duplicate timestamps: (8928, 5)
+TOTALDEMAND NaN after coercion/drop: 0
+First valid index: 0 Last valid index: 8927
+Count suspected_sentinel_max: 0
+Count exact zeros: 0
+Count possible_missing_to_zero flagged: 0
+Computed window_size (samples for 24h): 288
+2025-10-18 15:18:05,743 [INFO] Initial candidate count by MAD threshold: 0
+2025-10-18 15:18:06,416 [INFO] Neighbor-ratio spike candidates: 0
+Total candidate outliers after neighbor rule: 0
+Isolation neighbor window k: 14
+Final outlier count: 0
+Saved outliers artifacts: /home/user/outliers_list.json /home/user/outliers_table.csv
+2025-10-18 15:18:06,797 [INFO] Saved full outliers plot to /home/user/plots/outliers_plot.png
+2025-10-18 15:18:07,032 [INFO] Request: GET https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:18:07,207 [INFO] Response: 200 https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:18:45,440 [INFO] Request DELETE https://api.e2b.app/sandboxes/if0punt8uezazi4kv0bz3
+2025-10-18 15:18:45,869 [INFO] Response 204
+2025-10-18 15:19:40,046 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:19:40,665 [INFO] Response 201
+2025-10-18 15:19:40,709 [INFO] Request: POST https://49983-ivk1e0ekubvve0zqwgwkn.e2b.app/files
+2025-10-18 15:19:41,540 [INFO] Response: 200 https://49983-ivk1e0ekubvve0zqwgwkn.e2b.app/files
+2025-10-18 15:20:45,103 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:45,669 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:47,025 [INFO] Loaded CSV with shape (8928, 4)
+Parsed SETTLEMENTDATE dtype: datetime64[ns]
+2025-10-18 15:20:56,012 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:56,184 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:56,196 [INFO] Files: []
+2025-10-18 15:21:28,409 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:28,583 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:43,259 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:43,430 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:51,731 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:51,905 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:51,914 [INFO] {"status": "started"}
+2025-10-18 15:22:14,547 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:22:14,722 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:22:25,479 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:22:25,652 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:23:11,660 [INFO] Request DELETE https://api.e2b.app/sandboxes/ivk1e0ekubvve0zqwgwkn
+2025-10-18 15:23:12,281 [INFO] Response 204
+2025-10-18 15:23:52,069 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:23:52,687 [INFO] Response 201
+2025-10-18 15:23:52,723 [INFO] Request: POST https://49983-ia42bu88zanjif17r29xe.e2b.app/files
+2025-10-18 15:23:53,357 [INFO] Response: 200 https://49983-ia42bu88zanjif17r29xe.e2b.app/files
+2025-10-18 15:25:12,917 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:13,438 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:14,854 [INFO] Loading /home/user/electricity_price_data.csv
+Columns: ['REGION', 'SETTLEMENTDATE', 'TOTALDEMAND', 'RRP']
+Parsing SETTLEMENTDATE...
+Casting TOTALDEMAND to float...
+intervals (s): min, median, max = 300.0 300.0 300.0
+100.0% of intervals within 1.5x median
+Creating uniform index with 8928 points
+Missing after reindex: 0
+Saved resampled_timeseries.csv
+Series start/end: 2025-01-01 00:05:00 2025-02-01 00:00:00 n= 8928 duration(s)= 2678100.0
+max_candidate_seconds 892700
+Candidates: [{'label': '12h', 'seconds': 43200, 'lag': 144}, {'label': '24h', 'seconds': 86400, 'lag': 288}, {'label': '24h/2', 'seconds': 43200.0, 'lag': 144}, {'label': '24h/3', 'seconds': 28800.0, 'lag': 96}, {'label': '24h/4', 'seconds': 21600.0, 'lag': 72}, {'label': '7d', 'seconds': 604800, 'lag': 2016}]
+Saved period_shift_metrics.csv
+Computing ACF up to lag 2000
+2025-10-18 15:25:14,930 [ERROR] /tmp/ipykernel_630/3951295112.py:83: FutureWarning: DataFrame.interpolate with object dtype is deprecated and will raise in a future version. Call obj.infer_objects(copy=False) before interpolating instead.
+  resampled_interpolated = resampled.interpolate(method='time', limit=3)
+2025-10-18 15:25:21,917 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:22,091 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:22,161 [INFO] Files present in /home/user: ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+
+Files in plots: []
+2025-10-18 15:25:32,276 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:32,445 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:32,456 [INFO] len files= 7
+.bash_logout 220
+.bashrc 3526
+.profile 807
+electricity_price_data.csv 356097
+plots 4096
+resampled_timeseries.csv 249111
+period_shift_metrics.csv 984
+
+Exists seasonality_report.json? False
+Exists period_shift_metrics.csv? True
+Exists resampled_timeseries.csv? True
+Plots dir contents: []
+2025-10-18 15:26:23,638 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:23,811 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:23,964 [INFO] Loading...
+cols ['REGION', 'SETTLEMENTDATE', 'TOTALDEMAND', 'RRP']
+dt sec 300.0 300.0 300.0
+Saved resampled_timeseries.csv
+data span days 30.99652777777778 max_candidate_seconds 892700
+candidates [{'label': '12h', 'seconds': 43200, 'lag': 144}, {'label': '24h', 'seconds': 86400, 'lag': 288}, {'label': '24h/2', 'seconds': 43200.0, 'lag': 144}, {'label': '24h/3', 'seconds': 28800.0, 'lag': 96}, {'label': '24h/4', 'seconds': 21600.0, 'lag': 72}, {'label': '7d', 'seconds': 604800, 'lag': 2016}]
+2025-10-18 15:26:23,964 [ERROR] /tmp/ipykernel_630/2131040201.py:33: FutureWarning: DataFrame.interpolate with object dtype is deprecated and will raise in a future version. Call obj.infer_objects(copy=False) before interpolating instead.
+  resamp_inter = resamp.interpolate(method='time', limit=3)
+2025-10-18 15:26:28,202 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:28,370 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:28,397 [INFO] ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+plots: []
+Exists seasonality_report.json? False
+Size: 984
+   label   seconds   lag  pearson_r     pearson_p  spearman_r    spearman_p  \
+0    12h   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+1    24h   86400.0   288   0.627063  0.000000e+00    0.631669  0.000000e+00   
+2  24h/2   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+3  24h/3   28800.0    96  -0.034254  1.283571e-03   -0.035554  8.320401e-04   
+4  24h/4   21600.0    72   0.124714  4.906467e-32    0.109568  4.608931e-25   
+5     7d  604800.0  2016   0.489786  0.000000e+00    0.474478  0.000000e+00   
+
+          rmse     nrmse          mae  overlap  
+0  1559.663367  0.212683  1321.513041     8784  
+1   966.000593  0.136306   618.005580     8640  
+2  1559.663367  0.212683  1321.513041     8784  
+3  1617.808044  0.220612  1298.006859     8832  
+4  1487.488901  0.202841  1191.172646     8856  
+5  1100.968095  0.158136   806.940444     6912  
+2025-10-18 15:26:59,876 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:00,047 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:03,415 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:03,589 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:03,619 [INFO] files: ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+plots: []
+
+Metrics head:
+   label   seconds   lag  pearson_r     pearson_p  spearman_r    spearman_p  \
+0    12h   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+1    24h   86400.0   288   0.627063  0.000000e+00    0.631669  0.000000e+00   
+2  24h/2   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+3  24h/3   28800.0    96  -0.034254  1.283571e-03   -0.035554  8.320401e-04   
+4  24h/4   21600.0    72   0.124714  4.906467e-32    0.109568  4.608931e-25   
+5     7d  604800.0  2016   0.489786  0.000000e+00    0.474478  0.000000e+00   
+
+          rmse     nrmse          mae  overlap  
+0  1559.663367  0.212683  1321.513041     8784  
+1   966.000593  0.136306   618.005580     8640  
+2  1559.663367  0.212683  1321.513041     8784  
+3  1617.808044  0.220612  1298.006859     8832  
+4  1487.488901  0.202841  1191.172646     8856  
+5  1100.968095  0.158136   806.940444     6912  
+2025-10-18 15:27:18,417 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:18,585 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:22,199 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:22,371 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:22,382 [INFO] acf_plot.png False None
+periodogram.png False None
+repeated_peaks_example_24h.png False None
+
+Files in /home/user: ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+2025-10-18 15:27:45,757 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:46,181 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:46,236 [INFO] {'24h': {'ncycles': 31, 'median_pair_corr': 0.6776919485067976, 'mean_pair_corr': 0.563952627405247, 'loo_min': 0.998742080735639, 'loo_mean': 0.999693166540323}, '7d': {'ncycles': 4, 'median_pair_corr': 0.42398462855317187, 'mean_pair_corr': 0.43857204545310674, 'loo_min': 0.941171017921471, 'loo_mean': 0.9603892051441644}}
+Mean cycle peak at hour 18.916666666666668 valley at hour 11.25
+2025-10-18 15:28:00,130 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:00,303 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:00,532 [INFO] 24h observed pearson r= 0.6270631388641523 sur_mean= 0.6261821470978775 sur_std= 0.008180438671592368 pval= 0.4033333333333333 z= 0.10769492953161942
+2025-10-18 15:28:15,562 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:15,731 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:15,746 [INFO] Wrote seasonality_report.json
+{
+  "seasonality_detected": false,
+  "reason": "Surrogate-based significance test failed (p>=0.05), so not accepted under strict criteria.",
+  "best_candidate": {
+    "label": "24h",
+    "period_seconds": 86400.0,
+    "period_readable": "24.00 hours",
+    "period_samples": 288,
+    "pearson_r": 0.6270631388641523,
+    "nrmse": 0.1363058036057233,
+    "overlap": 8640
+  },
+  "cycle_consistency": {
+    "ncycles": 31,
+    "median_pair_corr": 0.6776919485067976,
+    "loo_min": 0.998742080735639
+  },
+  "surrogate_test": {
+    "method": "phase-randomization",
+    "nsurrogates": 300,
+    "p_value": 0.4033333333333333,
+    "z_score": 0.10769492953161942
+  },
+  "saved_files": [
+    "resampled_timeseries.csv",
+    "period_shift_metrics.csv"
+  ]
+}
+2025-10-18 15:29:16,025 [INFO] Request DELETE https://api.e2b.app/sandboxes/ia42bu88zanjif17r29xe
+2025-10-18 15:29:16,685 [INFO] Response 204

@@ -33,7 +33,7 @@ def load_state(name: str):
 
 def main() -> None:
     load_dotenv()
-    csv_path = r"./data/electricity_price_data.csv"
+    csv_path = r"./data/microclimate-sensors-data.csv"
     run_dir = Path(f"./runs/{datetime.now().strftime('dev %Y-%m-%d %H.%M.%S')}/")
     ai = AiArgs(model="gpt-5-mini", openai=OpenAI())
 

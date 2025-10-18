@@ -1,0 +1,24 @@
+{
+  "measurement": "PM25",
+  "group_by": "Device_id",
+  "time_window": null,
+  "total": 7890842.9,
+  "n_groups_original": 12,
+  "n_groups_after_cleaning": 11,
+  "missing_count": 1,
+  "classification": "Attribution",
+  "leader_ids": [
+    "ICTMicroclimate-10"
+  ],
+  "leader_value": 4881930.0,
+  "leader_share": 0.6186829546435401,
+  "second_ids": [
+    "ICTMicroclimate-11"
+  ],
+  "second_share": 0.07998143012072893,
+  "tie_for_first": false,
+  "inconclusive_reason": null,
+  "notes": [
+    "Dropped 1 groups with NaN aggregated PM25 values"
+  ]
+}

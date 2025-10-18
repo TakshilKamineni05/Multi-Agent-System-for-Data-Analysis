@@ -1,0 +1,49 @@
+2025-10-18 16:16:58,423 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 16:16:59,052 [INFO] Response 201
+2025-10-18 16:16:59,099 [INFO] Request: POST https://49983-i9p6lezgo8cwz2ecuhdg5.e2b.app/files
+2025-10-18 16:17:13,816 [INFO] Response: 200 https://49983-i9p6lezgo8cwz2ecuhdg5.e2b.app/files
+2025-10-18 16:18:35,529 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:18:36,074 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:18:36,499 [INFO] Reading CSV...
+2025-10-18 16:18:42,750 [INFO] Read rows: 483336
+Parsing Time column...
+2025-10-18 16:18:42,985 [INFO] Time min/max: 2024-05-29 03:47:33+00:00 2025-10-17 21:39:20+00:00
+2025-10-18 16:18:43,647 [INFO] Dropped exact duplicates: 0
+2025-10-18 16:19:38,261 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:38,445 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:38,679 [INFO] Reading CSV...
+2025-10-18 16:19:45,108 [INFO] Read rows: 483336
+Time min/max: 2024-05-29 03:47:33+00:00 2025-10-17 21:39:20+00:00
+2025-10-18 16:19:46,235 [INFO] After dropna/dropdup rows: 483336
+Devices count: 12
+ICTMicroclimate-03 rows 48423 time span 2024-05-29 03:58:19+00:00 to 2025-10-17 21:26:15+00:00
+2025-10-18 16:19:46,237 [INFO] ICTMicroclimate-08 rows 47744 time span 2024-05-29 03:47:33+00:00 to 2025-10-17 21:32:11+00:00
+ICTMicroclimate-07 rows 48499 time span 2024-05-29 03:58:35+00:00 to 2025-10-17 21:26:30+00:00
+ICTMicroclimate-02 rows 48339 time span 2024-05-29 03:49:46+00:00 to 2025-10-17 21:32:42+00:00
+ICTMicroclimate-05 rows 33423 time span 2024-07-01 21:28:33+00:00 to 2025-10-17 21:39:20+00:00
+Starting analysis...
+2025-10-18 16:19:52,606 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:52,779 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:52,847 [INFO] report not found
+plots: 0
+summary file:
+2025-10-18 16:19:56,837 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:57,019 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:57,035 [INFO] ['.bash_logout', '.bashrc', '.profile', 'microclimate-sensors-data.csv', 'plots']
+plots dir exists? True
+seasonality_report exists? False
+seasonality_summary exists? False
+2025-10-18 16:20:32,100 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:32,275 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:36,266 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:36,469 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:36,471 [INFO] ['.bash_logout', '.bashrc', '.profile', 'microclimate-sensors-data.csv', 'plots']
+plots: []
+seasonality_candidates_metrics.csv False
+seasonality_best_candidates.csv False
+2025-10-18 16:20:49,803 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:50,016 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:50,018 [INFO] Wrote summary and empty report to: /home/user/seasonality_summary.txt /home/user/seasonality_report.csv
+Plots directory: []
+2025-10-18 16:21:35,368 [INFO] Request DELETE https://api.e2b.app/sandboxes/i9p6lezgo8cwz2ecuhdg5
+2025-10-18 16:21:35,982 [INFO] Response 204

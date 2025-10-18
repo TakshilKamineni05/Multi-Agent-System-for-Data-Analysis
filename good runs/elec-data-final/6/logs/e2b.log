@@ -1,0 +1,198 @@
+2025-10-18 15:16:50,955 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:16:51,644 [INFO] Response 201
+2025-10-18 15:16:51,681 [INFO] Request: POST https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:16:52,596 [INFO] Response: 200 https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:18:01,533 [INFO] Request: POST https://49999-if0punt8uezazi4kv0bz3.e2b.app/execute
+2025-10-18 15:18:02,051 [INFO] Response: 200 https://49999-if0punt8uezazi4kv0bz3.e2b.app/execute
+2025-10-18 15:18:02,578 [INFO] Reading CSV...
+Initial shape: (8928, 4)
+Missing SETTLEMENTDATE: 0
+Median sampling interval (s): 300.0, std: 0.0
+Duplicate SETTLEMENTDATE count: 0
+Shape after dropping duplicate timestamps: (8928, 5)
+TOTALDEMAND NaN after coercion/drop: 0
+First valid index: 0 Last valid index: 8927
+Count suspected_sentinel_max: 0
+Count exact zeros: 0
+Count possible_missing_to_zero flagged: 0
+Computed window_size (samples for 24h): 288
+2025-10-18 15:18:05,743 [INFO] Initial candidate count by MAD threshold: 0
+2025-10-18 15:18:06,416 [INFO] Neighbor-ratio spike candidates: 0
+Total candidate outliers after neighbor rule: 0
+Isolation neighbor window k: 14
+Final outlier count: 0
+Saved outliers artifacts: /home/user/outliers_list.json /home/user/outliers_table.csv
+2025-10-18 15:18:06,797 [INFO] Saved full outliers plot to /home/user/plots/outliers_plot.png
+2025-10-18 15:18:07,032 [INFO] Request: GET https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:18:07,207 [INFO] Response: 200 https://49983-if0punt8uezazi4kv0bz3.e2b.app/files
+2025-10-18 15:18:45,440 [INFO] Request DELETE https://api.e2b.app/sandboxes/if0punt8uezazi4kv0bz3
+2025-10-18 15:18:45,869 [INFO] Response 204
+2025-10-18 15:19:40,046 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:19:40,665 [INFO] Response 201
+2025-10-18 15:19:40,709 [INFO] Request: POST https://49983-ivk1e0ekubvve0zqwgwkn.e2b.app/files
+2025-10-18 15:19:41,540 [INFO] Response: 200 https://49983-ivk1e0ekubvve0zqwgwkn.e2b.app/files
+2025-10-18 15:20:45,103 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:45,669 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:47,025 [INFO] Loaded CSV with shape (8928, 4)
+Parsed SETTLEMENTDATE dtype: datetime64[ns]
+2025-10-18 15:20:56,012 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:56,184 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:20:56,196 [INFO] Files: []
+2025-10-18 15:21:28,409 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:28,583 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:43,259 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:43,430 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:51,731 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:51,905 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:21:51,914 [INFO] {"status": "started"}
+2025-10-18 15:22:14,547 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:22:14,722 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:22:25,479 [INFO] Request: POST https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:22:25,652 [INFO] Response: 200 https://49999-ivk1e0ekubvve0zqwgwkn.e2b.app/execute
+2025-10-18 15:23:11,660 [INFO] Request DELETE https://api.e2b.app/sandboxes/ivk1e0ekubvve0zqwgwkn
+2025-10-18 15:23:12,281 [INFO] Response 204
+2025-10-18 15:23:52,069 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:23:52,687 [INFO] Response 201
+2025-10-18 15:23:52,723 [INFO] Request: POST https://49983-ia42bu88zanjif17r29xe.e2b.app/files
+2025-10-18 15:23:53,357 [INFO] Response: 200 https://49983-ia42bu88zanjif17r29xe.e2b.app/files
+2025-10-18 15:25:12,917 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:13,438 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:14,854 [INFO] Loading /home/user/electricity_price_data.csv
+Columns: ['REGION', 'SETTLEMENTDATE', 'TOTALDEMAND', 'RRP']
+Parsing SETTLEMENTDATE...
+Casting TOTALDEMAND to float...
+intervals (s): min, median, max = 300.0 300.0 300.0
+100.0% of intervals within 1.5x median
+Creating uniform index with 8928 points
+Missing after reindex: 0
+Saved resampled_timeseries.csv
+Series start/end: 2025-01-01 00:05:00 2025-02-01 00:00:00 n= 8928 duration(s)= 2678100.0
+max_candidate_seconds 892700
+Candidates: [{'label': '12h', 'seconds': 43200, 'lag': 144}, {'label': '24h', 'seconds': 86400, 'lag': 288}, {'label': '24h/2', 'seconds': 43200.0, 'lag': 144}, {'label': '24h/3', 'seconds': 28800.0, 'lag': 96}, {'label': '24h/4', 'seconds': 21600.0, 'lag': 72}, {'label': '7d', 'seconds': 604800, 'lag': 2016}]
+Saved period_shift_metrics.csv
+Computing ACF up to lag 2000
+2025-10-18 15:25:14,930 [ERROR] /tmp/ipykernel_630/3951295112.py:83: FutureWarning: DataFrame.interpolate with object dtype is deprecated and will raise in a future version. Call obj.infer_objects(copy=False) before interpolating instead.
+  resampled_interpolated = resampled.interpolate(method='time', limit=3)
+2025-10-18 15:25:21,917 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:22,091 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:22,161 [INFO] Files present in /home/user: ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+
+Files in plots: []
+2025-10-18 15:25:32,276 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:32,445 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:25:32,456 [INFO] len files= 7
+.bash_logout 220
+.bashrc 3526
+.profile 807
+electricity_price_data.csv 356097
+plots 4096
+resampled_timeseries.csv 249111
+period_shift_metrics.csv 984
+
+Exists seasonality_report.json? False
+Exists period_shift_metrics.csv? True
+Exists resampled_timeseries.csv? True
+Plots dir contents: []
+2025-10-18 15:26:23,638 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:23,811 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:23,964 [INFO] Loading...
+cols ['REGION', 'SETTLEMENTDATE', 'TOTALDEMAND', 'RRP']
+dt sec 300.0 300.0 300.0
+Saved resampled_timeseries.csv
+data span days 30.99652777777778 max_candidate_seconds 892700
+candidates [{'label': '12h', 'seconds': 43200, 'lag': 144}, {'label': '24h', 'seconds': 86400, 'lag': 288}, {'label': '24h/2', 'seconds': 43200.0, 'lag': 144}, {'label': '24h/3', 'seconds': 28800.0, 'lag': 96}, {'label': '24h/4', 'seconds': 21600.0, 'lag': 72}, {'label': '7d', 'seconds': 604800, 'lag': 2016}]
+2025-10-18 15:26:23,964 [ERROR] /tmp/ipykernel_630/2131040201.py:33: FutureWarning: DataFrame.interpolate with object dtype is deprecated and will raise in a future version. Call obj.infer_objects(copy=False) before interpolating instead.
+  resamp_inter = resamp.interpolate(method='time', limit=3)
+2025-10-18 15:26:28,202 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:28,370 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:26:28,397 [INFO] ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+plots: []
+Exists seasonality_report.json? False
+Size: 984
+   label   seconds   lag  pearson_r     pearson_p  spearman_r    spearman_p  \
+0    12h   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+1    24h   86400.0   288   0.627063  0.000000e+00    0.631669  0.000000e+00   
+2  24h/2   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+3  24h/3   28800.0    96  -0.034254  1.283571e-03   -0.035554  8.320401e-04   
+4  24h/4   21600.0    72   0.124714  4.906467e-32    0.109568  4.608931e-25   
+5     7d  604800.0  2016   0.489786  0.000000e+00    0.474478  0.000000e+00   
+
+          rmse     nrmse          mae  overlap  
+0  1559.663367  0.212683  1321.513041     8784  
+1   966.000593  0.136306   618.005580     8640  
+2  1559.663367  0.212683  1321.513041     8784  
+3  1617.808044  0.220612  1298.006859     8832  
+4  1487.488901  0.202841  1191.172646     8856  
+5  1100.968095  0.158136   806.940444     6912  
+2025-10-18 15:26:59,876 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:00,047 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:03,415 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:03,589 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:03,619 [INFO] files: ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+plots: []
+
+Metrics head:
+   label   seconds   lag  pearson_r     pearson_p  spearman_r    spearman_p  \
+0    12h   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+1    24h   86400.0   288   0.627063  0.000000e+00    0.631669  0.000000e+00   
+2  24h/2   43200.0   144   0.029041  6.489722e-03    0.011150  2.960662e-01   
+3  24h/3   28800.0    96  -0.034254  1.283571e-03   -0.035554  8.320401e-04   
+4  24h/4   21600.0    72   0.124714  4.906467e-32    0.109568  4.608931e-25   
+5     7d  604800.0  2016   0.489786  0.000000e+00    0.474478  0.000000e+00   
+
+          rmse     nrmse          mae  overlap  
+0  1559.663367  0.212683  1321.513041     8784  
+1   966.000593  0.136306   618.005580     8640  
+2  1559.663367  0.212683  1321.513041     8784  
+3  1617.808044  0.220612  1298.006859     8832  
+4  1487.488901  0.202841  1191.172646     8856  
+5  1100.968095  0.158136   806.940444     6912  
+2025-10-18 15:27:18,417 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:18,585 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:22,199 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:22,371 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:22,382 [INFO] acf_plot.png False None
+periodogram.png False None
+repeated_peaks_example_24h.png False None
+
+Files in /home/user: ['.bash_logout', '.bashrc', '.profile', 'electricity_price_data.csv', 'plots', 'resampled_timeseries.csv', 'period_shift_metrics.csv']
+2025-10-18 15:27:45,757 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:46,181 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:27:46,236 [INFO] {'24h': {'ncycles': 31, 'median_pair_corr': 0.6776919485067976, 'mean_pair_corr': 0.563952627405247, 'loo_min': 0.998742080735639, 'loo_mean': 0.999693166540323}, '7d': {'ncycles': 4, 'median_pair_corr': 0.42398462855317187, 'mean_pair_corr': 0.43857204545310674, 'loo_min': 0.941171017921471, 'loo_mean': 0.9603892051441644}}
+Mean cycle peak at hour 18.916666666666668 valley at hour 11.25
+2025-10-18 15:28:00,130 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:00,303 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:00,532 [INFO] 24h observed pearson r= 0.6270631388641523 sur_mean= 0.6261821470978775 sur_std= 0.008180438671592368 pval= 0.4033333333333333 z= 0.10769492953161942
+2025-10-18 15:28:15,562 [INFO] Request: POST https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:15,731 [INFO] Response: 200 https://49999-ia42bu88zanjif17r29xe.e2b.app/execute
+2025-10-18 15:28:15,746 [INFO] Wrote seasonality_report.json
+{
+  "seasonality_detected": false,
+  "reason": "Surrogate-based significance test failed (p>=0.05), so not accepted under strict criteria.",
+  "best_candidate": {
+    "label": "24h",
+    "period_seconds": 86400.0,
+    "period_readable": "24.00 hours",
+    "period_samples": 288,
+    "pearson_r": 0.6270631388641523,
+    "nrmse": 0.1363058036057233,
+    "overlap": 8640
+  },
+  "cycle_consistency": {
+    "ncycles": 31,
+    "median_pair_corr": 0.6776919485067976,
+    "loo_min": 0.998742080735639
+  },
+  "surrogate_test": {
+    "method": "phase-randomization",
+    "nsurrogates": 300,
+    "p_value": 0.4033333333333333,
+    "z_score": 0.10769492953161942
+  },
+  "saved_files": [
+    "resampled_timeseries.csv",
+    "period_shift_metrics.csv"
+  ]
+}
+2025-10-18 15:29:16,025 [INFO] Request DELETE https://api.e2b.app/sandboxes/ia42bu88zanjif17r29xe
+2025-10-18 15:29:16,685 [INFO] Response 204

@@ -1,0 +1,416 @@
+2025-10-18 15:41:39,094 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:41:39,692 [INFO] Response 201
+2025-10-18 15:41:39,756 [INFO] Request: POST https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:41:54,760 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:42:59,008 [INFO] Request: POST https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:42:59,526 [INFO] Response: 200 https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:42:59,868 [INFO] Loading CSV...
+2025-10-18 15:43:05,863 [INFO] Columns: ['Device_id', 'Time', 'SensorLocation', 'LatLong', 'MinimumWindDirection', 'AverageWindDirection', 'MaximumWindDirection', 'MinimumWindSpeed', 'AverageWindSpeed', 'GustWindSpeed', 'AirTemperature', 'RelativeHumidity', 'AtmosphericPressure', 'PM25', 'PM10', 'Noise'] ... total 16
+2025-10-18 15:43:19,882 [ERROR] /tmp/ipykernel_630/503374635.py:28: FutureWarning: In a future version of pandas, parsing datetimes with mixed time zones will raise an error unless `utc=True`. Please specify `utc=True` to opt in to the new behaviour and silence this warning. To create a `Series` with mixed offsets and `object` dtype, please use `apply` and `datetime.datetime.strptime`
+  df['Time_parsed'] = pd.to_datetime(df['Time'], utc=False, errors='coerce')
+2025-10-18 15:43:19,914 [INFO] Parsed Time; unparsable count: 0
+2025-10-18 15:43:21,397 [INFO] Total rows: 483336, non-missing 461232, missing_pct 4.57%
+Diagnostics computed
+2025-10-18 15:43:21,735 [INFO] x_min=0.0, min_count=61732, values_except_min_count=399500
+use_log = True
+2025-10-18 15:45:09,404 [INFO] Request: POST https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:45:09,731 [INFO] Response: 200 https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:46:51,225 [INFO] Request: POST https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:46:51,543 [INFO] Response: 200 https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:48:11,236 [INFO] Request: POST https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:48:11,686 [INFO] Response: 200 https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:48:24,686 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:24,863 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:24,874 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:25,046 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:25,059 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:25,235 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:28,900 [INFO] Request: POST https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:48:29,114 [INFO] Response: 200 https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:48:54,391 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:54,564 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:54,569 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:54,745 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:54,780 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:54,954 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:58,899 [INFO] Request: POST https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:48:59,085 [INFO] Response: 200 https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:48:59,114 [INFO] {'target_column': 'PM25', 'row_count_total': 483336, 'count_non_missing': 461232, 'missing_pct': 4.573216147772978, 'distinct_count': 545, 'min': 0.0, 'max': 1030.7, 'mean': 17.10818611891629, 'median': 3.0, 'std': 106.59818245768965, 'skewness': 9.136635959002714, 'proportion_of_zeros': 0.1338415374475318, 'x_min': 0.0, 'min_count': 61732, 'is_zero_min': True, 'out_of_range': False, 'prop_zeros_in_rest': 0.0, 'use_log_model': True, 'parametric_info': "{'model': 'lognormal', 'mu': 1.3584005368851853, 'sigma': 1.21590342844456}", 'expected_min_parametric': 0.0132105370235883, 'sigma_of_fit': 0.0037301138644479, 'bootstrap_mean_min': 1.0, 'bootstrap_median_min': 1.0, 'bootstrap_p_le_x_min': 0.0, 'difference_to_expected': 0.0132105370235883, 'z_like_score': 0.0001155673849814, 'relative_gap': 1.0, 'percentile_of_x_min_vs_rest': 0.0, 'flagged_outstanding_last': True, 'flag_reasons': "['parametric_diff>3sigma_fit', 'relative_gap>0.5_and_below_1percentile']"}
+2025-10-18 15:48:59,287 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:59,467 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:59,473 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:59,646 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:59,654 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:48:59,840 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:49:16,404 [INFO] Request: POST https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:49:16,577 [INFO] Response: 200 https://49999-ikfk7plhr5m6bdz7hjzu3.e2b.app/execute
+2025-10-18 15:49:16,630 [INFO] flag: True
+target: PM25
+x_min: 0.0
+min_count: 61732
+decision_rules: ['parametric_diff>3sigma_fit', 'relative_gap>0.5_and_below_1percentile']
+sanity_checks: {'is_zero_min': 'True', 'out_of_range': False, 'prop_zeros_in_rest': 0.0, 'zeros_by_device_sample': {'ICTMicroclimate-01': 14992, 'ICTMicroclimate-11': 12748, 'ICTMicroclimate-09': 11900, 'ICTMicroclimate-06': 9606, 'ICTMicroclimate-07': 6796, 'ICTMicroclimate-08': 2972, 'ICTMicroclimate-04': 2714, 'ICTMicroclimate-10': 4}}
+plots: {'distribution_with_min_highlight': '/home/user/plots/distribution_with_min_highlight.png', 'boxplot_rest_vs_min': '/home/user/plots/boxplot_rest_vs_min.png', 'time_series_device_around_min': '/home/user/plots/time_series_device_ICTMicroclimate-09_around_min.png'}
+
+Sample min rows:
+{'Device_id': 'ICTMicroclimate-09', 'Time': '2025-10-18T03:44:03+11:00', 'SensorLocation': "SkyFarm (Jeff's Shed). Rooftop - Melbourne Conference & Exhibition Centre (MCEC)", 'LatLong': '-37.8223306, 144.9521696', 'MinimumWindDirection': 0.0, 'AverageWindDirection': 298.0, 'MaximumWindDirection': 359.0, 'MinimumWindSpeed': 0.0, 'AverageWindSpeed': 1.4, 'GustWindSpeed': 3.8, 'AirTemperature': 12.3, 'RelativeHumidity': 66.0, 'AtmosphericPressure': 1013.5, 'PM25': 0.0, 'PM10': 0.0, 'Noise': 58.1, 'Time_parsed': '2025-10-18 03:44:03+11:00'}
+{'Device_id': 'ICTMicroclimate-09', 'Time': '2025-10-18T05:29:16+11:00', 'SensorLocation': "SkyFarm (Jeff's Shed). Rooftop - Melbourne Conference & Exhibition Centre (MCEC)", 'LatLong': '-37.8223306, 144.9521696', 'MinimumWindDirection': 0.0, 'AverageWindDirection': 327.0, 'MaximumWindDirection': 358.0, 'MinimumWindSpeed': 0.0, 'AverageWindSpeed': 1.0, 'GustWindSpeed': 3.4, 'AirTemperature': 11.4, 'RelativeHumidity': 67.5, 'AtmosphericPressure': 1013.7, 'PM25': 0.0, 'PM10': 0.0, 'Noise': 59.3, 'Time_parsed': '2025-10-18 05:29:16+11:00'}
+{'Device_id': 'ICTMicroclimate-09', 'Time': '2025-10-18T06:14:23+11:00', 'SensorLocation': "SkyFarm (Jeff's Shed). Rooftop - Melbourne Conference & Exhibition Centre (MCEC)", 'LatLong': '-37.8223306, 144.9521696', 'MinimumWindDirection': 0.0, 'AverageWindDirection': 10.0, 'MaximumWindDirection': 359.0, 'MinimumWindSpeed': 0.0, 'AverageWindSpeed': 0.7, 'GustWindSpeed': 2.9, 'AirTemperature': 11.2, 'RelativeHumidity': 66.0, 'AtmosphericPressure': 1013.9, 'PM25': 0.0, 'PM10': 0.0, 'Noise': 59.1, 'Time_parsed': '2025-10-18 06:14:23+11:00'}
+{'Device_id': 'ICTMicroclimate-09', 'Time': '2025-10-18T07:14:31+11:00', 'SensorLocation': "SkyFarm (Jeff's Shed). Rooftop - Melbourne Conference & Exhibition Centre (MCEC)", 'LatLong': '-37.8223306, 144.9521696', 'MinimumWindDirection': 0.0, 'AverageWindDirection': 293.0, 'MaximumWindDirection': 359.0, 'MinimumWindSpeed': 0.0, 'AverageWindSpeed': 0.6, 'GustWindSpeed': 1.8, 'AirTemperature': 11.5, 'RelativeHumidity': 65.0, 'AtmosphericPressure': 1014.9, 'PM25': 0.0, 'PM10': 0.0, 'Noise': 59.6, 'Time_parsed': '2025-10-18 07:14:31+11:00'}
+{'Device_id': 'ICTMicroclimate-09', 'Time': '2025-10-18T06:44:27+11:00', 'SensorLocation': "SkyFarm (Jeff's Shed). Rooftop - Melbourne Conference & Exhibition Centre (MCEC)", 'LatLong': '-37.8223306, 144.9521696', 'MinimumWindDirection': 0.0, 'AverageWindDirection': 359.0, 'MaximumWindDirection': 359.0, 'MinimumWindSpeed': 0.0, 'AverageWindSpeed': 0.4, 'GustWindSpeed': 3.3, 'AirTemperature': 11.3, 'RelativeHumidity': 65.3, 'AtmosphericPressure': 1014.5, 'PM25': 0.0, 'PM10': 0.0, 'Noise': 59.0, 'Time_parsed': '2025-10-18 06:44:27+11:00'}
+2025-10-18 15:49:16,813 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:49:16,984 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:49:16,987 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:49:17,159 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:49:17,172 [INFO] Request: GET https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:49:17,341 [INFO] Response: 200 https://49983-ikfk7plhr5m6bdz7hjzu3.e2b.app/files
+2025-10-18 15:50:08,544 [INFO] Request DELETE https://api.e2b.app/sandboxes/ikfk7plhr5m6bdz7hjzu3
+2025-10-18 15:50:09,202 [INFO] Response 204
+2025-10-18 15:50:49,479 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:50:50,094 [INFO] Response 201
+2025-10-18 15:50:50,289 [INFO] Request: POST https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:51:05,879 [INFO] Response: 200 https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:51:43,761 [INFO] Request: POST https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:51:44,236 [INFO] Response: 200 https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:51:44,718 [INFO] Reading CSV from /home/user/microclimate-sensors-data.csv
+2025-10-18 15:51:46,537 [INFO] Rows read: 483336
+Converting measurement column 'PM25' to numeric (coercing errors to NaN)...
+2025-10-18 15:51:46,740 [INFO] Request: GET https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:51:46,920 [INFO] Response: 200 https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:51:54,535 [INFO] Request: POST https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:51:54,778 [INFO] Response: 200 https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:51:54,778 [INFO] Classification: Attribution
+Leader IDs: ['ICTMicroclimate-10']
+Leader value: 4881930.0
+Leader share: 0.6186829546435401
+Second IDs: ['ICTMicroclimate-11']
+Second share: 0.07998143012072893
+Notes: ['Dropped 1 groups with NaN aggregated PM25 values']
+Files saved:
+ - /home/user/plots/attribution_report.json exists= True
+ - /home/user/plots/attribution_leader_table.csv exists= True
+ - /home/user/plots/attribution_bar_chart.png exists= False
+ - /home/user/plots/attribution_text_summary.txt exists= True
+
+Top 10 groups by value:
+          group_id  group_value    share
+ICTMicroclimate-10    4881930.0 0.618683
+ICTMicroclimate-11     631120.9 0.079981
+ICTMicroclimate-02     361739.0 0.045843
+ICTMicroclimate-08     342262.0 0.043375
+ICTMicroclimate-03     324583.0 0.041134
+ICTMicroclimate-09     279370.0 0.035404
+ICTMicroclimate-07     249039.0 0.031561
+ICTMicroclimate-01     241524.0 0.030608
+ICTMicroclimate-06     236146.0 0.029927
+ICTMicroclimate-05     210239.0 0.026643
+2025-10-18 15:51:54,953 [INFO] Request: GET https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:51:55,122 [INFO] Response: 200 https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:51:59,970 [INFO] Request: POST https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:52:00,140 [INFO] Response: 200 https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:52:00,150 [INFO] Listing /home/user/plots
+/home/user/plots/attribution_leader_table.csv
+/home/user/plots/attribution_report.json
+/home/user/plots/attribution_text_summary.txt
+2025-10-18 15:52:00,324 [INFO] Request: GET https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:52:00,489 [INFO] Response: 200 https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:52:07,009 [INFO] Request: POST https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:52:07,180 [INFO] Response: 200 https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:52:07,390 [INFO] Request: GET https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:52:07,564 [INFO] Response: 200 https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:52:10,398 [INFO] Request: POST https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:52:10,572 [INFO] Response: 200 https://49999-idl4imusywqa419gy83ry.e2b.app/execute
+2025-10-18 15:52:10,581 [INFO] Listing /home/user/plots
+/home/user/plots/attribution_leader_table.csv
+/home/user/plots/attribution_report.json
+/home/user/plots/attribution_text_summary.txt
+2025-10-18 15:52:10,760 [INFO] Request: GET https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:52:10,927 [INFO] Response: 200 https://49983-idl4imusywqa419gy83ry.e2b.app/files
+2025-10-18 15:52:39,613 [INFO] Request DELETE https://api.e2b.app/sandboxes/idl4imusywqa419gy83ry
+2025-10-18 15:52:40,033 [INFO] Response 204
+2025-10-18 15:53:35,370 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:53:35,999 [INFO] Response 201
+2025-10-18 15:53:36,061 [INFO] Request: POST https://49983-ih5vvichjy7dndnw4mmr6.e2b.app/files
+2025-10-18 15:53:51,608 [INFO] Response: 200 https://49983-ih5vvichjy7dndnw4mmr6.e2b.app/files
+2025-10-18 15:54:36,852 [INFO] Request: POST https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:54:37,381 [INFO] Response: 200 https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:54:37,782 [INFO] Reading CSV from /home/user/microclimate-sensors-data.csv...
+2025-10-18 15:54:44,501 [INFO] CSV read. Rows: 483336
+Parsing Time column...
+2025-10-18 15:54:58,519 [ERROR] /tmp/ipykernel_630/4219175738.py:40: FutureWarning: In a future version of pandas, parsing datetimes with mixed time zones will raise an error unless `utc=True`. Please specify `utc=True` to opt in to the new behaviour and silence this warning. To create a `Series` with mixed offsets and `object` dtype, please use `apply` and `datetime.datetime.strptime`
+  df['Time_parsed'] = pd.to_datetime(df['Time'], errors='coerce')
+2025-10-18 15:54:58,582 [INFO] Time parse failures: 0
+Exception when checking tz: Can only use .dt accessor with datetimelike values
+Flooring times to 5-minute windows...
+2025-10-18 15:55:05,499 [INFO] Request: POST https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:55:05,676 [INFO] Response: 200 https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:55:09,609 [INFO] Request: POST https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:55:09,783 [INFO] Response: 200 https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:55:09,802 [INFO] cwd: /home/user
+files: 5
+
+Some filenames:
+.bash_logout
+.bashrc
+.profile
+microclimate-sensors-data.csv
+plots
+
+plots_dir exists: True
+plots files: []
+2025-10-18 15:55:49,584 [INFO] Request: POST https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:55:49,762 [INFO] Response: 200 https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:55:50,003 [INFO] Reading /home/user/microclimate-sensors-data.csv
+2025-10-18 15:55:56,592 [INFO] rows 483336
+2025-10-18 15:56:11,001 [ERROR] /tmp/ipykernel_630/155254263.py:29: FutureWarning: In a future version of pandas, parsing datetimes with mixed time zones will raise an error unless `utc=True`. Please specify `utc=True` to opt in to the new behaviour and silence this warning. To create a `Series` with mixed offsets and `object` dtype, please use `apply` and `datetime.datetime.strptime`
+  df['Time_parsed'] = pd.to_datetime(df['Time'], errors='coerce')
+2025-10-18 15:56:18,151 [INFO] Request: POST https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:56:18,310 [INFO] Response: 200 https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:56:28,854 [INFO] Request: POST https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:56:29,018 [INFO] Response: 200 https://49999-ih5vvichjy7dndnw4mmr6.e2b.app/execute
+2025-10-18 15:58:05,625 [INFO] Request DELETE https://api.e2b.app/sandboxes/ih5vvichjy7dndnw4mmr6
+2025-10-18 15:58:06,226 [INFO] Response 204
+2025-10-18 15:58:44,899 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 15:58:45,627 [INFO] Response 201
+2025-10-18 15:58:45,690 [INFO] Request: POST https://49983-iunb5hk56ngonbnrt4m2b.e2b.app/files
+2025-10-18 15:59:00,816 [INFO] Response: 200 https://49983-iunb5hk56ngonbnrt4m2b.e2b.app/files
+2025-10-18 15:59:55,155 [INFO] Request: POST https://49999-iunb5hk56ngonbnrt4m2b.e2b.app/execute
+2025-10-18 15:59:55,748 [INFO] Response: 200 https://49999-iunb5hk56ngonbnrt4m2b.e2b.app/execute
+2025-10-18 15:59:56,303 [INFO] Reading CSV...
+2025-10-18 15:59:56,303 [ERROR] /tmp/ipykernel_630/3127299965.py:29: FutureWarning: The argument 'infer_datetime_format' is deprecated and will be removed in a future version. A strict version of it is now the default, see https://pandas.pydata.org/pdeps/0004-consistent-to-datetime-parsing.html. You can safely remove this argument.
+  df = pd.read_csv(csv_path, parse_dates=['Time'], infer_datetime_format=True)
+2025-10-18 16:00:17,566 [INFO] CSV loaded, shape: (483336, 16)
+2025-10-18 16:00:17,931 [INFO] Found devices: 12
+2025-10-18 16:02:04,270 [INFO] Request: POST https://49999-iunb5hk56ngonbnrt4m2b.e2b.app/execute
+2025-10-18 16:02:04,584 [INFO] Response: 200 https://49999-iunb5hk56ngonbnrt4m2b.e2b.app/execute
+2025-10-18 16:03:16,004 [INFO] Request: POST https://49999-iunb5hk56ngonbnrt4m2b.e2b.app/execute
+2025-10-18 16:03:16,302 [INFO] Response: 200 https://49999-iunb5hk56ngonbnrt4m2b.e2b.app/execute
+2025-10-18 16:05:20,534 [INFO] Request DELETE https://api.e2b.app/sandboxes/iunb5hk56ngonbnrt4m2b
+2025-10-18 16:05:21,179 [INFO] Response 204
+2025-10-18 16:06:13,381 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 16:06:14,347 [INFO] Response 201
+2025-10-18 16:06:14,410 [INFO] Request: POST https://49983-iz5u1imsqk1hlmiko5q1v.e2b.app/files
+2025-10-18 16:06:29,841 [INFO] Response: 200 https://49983-iz5u1imsqk1hlmiko5q1v.e2b.app/files
+2025-10-18 16:07:58,213 [INFO] Request: POST https://49999-iz5u1imsqk1hlmiko5q1v.e2b.app/execute
+2025-10-18 16:07:58,746 [INFO] Response: 200 https://49999-iz5u1imsqk1hlmiko5q1v.e2b.app/execute
+2025-10-18 16:07:59,274 [INFO] Loading CSV...
+2025-10-18 16:08:01,103 [INFO] Initial rows: 483336
+2025-10-18 16:08:06,686 [INFO] Time parse NA count: 0
+PM25 coerced to NaN pct: 4.573%
+2025-10-18 16:08:07,634 [INFO] Exact duplicate rows: 0
+Duplicate (Device_id,Time) groups: 1271
+Computing per-device sampling intervals...
+2025-10-18 16:08:08,503 [INFO] Saved sampling_metadata.csv
+Processing devices for outliers...
+2025-10-18 16:08:08,551 [ERROR] /tmp/ipykernel_630/1013025928.py:136: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  local_median = dff[params['target_column']].rolling(w, center=True, min_periods=1).median()
+/tmp/ipykernel_630/1013025928.py:139: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  local_MAD = abs_dev.rolling(w, center=True, min_periods=1).median()
+2025-10-18 16:08:22,546 [INFO] Request: POST https://49999-iz5u1imsqk1hlmiko5q1v.e2b.app/execute
+2025-10-18 16:08:22,711 [INFO] Response: 200 https://49999-iz5u1imsqk1hlmiko5q1v.e2b.app/execute
+2025-10-18 16:08:22,957 [INFO] Outliers total rows: 0
+Excluded total rows: 0
+Outlier counts by device (top 10):
+2025-10-18 16:08:37,877 [INFO] Request: POST https://49999-iz5u1imsqk1hlmiko5q1v.e2b.app/execute
+2025-10-18 16:08:38,059 [INFO] Response: 200 https://49999-iz5u1imsqk1hlmiko5q1v.e2b.app/execute
+2025-10-18 16:08:38,091 [INFO] Files exist:
+/home/user/outliers_PM25_by_device.csv False
+/home/user/excluded_artifacts_PM25.csv False
+/home/user/outlier_report_PM25.json False
+/home/user/sampling_metadata.csv True
+/home/user/duplicates_report.csv True
+
+Outliers total rows: 0
+Excluded total rows: 0
+No outliers found.
+No excluded artifacts recorded.
+
+Generated plot files count: 0
+[]
+
+Sampling metadata sample:
+         Device_id  median_delta_seconds  n_rows  n_nonnull_target
+ICTMicroclimate-01                 901.0   48584             48552
+ICTMicroclimate-02                 902.0   48339             48319
+ICTMicroclimate-03                 902.0   48423             48374
+ICTMicroclimate-04                 902.0   26138             26135
+ICTMicroclimate-05                 902.0   33423             33403
+
+Duplicate groups count: 1271
+Sample duplicates:
+         Device_id                      Time  duplicate_count
+ICTMicroclimate-01 2024-08-03 12:52:31+00:00                2
+ICTMicroclimate-01 2024-09-26 07:55:22+00:00                2
+ICTMicroclimate-01 2025-03-08 10:27:57+00:00                2
+ICTMicroclimate-01 2025-05-17 02:33:54+00:00                2
+ICTMicroclimate-01 2025-06-23 08:39:23+00:00                2
+
+Report summary keys: []
+Report n_outliers: None
+2025-10-18 16:09:52,126 [INFO] Request DELETE https://api.e2b.app/sandboxes/iz5u1imsqk1hlmiko5q1v
+2025-10-18 16:09:52,544 [INFO] Response 204
+2025-10-18 16:10:42,430 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 16:10:43,120 [INFO] Response 201
+2025-10-18 16:10:43,182 [INFO] Request: POST https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:10:58,805 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:12:11,443 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:12:11,936 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:12:18,214 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:12:18,374 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:12:18,390 [INFO] Summary file not found
+Plots:
+Per-device file exists: False
+Summary txt exists: False
+Per-device sample:
+2025-10-18 16:12:22,152 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:12:22,321 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:12:22,344 [INFO] CSV exists: True
+Files in /home/user: ['.bash_logout', '.bashrc', '.profile', 'microclimate-sensors-data.csv']
+pwd: /home/user
+2025-10-18 16:13:16,575 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:13:16,745 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:13:17,127 [INFO] Starting pipeline run
+statsmodels import failed: No module named 'statsmodels'
+2025-10-18 16:13:18,232 [INFO] Imported scipy
+Reading CSV at /home/user/microclimate-sensors-data.csv
+2025-10-18 16:13:23,422 [INFO] Read rows: 483336
+Parsing Time...
+2025-10-18 16:13:23,650 [INFO] Parsed timeable rows: 100.00%
+Keeping columns Time, PM25, Device_id
+Converting PM25 to numeric
+Initial rows: 483336
+PM25 null count: 22104
+Dropping null PM25 or Time
+Rows after dropna: 461232
+Rows to remove as invalid PM25: 5188
+Rows after filtering invalid PM25: 456044
+Sorting by Time and setting index
+2025-10-18 16:13:23,876 [INFO] Timespan days: 506.74429398148146
+Chosen freq: D
+Aggregated length: 507
+Fitting OLS
+Fitting robust RLM
+LOWESS...
+Rolling median...
+Rolling window periods for 7-day: 7
+Sliding windows
+window_periods, step: 101 10
+Sliding windows count: 41 percent same sign: 43.90243902439025
+early_median, late_median, pct_change, mw_p: 4.5 1.0 -77.77777777777779 1.779561079081509e-10
+slope change pct top,bot,both: 44.35858752565294 59.68554166689461 111.49542332978879 sign_flip: True
+classification: no clear trend
+Per-device analysis...
+2025-10-18 16:13:23,969 [ERROR] /tmp/ipykernel_630/2990873220.py:137: FutureWarning: Day.delta is deprecated and will be removed in a future version. Use pd.Timedelta(obj) instead
+  freq_seconds = freq_offset.delta.total_seconds()
+2025-10-18 16:13:32,594 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:13:32,773 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:13:32,782 [INFO] exists False
+Plots list: []
+Per-device CSV exists: False
+2025-10-18 16:14:28,034 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:14:28,225 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:14:28,534 [INFO] Starting scipy-based pipeline
+2025-10-18 16:14:33,751 [INFO] rows read 483336
+parsed_pct 100.0
+initial_count 483336
+after dropna 461232
+invalid count 5188
+after filtering 456044
+timespan days 506.74429398148146
+freq D
+agg len 507
+OLS slope pval r2 -0.003552441291097705 0.05081238372370622 0.0075323261931864866
+2025-10-18 16:14:33,971 [INFO] Theil-Sen slope 0.0
+savgol used with window 51
+periods_7d 7
+window_periods step 101 10
+slopes count 41 percent_same_sign 0.0
+early late medians 4.5 1.0 -77.77777777777779 1.779561079081509e-10
+s change top bot both inf inf inf sign_flip False
+label no clear trend
+2025-10-18 16:14:33,981 [ERROR] /tmp/ipykernel_630/1864541086.py:106: FutureWarning: Day.delta is deprecated and will be removed in a future version. Use pd.Timedelta(obj) instead
+  freq_seconds = freq_offset.delta.total_seconds()
+2025-10-18 16:14:34,642 [INFO] per-device saved, rows 11
+2025-10-18 16:14:35,646 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:35,843 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:35,903 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:36,071 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:36,129 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:36,297 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:47,448 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:14:47,621 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:14:47,844 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:48,026 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:48,234 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:48,399 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:48,429 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:14:48,604 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:15:00,596 [INFO] Request: POST https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:15:00,766 [INFO] Response: 200 https://49999-ikrpo2t2913hxoqr4o8r1.e2b.app/execute
+2025-10-18 16:15:00,795 [INFO] per-device rows: 11
+{'no clear trend': 10, 'downward': 1}
+
+Sample:
+         Device_id  device_slope  device_p_value  device_timespan_days  device_n_obs device_trend_label
+ICTMicroclimate-08      0.000000        0.505500            506.739329         47738     no clear trend
+ICTMicroclimate-04      0.004651        0.178516            425.763565         26135     no clear trend
+ICTMicroclimate-02      0.000000        0.128282            506.738148         48319     no clear trend
+ICTMicroclimate-09     -0.004444        0.588711            506.732037         41490     no clear trend
+ICTMicroclimate-06      0.000000        0.284426            506.731817         48305     no clear trend
+2025-10-18 16:15:00,978 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:15:01,152 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:15:01,348 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:15:01,520 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:15:01,569 [INFO] Request: GET https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:15:01,742 [INFO] Response: 200 https://49983-ikrpo2t2913hxoqr4o8r1.e2b.app/files
+2025-10-18 16:16:13,672 [INFO] Request DELETE https://api.e2b.app/sandboxes/ikrpo2t2913hxoqr4o8r1
+2025-10-18 16:16:14,395 [INFO] Response 204
+2025-10-18 16:16:58,423 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 16:16:59,052 [INFO] Response 201
+2025-10-18 16:16:59,099 [INFO] Request: POST https://49983-i9p6lezgo8cwz2ecuhdg5.e2b.app/files
+2025-10-18 16:17:13,816 [INFO] Response: 200 https://49983-i9p6lezgo8cwz2ecuhdg5.e2b.app/files
+2025-10-18 16:18:35,529 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:18:36,074 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:18:36,499 [INFO] Reading CSV...
+2025-10-18 16:18:42,750 [INFO] Read rows: 483336
+Parsing Time column...
+2025-10-18 16:18:42,985 [INFO] Time min/max: 2024-05-29 03:47:33+00:00 2025-10-17 21:39:20+00:00
+2025-10-18 16:18:43,647 [INFO] Dropped exact duplicates: 0
+2025-10-18 16:19:38,261 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:38,445 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:38,679 [INFO] Reading CSV...
+2025-10-18 16:19:45,108 [INFO] Read rows: 483336
+Time min/max: 2024-05-29 03:47:33+00:00 2025-10-17 21:39:20+00:00
+2025-10-18 16:19:46,235 [INFO] After dropna/dropdup rows: 483336
+Devices count: 12
+ICTMicroclimate-03 rows 48423 time span 2024-05-29 03:58:19+00:00 to 2025-10-17 21:26:15+00:00
+2025-10-18 16:19:46,237 [INFO] ICTMicroclimate-08 rows 47744 time span 2024-05-29 03:47:33+00:00 to 2025-10-17 21:32:11+00:00
+ICTMicroclimate-07 rows 48499 time span 2024-05-29 03:58:35+00:00 to 2025-10-17 21:26:30+00:00
+ICTMicroclimate-02 rows 48339 time span 2024-05-29 03:49:46+00:00 to 2025-10-17 21:32:42+00:00
+ICTMicroclimate-05 rows 33423 time span 2024-07-01 21:28:33+00:00 to 2025-10-17 21:39:20+00:00
+Starting analysis...
+2025-10-18 16:19:52,606 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:52,779 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:52,847 [INFO] report not found
+plots: 0
+summary file:
+2025-10-18 16:19:56,837 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:57,019 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:19:57,035 [INFO] ['.bash_logout', '.bashrc', '.profile', 'microclimate-sensors-data.csv', 'plots']
+plots dir exists? True
+seasonality_report exists? False
+seasonality_summary exists? False
+2025-10-18 16:20:32,100 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:32,275 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:36,266 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:36,469 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:36,471 [INFO] ['.bash_logout', '.bashrc', '.profile', 'microclimate-sensors-data.csv', 'plots']
+plots: []
+seasonality_candidates_metrics.csv False
+seasonality_best_candidates.csv False
+2025-10-18 16:20:49,803 [INFO] Request: POST https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:50,016 [INFO] Response: 200 https://49999-i9p6lezgo8cwz2ecuhdg5.e2b.app/execute
+2025-10-18 16:20:50,018 [INFO] Wrote summary and empty report to: /home/user/seasonality_summary.txt /home/user/seasonality_report.csv
+Plots directory: []
+2025-10-18 16:21:35,368 [INFO] Request DELETE https://api.e2b.app/sandboxes/i9p6lezgo8cwz2ecuhdg5
+2025-10-18 16:21:35,982 [INFO] Response 204
