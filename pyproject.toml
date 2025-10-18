@@ -9,6 +9,7 @@ dependencies = [
     "e2b>=2.0.0",
     "e2b-code-interpreter>=2.0.0",
     "matplotlib>=3.10.6",
+    "notebook>=7.4.7",
     "numpy>=2.3.2",
     "openai>=1.101.0",
     "pandas>=2.3.1",

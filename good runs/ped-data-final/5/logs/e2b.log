@@ -1,0 +1,505 @@
+2025-10-18 13:54:48,718 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 13:54:49,379 [INFO] Response 201
+2025-10-18 13:54:49,504 [INFO] Request: POST https://49983-iu33zpyg9j98d2sbyictl.e2b.app/files
+2025-10-18 13:54:54,673 [INFO] Response: 200 https://49983-iu33zpyg9j98d2sbyictl.e2b.app/files
+2025-10-18 13:55:50,580 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:55:53,979 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:55:54,458 [INFO] Reading /home/user/pedestrian_data_lean.csv
+2025-10-18 13:55:55,478 [INFO] Found 73 groups
+2025-10-18 13:55:55,478 [INFO] Wrote /home/user/evenness_summary_by_Sensor_Name.csv
+2025-10-18 13:56:02,218 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:02,390 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:11,179 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:11,957 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:11,959 [INFO] Loading /home/user/evenness_results.json
+ERROR Expecting value: line 22 column 23 (char 559)
+2025-10-18 13:56:11,961 [ERROR] /usr/local/lib/python3.12/site-packages/IPython/core/interactiveshell.py:3678: UserWarning: To exit: use 'exit', 'quit', or Ctrl-D.
+  warn("To exit: use 'exit', 'quit', or Ctrl-D.", stacklevel=1)
+2025-10-18 13:56:15,201 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:15,372 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:15,388 [INFO] {
+  "summary": [
+    {
+      "Sensor_Name": "231 Bourke St",
+      "count": 6997,
+      "distinct_count": 1048,
+      "median": 319.0,
+      "mean": 350.48606545662426,
+      "min": 0.0,
+      "max": 1392.0,
+      "absolute_spread": 1392.0,
+      "max_min_ratio": Infinity,
+      "relative_spread": 4.363636363636363,
+      "std": 278.77740512505545,
+      "MAD": 237.0,
+      "IQR": 474.0,
+      "p10": 21.0,
+      "p90": 747.0,
+      "fraction_mode": 0.04116049735600972,
+      "fraction_at_maxcap": 0.0,
+      "rounding_flag": false,
+      "capping_flag": 
+
+--- later ---
+2025-10-18 13:56:23,438 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:24,120 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:24,122 [INFO] Rewrote JSON with 73 entries
+2025-10-18 13:56:28,853 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:29,021 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:29,021 [INFO] Classification counts:
+  not_even: 73
+
+Flagged sensor examples (up to 20): 0
+
+Plots saved: 0
+[]
+2025-10-18 13:56:36,382 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:36,554 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:36,558 [INFO] Top-level files/dirs: ['.bash_logout', '.bashrc', '.profile', 'evenness_results.json', 'evenness_summary_by_Sensor_Name.csv', 'pedestrian_data_lean.csv', 'plots']
+
+Plots dir exists? True
+plots contents: []
+
+Check specific files:
+evenness_summary_by_Sensor_Name.csv exists? True
+evenness_results.json exists? True
+evenness_thresholds.json exists? False
+summary_statements.txt exists? False
+evenness_summary_overall.csv exists? False
+2025-10-18 13:56:43,572 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:43,968 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:43,970 [INFO] rows 73
+                      Sensor_Name  count  distinct_count  median        mean  min     max  absolute_spread  max_min_ratio  relative_spread         std    MAD    IQR   p10    p90  fraction_mode  fraction_at_maxcap  rounding_flag  capping_flag  insufficient_samples_flag evenness_classification classification_reason  summary_statement
+0                   231 Bourke St   6997            1048   319.0  350.486065  0.0  1392.0           1392.0            inf         4.363636  278.777405  237.0  474.0  21.0  747.0       0.041160                 0.0          False         False                      False                not_even  variability_too_high                NaN
+1                    Alfred Place   7224             523    79.0  112.423311  0.0   717.0            717.0            inf         9.075949  114.114561   66.0  149.0   5.0  271.0       0.022564                 0.0          False         False                      False                not_even  variability_too_high                NaN
+2                  Birrarung Marr    648             314    86.0  179.197531  0.0  1289.0           1289.0            inf        14.988372  223.445088   75.5  220.5   5.0  481.3       0.027778                 0.0          False         False                      False                not_even  variability_too_high                NaN
+3  Bourke St - Spencer St (North)   7296            1400   387.0  462.814693  0.0  2324.0           2324.0            inf         6.005168  379.648237  291.0  593.0  41.0  969.0       0.004386                 0.0          False         False                      False                not_even  variability_too_high                NaN
+4  Bourke St - Spencer St (South)   1416             258    81.0   88.625000  0.0   376.0            376.0            inf         4.641975   69.491967   52.0  103.0   9.0  183.5       0.019068                 0.0          False         False                      False                not_even  variability_too_high                NaN
+
+value counts:
+evenness_classification
+not_even    73
+Name: count, dtype: int64
+2025-10-18 13:56:52,386 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:53,130 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:56:53,132 [INFO] rows_total 484437
+rows_after_coercion 484437
+rows_dropped_non_numeric 0
+negative values count 0
+groups with count<5: 0
+Series([], )
+2025-10-18 13:57:04,659 [INFO] Request: POST https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:57:04,820 [INFO] Response: 200 https://49999-iu33zpyg9j98d2sbyictl.e2b.app/execute
+2025-10-18 13:57:05,047 [INFO] Wrote evenness_thresholds.json
+Wrote summary_statements.txt with 0 lines
+2025-10-18 13:57:05,434 [INFO] Wrote evenness_summary_overall.csv
+2025-10-18 13:57:05,547 [INFO] Wrote overall plot to /home/user/plots/evenness_boxplot_overall.png
+Done
+2025-10-18 13:57:05,732 [INFO] Request: GET https://49983-iu33zpyg9j98d2sbyictl.e2b.app/files
+2025-10-18 13:57:05,912 [INFO] Response: 200 https://49983-iu33zpyg9j98d2sbyictl.e2b.app/files
+2025-10-18 13:57:57,476 [INFO] Request DELETE https://api.e2b.app/sandboxes/iu33zpyg9j98d2sbyictl
+2025-10-18 13:57:57,900 [INFO] Response 204
+2025-10-18 13:58:48,611 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 13:58:49,253 [INFO] Response 201
+2025-10-18 13:58:49,841 [INFO] Request: POST https://49983-ickfwit3wtrlp6d8mzvkc.e2b.app/files
+2025-10-18 13:58:54,677 [INFO] Response: 200 https://49983-ickfwit3wtrlp6d8mzvkc.e2b.app/files
+2025-10-18 14:00:23,970 [INFO] Request: POST https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:00:25,519 [INFO] Response: 200 https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:00:26,408 [ERROR] Reading CSV...
+2025-10-18 14:00:26,841 [ERROR] Rows read: 484437
+Hourly_Counts coercion to numeric produced NaN count: 0
+Bad month rows: 0 bad day rows: 0 bad hour rows: 0
+Constructing timestamps...
+2025-10-18 14:00:27,118 [ERROR] Invalid timestamps count: 0
+Rows after dropping invalid timestamps: 484437
+Sorting...
+Checking duplicates...
+2025-10-18 14:00:27,491 [ERROR] Duplicate rows (count): 0
+No duplicates found.
+Creating continuous hourly series per sensor...
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+2025-10-18 14:00:27,564 [ERROR] /tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+/tmp/ipykernel_630/3974698344.py:108: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_idx = pd.date_range(start=g.index.min(), end=g.index.max(), freq='H')
+2025-10-18 14:00:28,224 [ERROR] Rows after reindexing for gaps: 503979
+Computing sensor-level statistics...
+2025-10-18 14:00:28,970 [ERROR] Computing rolling median and MAD with window=25...
+2025-10-18 14:02:55,478 [INFO] Request: POST https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:02:55,801 [INFO] Response: 200 https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:05:00,933 [INFO] Request: POST https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:05:01,242 [INFO] Response: 200 https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:06:28,700 [INFO] Request: POST https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:06:29,193 [INFO] Response: 200 https://49999-ickfwit3wtrlp6d8mzvkc.e2b.app/execute
+2025-10-18 14:09:26,559 [INFO] Request DELETE https://api.e2b.app/sandboxes/ickfwit3wtrlp6d8mzvkc
+2025-10-18 14:09:27,259 [INFO] Response 204
+2025-10-18 14:10:05,422 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 14:10:06,021 [INFO] Response 201
+2025-10-18 14:10:06,058 [INFO] Request: POST https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:10:11,329 [INFO] Response: 200 https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:47,598 [INFO] Request: POST https://49999-iwlkt5prjj8kncbl3acf5.e2b.app/execute
+2025-10-18 14:11:48,163 [INFO] Response: 200 https://49999-iwlkt5prjj8kncbl3acf5.e2b.app/execute
+2025-10-18 14:11:49,698 [INFO] Reading CSV: /home/user/pedestrian_data_lean.csv
+2025-10-18 14:11:50,343 [INFO] Columns: ['Year', 'Month', 'Day', 'Weekday', 'Hour', 'Sensor_Name', 'Hourly_Counts']
+Out of range counts: month 0 day 0 hour 0
+Timestamps NaT count: 0
+2025-10-18 14:11:50,682 [INFO] Time span: 2022-01-01 00:00:00 to 2022-10-31 23:00:00
+Missing timestamps after resampling: 0.00%
+Non-missing hourly points: 7296 Span hours: 7295.0
+Analysis points: 7296
+Base OLS: {'slope': 0.8754991323616713, 'intercept': 19793.564557254664, 'slope_se': 0.09837933054226876, 'p_value': 0.0, 'r_value': 0.10363917929138983}
+Sliding windows: 18 proportion matching: 0.6666666666666666
+Outliers flagged: 0
+Percent change after outlier removal: 0.0 after top1% removal: 0.05459314802070003
+Spearman rho: 0.09035481169838554 p: 1.0562040893074066e-14
+Pearson r: 0.10363917929138983 p: 6.999684828058226e-19
+2025-10-18 14:11:50,682 [ERROR] /tmp/ipykernel_630/1411255072.py:92: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  full_index = pd.date_range(start=ts_min, end=ts_max, freq='H')
+2025-10-18 14:11:54,672 [ERROR] /tmp/ipykernel_630/1411255072.py:147: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  r_value = _stats.pearsonr(x,y)[0]
+2025-10-18 14:11:56,533 [ERROR] /tmp/ipykernel_630/1411255072.py:147: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  r_value = _stats.pearsonr(x,y)[0]
+2025-10-18 14:11:58,132 [INFO] 
+--- ANALYSIS COMPLETE ---
+Classification: no clear trend
+Summary saved to /home/user/plots/trend_summary.csv
+Sensor summary saved to /home/user/plots/sensor_influence.csv
+Plots saved to /home/user/plots
+Top messages:
+Top sensor contribution: Flinders La-Swanston St (West) 0.0625645381684412
+Count of sensors skipped for too few points: 0
+
+JSON_RESULT_START
+{"classification": "no clear trend", "slope": 0.8754991323616713, "spearman_rho": 0.09035481169838554, "prop_windows_matching": 0.6666666666666666, "percent_change_after_outlier_removal": 0.0, "early_mean": 16442.338820301782, "late_mean": 26290.887517146777, "note": ""}
+JSON_RESULT_END
+2025-10-18 14:11:58,312 [INFO] Request: GET https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:58,489 [INFO] Response: 200 https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:58,493 [INFO] Request: GET https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:58,665 [INFO] Response: 200 https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:58,667 [INFO] Request: GET https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:58,827 [INFO] Response: 200 https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:58,905 [INFO] Request: GET https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:11:59,068 [INFO] Response: 200 https://49983-iwlkt5prjj8kncbl3acf5.e2b.app/files
+2025-10-18 14:12:53,982 [INFO] Request DELETE https://api.e2b.app/sandboxes/iwlkt5prjj8kncbl3acf5
+2025-10-18 14:12:54,417 [INFO] Response 204
+2025-10-18 14:13:38,305 [INFO] Request POST https://api.e2b.app/sandboxes
+2025-10-18 14:13:38,915 [INFO] Response 201
+2025-10-18 14:13:38,959 [INFO] Request: POST https://49983-ivat9saikxjo0apy9316g.e2b.app/files
+2025-10-18 14:13:58,893 [INFO] Response: 200 https://49983-ivat9saikxjo0apy9316g.e2b.app/files
+2025-10-18 14:15:17,416 [INFO] Request: POST https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:15:17,946 [INFO] Response: 200 https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:15:24,998 [INFO] Request: POST https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:15:25,160 [INFO] Response: 200 https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:15:25,192 [INFO] Files in /home/user:
+.bash_logout
+.bashrc
+.profile
+pedestrian_data_lean.csv
+
+Files in /home/user/plots:
+2025-10-18 14:16:11,346 [INFO] Request: POST https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:16:11,522 [INFO] Response: 200 https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:16:11,765 [INFO] Starting processing
+2025-10-18 14:16:12,268 [INFO] Read CSV, rows 484437
+Hourly_Counts NaN: 0
+Invalid timestamps: 0
+duplicate rows: 0
+After dedup rows 484437
+2025-10-18 14:16:12,672 [INFO] Sensors count 73
+2025-10-18 14:16:12,672 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:12,949 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:13,187 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:13,415 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:13,624 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:13,866 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:14,092 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:14,335 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:14,563 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:14,790 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:14,999 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:15,229 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:15,454 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:15,680 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:15,891 [ERROR] /tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+/tmp/ipykernel_630/1687931973.py:52: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  idx = pd.date_range(start=start, end=end, freq='H')
+2025-10-18 14:16:15,939 [INFO] Saved sensor cadence summary
+candidates [{'hours': 12, 'label': '12hr'}, {'hours': 24, 'label': 'daily'}, {'hours': 168, 'label': 'weekly'}, {'hours': 720, 'label': 'monthly_30d'}, {'hours': 2160, 'label': 'monthly_3mo_approx'}]
+2025-10-18 14:17:53,258 [INFO] Request: POST https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:17:53,584 [INFO] Response: 200 https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:19:32,734 [INFO] Request: POST https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:19:33,054 [INFO] Response: 200 https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:20:44,039 [INFO] Request: POST https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:20:44,550 [INFO] Response: 200 https://49999-ivat9saikxjo0apy9316g.e2b.app/execute
+2025-10-18 14:24:56,164 [INFO] Request DELETE https://api.e2b.app/sandboxes/ivat9saikxjo0apy9316g
+2025-10-18 14:24:56,813 [INFO] Response 204

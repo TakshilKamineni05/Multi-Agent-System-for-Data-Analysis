@@ -1,0 +1,1 @@
+{"smoothing": "7-day rolling median", "smoothing_window_hours": 168, "sliding_window_points": 730, "sliding_window_step": 365, "outlier_rule": "median +/- 3*IQR (7-day window)", "outlier_window_hours": 168, "classification_thresholds": {"prop_windows_matching": 0.7, "pct_change_outlier": 0.2}}
